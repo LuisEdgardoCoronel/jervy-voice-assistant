@@ -385,6 +385,89 @@ Cada escalón son 10 intentos a ~30 cm en el Motorola, marcados con `tools/ronda
 - **En ningún escalón hubo activaciones falsas,** pero sin aciertos eso no sirve.
 - **La medición final se hace solo con Vosk D** ("morgana" con distractoras, detección sobre el parcial).
 
+### Medición final — Vosk D
+
+Configuración: `VoskKeywordSpotter.kt` del commit `116a1ec` (detección sobre el parcial, "morgana" con 10 distractoras), build `-PwakeEngine=vosk` (commit `db6ed68`). Vosk cargó la gramática sin "Ignoring word missing in vocabulary". Marcas con `tools/ronda.sh <serial> final "FINAL VOSK D"`: 20 intentos a ~30 cm y las 8 trampas nuevas × 5.
+
+**Motorola (`ZT3229NHLB`), 2026-12-02, 15:27:38–15:31:33:**
+
+| | Resultado |
+|---|---|
+| Aciertos | **20 / 20** (15:27:42–15:28:47), sin falsas ni dobles en el tramo |
+| Falsas en trampas | **1 / 40** |
+| Por bloque, prom / máx | 27–29 / 85–209 ms (271 ms en la primera ventana, al arrancar) |
+| Pérdida de audio | ninguna: base del atraso 153 ms al arrancar y 69–83 ms después de cada reapertura, estable en cada tramo; pendiente HW máx 40 de 200 ms |
+
+Falsas por trampa y lo que salió en `Vosk final`:
+
+| # | Frase | Falsas | `Vosk final` |
+|---|---|---|---|
+| 1 | "Mi amor, ganaste" | 0 | "ganas", "amor gana" ×4 |
+| 2 | "Mora y Ana vienen mañana" | 0 | "mañana" ×5, "gana" |
+| 3 | "Se llama Morena" | **1** (15:29:46) | nada (ni un final en todo el tramo) |
+| 4 | "Mariana ganó ayer" | 0 | "margarita" ×3, "gana" ×2, "órgano" |
+| 5 | "La morgue está cerrada" | 0 | "amor" ×4, "morgan" |
+| 6 | "Vamos a morfar algo" | 0 | "ganamos amor" ×4, "ganamos amor margarita" |
+| 7 | "Me organicé bien" | 0 | "organizamos" ×4, "órgano" |
+| 8 | "Una mortadela, por favor" | 0 | "amor" ×10 |
+
+- El "hola" empezó a 1,0–1,1 s de la detección (1,7 s la primera vez, con el TTS en frío). El beep terminó a 280–345 ms.
+- La T3 es la única que nunca dio un final: Vosk detectó "morgana" en un parcial y las otras 4 repeticiones no dejaron nada en la gramática. "Morena" es la trampa más cercana a la clave; queda como referencia (sin umbral, según los criterios).
+- La T5 dio una vez "morgan" (distractora) sin activar: la distractora absorbió el arranque exacto.
+- Log de la ronda: `docs/spike-logs/2026-12-02-final-vosk-d-motorola.log` (captura con `-T "12-02 15:25:43.000"`).
+
+**Motorola, audio real, 2026-12-02, 15:38:23–16:35:19.** Parlante de la PC a ~1 m, nadie habló durante los tramos. Marcas con `tools/ronda.sh ZT3229NHLB audio "AUDIO VOSK D"`. El log se sacó del búfer del teléfono al terminar (`logcat -d -T "12-02 15:32:14.000"`), porque la captura no se había arrancado antes; el búfer conservaba todo el tramo desde que se abrió el micrófono (15:38:18).
+
+| Tramo | Duración | Falsas | `Vosk final` | Nivel, RMS prom / máx por ventana de 5 s |
+|---|---|---|---|---|
+| Música en inglés | 15:38:23–16:02:37 (24 min) | **0** | ninguno | ~−55 / ~−50 dBFS (picos de −37) |
+| Podcast en español | 16:02:37–16:15:51 (13 min) | **0** | ninguno | ~−57 a −60 / ~−54 dBFS (picos de −24) |
+| Radio en español | 16:15:51–16:35:19 (19,5 min) | **0** | ninguno | ~−50 / ~−46 dBFS (picos de −41) |
+
+- **0 falsas en 57 min** (criterio: ≤ 2 por hora).
+- Por bloque: prom 27–34 ms (casi todas las ventanas entre 29 y 30); el máx pasó 150 ms en 222 de 342 ventanas, con picos de 266–281 ms.
+- Sin pérdida de audio: 3415,00 s de audio en 3415,08 s de reloj, base del atraso de 70 a 76 ms en toda la hora, pendiente HW máx 24 de 200 ms, 0 desbordes.
+- **Ojo con el nivel:** en todo el tramo Vosk no dio **ni un final** (solo se loguean los que tienen texto), ni siquiera distractoras. En las trampas, la voz a ~30 cm daba finales casi en cada frase. El audio llegó bastante más bajo que la voz a 30 cm (máx −38 a −48 dBFS en los intentos) y no muy por encima del silencio de la habitación (~−67 dBFS). El resultado cumple el criterio como se definió, pero no prueba un audio fuerte (radio del auto alta, parlante cerca).
+- Log: `docs/spike-logs/2026-12-02-audio-vosk-d-motorola.log`.
+
+**Motorola, tramo de referencia con audio fuerte, 2026-12-02, 16:54:22–17:07:27 (13 min).** Es un tramo de referencia: no cambia el criterio. Radio en español con el parlante a ~50 cm, subida hasta un máximo de ~−45 dBFS, parecido al de la voz a 30 cm. Nadie habló.
+
+- **Marcas:** `tools/ronda.sh … audio "AUDIO FUERTE VOSK D"` escribió `MÚSICA` (16:54:08) y `PODCAST` (16:54:10) antes de que se abriera el micrófono, y no escribió `RADIO` ni `FIN`. Por eso el tramo se toma de la apertura del micrófono (16:54:22, al reanudar) a la pausa (17:07:27). Según el usuario, sonó radio todo el tiempo.
+- **Falsas: 1** a las 16:59:13, a los ~4 min 50 s. No quedó ningún `Vosk final` cerca: la detección salió del parcial, como en la T3 ("Morena").
+- **Ahora Vosk sí oye el audio:** dio 6 finales, todos de distractoras ("mañana", "gana" ×2, "amor" ×3). En el tramo bajo no había dado ninguno.
+- Nivel: 156 ventanas, RMS prom medio −50,7 dBFS, máx por ventana de −65 a −40 dBFS.
+- Por bloque: prom 25–31 ms, máx 226 ms.
+- Sin pérdida de audio: 492,40 s de audio en 492,47 s de reloj en el segundo tramo de micrófono, atraso de 70 a 88 ms, pendiente HW máx 24 de 200 ms.
+- **Lectura:** 1 falsa en 13 min equivale a ~4,6 por hora, más del doble del límite (≤ 2 por hora), aunque una sola falsa es una muestra muy chica. Con audio fuerte, Vosk D sí se equivoca. El criterio, medido con el audio bajo, se cumple (0 en 57 min).
+- Log: `docs/spike-logs/2026-12-02-audio-fuerte-vosk-d-motorola.log`.
+
+**Samsung (`RFCW91LFNTV`), 2026-12-02, 18:01:56–18:05:41.** Misma build. Vosk cargó la gramática sin avisos; el micrófono no tiene AGC (`AGC false`).
+
+| | Resultado |
+|---|---|
+| Aciertos | **19 detecciones** en el tramo de intentos (18:01:58–18:03:10). Hubo además 4 `Vosk final: "morgan"` (18:02:03, 02:10, 02:14, 03:03): son "morgana" que la distractora absorbió. Sobre 20 intentos son 19/20; si el usuario repitió los que no respondieron, son 19 de 23 dichos. **Pendiente que el usuario confirme cuántas veces lo dijo.** Sin dobles. |
+| Falsas en trampas | **5 / 40**: T3 "Se llama Morena" 4, T6 "Vamos a morfar algo" 1 |
+| Por bloque, prom / máx | 8–13 / 59 ms |
+| Audio | 0 desbordes. Base del atraso de 129 a 183 ms, con saltos de ~45 ms entre aperturas y uno dentro de una misma apertura (18:03:26 → 18:03:31: 15,00 s en 15,13 s → 20,00 s en 20,18 s), que puede ser una pérdida de ~45 ms de audio. Pendiente HW máx 83 de 200 ms. El criterio de pérdida de audio se aplica solo al Motorola. |
+
+Falsas por trampa y lo que salió en `Vosk final`:
+
+| # | Frase | Falsas | `Vosk final` |
+|---|---|---|---|
+| 1 | "Mi amor, ganaste" | 0 | "ganas" ×2, "amor", "amor ganas" |
+| 2 | "Mora y Ana vienen mañana" | 0 | "mañana" ×5, "morgan" ×2 |
+| 3 | "Se llama Morena" | **4** (18:04:00, 04:07, 04:10, 04:13) | ninguno |
+| 4 | "Mariana ganó ayer" | 0 | "gana", "órganos" |
+| 5 | "La morgue está cerrada" | 0 | "amor" ×3, "morgan" ×2 |
+| 6 | "Vamos a morfar algo" | **1** (18:05:01) | "ganamos amor" ×2, "gana", "amor ganamos amor" |
+| 7 | "Me organicé bien" | 0 | "organizamos" ×5 |
+| 8 | "Una mortadela, por favor" | 0 | "amor" ×6 |
+
+- El "hola" terminó a 1,1–1,4 s de la detección; el beep, a 355–652 ms.
+- La voz llegó más fuerte que en el Motorola (máx por ventana −29 a −42 dBFS), sin AGC.
+- "Morena" es el punto débil en los dos teléfonos (1/5 en el Motorola, 4/5 en el Samsung). Las trampas son referencia, sin umbral, pero esto pesa en la decisión del paso 5.
+- Log: `docs/spike-logs/2026-12-02-final-vosk-d-samsung.log`.
+
 ## Desbordes del AudioRecord (rama `spike/wake-word`)
 
 **Pregunta:** cuando un bloque tarda más de 100 ms en el Motorola (pasa en casi todas las sesiones; hasta 161 ms en la E), ¿se pierde audio? El búfer del `AudioRecord` es `maxOf(minBuffer, 200 ms)`.

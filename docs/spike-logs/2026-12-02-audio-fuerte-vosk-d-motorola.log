@@ -1,0 +1,417 @@
+--------- beginning of main
+12-02 16:54:08.776 I/Halley  ( 6000): AUDIO FUERTE VOSK D: MÚSICA
+12-02 16:54:10.231 I/Halley  ( 6015): AUDIO FUERTE VOSK D: PODCAST
+12-02 16:54:22.404 D/Halley  ( 1614): onStartCommand action=com.luiscoronel.halley.action.RESUME
+12-02 16:54:22.422 D/Halley  ( 1614): Estado: ACTIVE
+12-02 16:54:22.538 I/Halley  ( 1614): Micrófono abierto en 37 ms
+12-02 16:54:22.724 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 16:54:27.618 I/Halley  ( 1614): Mic: RMS prom -50.2 dBFS, máx -45.8 dBFS, pico -26.4 dBFS
+12-02 16:54:27.623 I/Halley  ( 1614): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 73 ms, máx 88 ms, pendiente HW máx 16 de 200 ms
+12-02 16:54:28.918 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 212 ms
+12-02 16:54:32.618 I/Halley  ( 1614): Mic: RMS prom -49.3 dBFS, máx -44.6 dBFS, pico -32.7 dBFS
+12-02 16:54:32.623 I/Halley  ( 1614): Mic: audio 10.00 s en 10.08 s de reloj, atraso mín 73 ms, máx 89 ms, pendiente HW máx 17 de 200 ms
+12-02 16:54:37.618 I/Halley  ( 1614): Mic: RMS prom -47.5 dBFS, máx -44.7 dBFS, pico -31.2 dBFS
+12-02 16:54:37.625 I/Halley  ( 1614): Mic: audio 15.00 s en 15.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-02 16:54:38.981 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 164 ms
+12-02 16:54:42.617 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -45.3 dBFS, pico -32.0 dBFS
+12-02 16:54:42.621 I/Halley  ( 1614): Mic: audio 20.00 s en 20.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:54:47.618 I/Halley  ( 1614): Mic: RMS prom -47.9 dBFS, máx -44.6 dBFS, pico -32.0 dBFS
+12-02 16:54:47.625 I/Halley  ( 1614): Mic: audio 25.00 s en 25.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:54:48.918 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 175 ms
+12-02 16:54:52.618 I/Halley  ( 1614): Mic: RMS prom -50.8 dBFS, máx -46.3 dBFS, pico -33.1 dBFS
+12-02 16:54:52.624 I/Halley  ( 1614): Mic: audio 30.00 s en 30.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-02 16:54:57.620 I/Halley  ( 1614): Mic: RMS prom -49.7 dBFS, máx -46.2 dBFS, pico -33.2 dBFS
+12-02 16:54:57.625 I/Halley  ( 1614): Mic: audio 35.00 s en 35.08 s de reloj, atraso mín 73 ms, máx 79 ms, pendiente HW máx 6 de 200 ms
+12-02 16:54:58.918 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 201 ms
+12-02 16:55:02.618 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -44.1 dBFS, pico -30.2 dBFS
+12-02 16:55:02.623 I/Halley  ( 1614): Mic: audio 40.00 s en 40.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:55:07.618 I/Halley  ( 1614): Mic: RMS prom -48.3 dBFS, máx -45.5 dBFS, pico -30.4 dBFS
+12-02 16:55:07.623 I/Halley  ( 1614): Mic: audio 45.00 s en 45.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:55:08.985 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 181 ms
+12-02 16:55:12.612 I/Halley  ( 1614): Mic: RMS prom -52.2 dBFS, máx -45.8 dBFS, pico -34.2 dBFS
+12-02 16:55:12.614 I/Halley  ( 1614): Mic: audio 50.00 s en 50.07 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:55:17.615 I/Halley  ( 1614): Mic: RMS prom -51.9 dBFS, máx -44.9 dBFS, pico -30.4 dBFS
+12-02 16:55:17.618 I/Halley  ( 1614): Mic: audio 55.00 s en 55.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:55:18.918 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 170 ms
+12-02 16:55:22.618 I/Halley  ( 1614): Mic: RMS prom -53.3 dBFS, máx -48.1 dBFS, pico -37.6 dBFS
+12-02 16:55:22.623 I/Halley  ( 1614): Mic: audio 60.00 s en 60.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:55:27.618 I/Halley  ( 1614): Mic: RMS prom -56.0 dBFS, máx -47.4 dBFS, pico -38.8 dBFS
+12-02 16:55:27.623 I/Halley  ( 1614): Mic: audio 65.00 s en 65.08 s de reloj, atraso mín 73 ms, máx 97 ms, pendiente HW máx 24 de 200 ms
+12-02 16:55:28.918 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 149 ms
+12-02 16:55:32.618 I/Halley  ( 1614): Mic: RMS prom -52.6 dBFS, máx -47.2 dBFS, pico -35.9 dBFS
+12-02 16:55:32.623 I/Halley  ( 1614): Mic: audio 70.00 s en 70.08 s de reloj, atraso mín 74 ms, máx 79 ms, pendiente HW máx 7 de 200 ms
+12-02 16:55:37.618 I/Halley  ( 1614): Mic: RMS prom -50.1 dBFS, máx -44.4 dBFS, pico -34.1 dBFS
+12-02 16:55:37.624 I/Halley  ( 1614): Mic: audio 75.00 s en 75.08 s de reloj, atraso mín 73 ms, máx 83 ms, pendiente HW máx 11 de 200 ms
+12-02 16:55:38.980 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 162 ms
+12-02 16:55:42.617 I/Halley  ( 1614): Mic: RMS prom -50.0 dBFS, máx -46.2 dBFS, pico -36.3 dBFS
+12-02 16:55:42.621 I/Halley  ( 1614): Mic: audio 80.00 s en 80.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:55:47.618 I/Halley  ( 1614): Mic: RMS prom -49.1 dBFS, máx -44.5 dBFS, pico -33.1 dBFS
+12-02 16:55:47.625 I/Halley  ( 1614): Mic: audio 85.00 s en 85.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-02 16:55:48.918 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 142 ms
+12-02 16:55:52.618 I/Halley  ( 1614): Mic: RMS prom -48.1 dBFS, máx -44.5 dBFS, pico -32.9 dBFS
+12-02 16:55:52.624 I/Halley  ( 1614): Mic: audio 90.00 s en 90.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-02 16:55:57.617 I/Halley  ( 1614): Mic: RMS prom -47.2 dBFS, máx -40.8 dBFS, pico -31.4 dBFS
+12-02 16:55:57.623 I/Halley  ( 1614): Mic: audio 95.00 s en 95.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:55:58.918 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 142 ms
+12-02 16:56:02.617 I/Halley  ( 1614): Mic: RMS prom -47.5 dBFS, máx -44.3 dBFS, pico -32.4 dBFS
+12-02 16:56:02.622 I/Halley  ( 1614): Mic: audio 100.00 s en 100.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-02 16:56:07.618 I/Halley  ( 1614): Mic: RMS prom -47.4 dBFS, máx -40.6 dBFS, pico -33.1 dBFS
+12-02 16:56:07.623 I/Halley  ( 1614): Mic: audio 105.00 s en 105.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:56:08.979 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 161 ms
+12-02 16:56:12.617 I/Halley  ( 1614): Mic: RMS prom -46.9 dBFS, máx -41.8 dBFS, pico -31.0 dBFS
+12-02 16:56:12.622 I/Halley  ( 1614): Mic: audio 110.00 s en 110.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-02 16:56:17.617 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -44.6 dBFS, pico -33.6 dBFS
+12-02 16:56:17.623 I/Halley  ( 1614): Mic: audio 115.00 s en 115.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:56:18.918 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 211 ms
+12-02 16:56:22.618 I/Halley  ( 1614): Mic: RMS prom -48.3 dBFS, máx -43.7 dBFS, pico -33.0 dBFS
+12-02 16:56:22.624 I/Halley  ( 1614): Mic: audio 120.00 s en 120.08 s de reloj, atraso mín 73 ms, máx 83 ms, pendiente HW máx 11 de 200 ms
+12-02 16:56:27.618 I/Halley  ( 1614): Mic: RMS prom -49.9 dBFS, máx -44.3 dBFS, pico -31.4 dBFS
+12-02 16:56:27.624 I/Halley  ( 1614): Mic: audio 125.00 s en 125.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-02 16:56:28.918 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 124 ms
+12-02 16:56:32.618 I/Halley  ( 1614): Mic: RMS prom -48.2 dBFS, máx -43.2 dBFS, pico -32.6 dBFS
+12-02 16:56:32.623 I/Halley  ( 1614): Mic: audio 130.00 s en 130.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:56:37.618 I/Halley  ( 1614): Mic: RMS prom -50.1 dBFS, máx -45.5 dBFS, pico -33.3 dBFS
+12-02 16:56:37.623 I/Halley  ( 1614): Mic: audio 135.00 s en 135.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:56:38.976 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 142 ms
+12-02 16:56:42.618 I/Halley  ( 1614): Mic: RMS prom -49.4 dBFS, máx -43.7 dBFS, pico -34.6 dBFS
+12-02 16:56:42.624 I/Halley  ( 1614): Mic: audio 140.00 s en 140.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-02 16:56:47.618 I/Halley  ( 1614): Mic: RMS prom -49.2 dBFS, máx -43.0 dBFS, pico -33.0 dBFS
+12-02 16:56:47.623 I/Halley  ( 1614): Mic: audio 145.00 s en 145.08 s de reloj, atraso mín 73 ms, máx 80 ms, pendiente HW máx 7 de 200 ms
+12-02 16:56:48.918 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 151 ms
+12-02 16:56:52.617 I/Halley  ( 1614): Mic: RMS prom -48.6 dBFS, máx -44.1 dBFS, pico -33.6 dBFS
+12-02 16:56:52.622 I/Halley  ( 1614): Mic: audio 150.00 s en 150.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:56:57.618 I/Halley  ( 1614): Mic: RMS prom -48.8 dBFS, máx -44.5 dBFS, pico -33.8 dBFS
+12-02 16:56:57.623 I/Halley  ( 1614): Mic: audio 155.00 s en 155.08 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:56:58.981 I/Halley  ( 1614): Vosk: bloque prom 31 ms, máx 163 ms
+12-02 16:57:02.618 I/Halley  ( 1614): Mic: RMS prom -48.1 dBFS, máx -42.0 dBFS, pico -31.3 dBFS
+12-02 16:57:02.623 I/Halley  ( 1614): Mic: audio 160.00 s en 160.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:57:07.617 I/Halley  ( 1614): Mic: RMS prom -49.0 dBFS, máx -43.5 dBFS, pico -32.5 dBFS
+12-02 16:57:07.621 I/Halley  ( 1614): Mic: audio 165.00 s en 165.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:57:08.985 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 162 ms
+12-02 16:57:12.618 I/Halley  ( 1614): Mic: RMS prom -48.7 dBFS, máx -44.1 dBFS, pico -33.8 dBFS
+12-02 16:57:12.623 I/Halley  ( 1614): Mic: audio 170.00 s en 170.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 16:57:17.617 I/Halley  ( 1614): Mic: RMS prom -46.4 dBFS, máx -41.4 dBFS, pico -32.0 dBFS
+12-02 16:57:17.622 I/Halley  ( 1614): Mic: audio 175.00 s en 175.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-02 16:57:18.918 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 154 ms
+12-02 16:57:22.618 I/Halley  ( 1614): Mic: RMS prom -47.3 dBFS, máx -40.2 dBFS, pico -32.2 dBFS
+12-02 16:57:22.623 I/Halley  ( 1614): Mic: audio 180.00 s en 180.08 s de reloj, atraso mín 73 ms, máx 80 ms, pendiente HW máx 8 de 200 ms
+12-02 16:57:27.622 I/Halley  ( 1614): Mic: RMS prom -46.7 dBFS, máx -41.4 dBFS, pico -31.9 dBFS
+12-02 16:57:27.627 I/Halley  ( 1614): Mic: audio 185.00 s en 185.08 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:57:28.918 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 153 ms
+12-02 16:57:32.618 I/Halley  ( 1614): Mic: RMS prom -46.9 dBFS, máx -43.8 dBFS, pico -32.3 dBFS
+12-02 16:57:32.624 I/Halley  ( 1614): Mic: audio 190.00 s en 190.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:57:37.618 I/Halley  ( 1614): Mic: RMS prom -48.2 dBFS, máx -43.1 dBFS, pico -32.5 dBFS
+12-02 16:57:37.623 I/Halley  ( 1614): Mic: audio 195.00 s en 195.08 s de reloj, atraso mín 73 ms, máx 84 ms, pendiente HW máx 11 de 200 ms
+12-02 16:57:38.960 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 166 ms
+12-02 16:57:42.617 I/Halley  ( 1614): Mic: RMS prom -49.1 dBFS, máx -44.6 dBFS, pico -34.2 dBFS
+12-02 16:57:42.623 I/Halley  ( 1614): Mic: audio 200.00 s en 200.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-02 16:57:47.618 I/Halley  ( 1614): Mic: RMS prom -50.0 dBFS, máx -42.8 dBFS, pico -32.4 dBFS
+12-02 16:57:47.625 I/Halley  ( 1614): Mic: audio 205.00 s en 205.08 s de reloj, atraso mín 73 ms, máx 79 ms, pendiente HW máx 6 de 200 ms
+12-02 16:57:48.918 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 138 ms
+12-02 16:57:52.618 I/Halley  ( 1614): Mic: RMS prom -50.4 dBFS, máx -44.4 dBFS, pico -34.7 dBFS
+12-02 16:57:52.623 I/Halley  ( 1614): Mic: audio 210.00 s en 210.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-02 16:57:57.618 I/Halley  ( 1614): Mic: RMS prom -52.0 dBFS, máx -42.9 dBFS, pico -34.4 dBFS
+12-02 16:57:57.623 I/Halley  ( 1614): Mic: audio 215.00 s en 215.08 s de reloj, atraso mín 74 ms, máx 79 ms, pendiente HW máx 5 de 200 ms
+12-02 16:57:58.929 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 154 ms
+12-02 16:58:02.618 I/Halley  ( 1614): Mic: RMS prom -66.8 dBFS, máx -65.1 dBFS, pico -54.1 dBFS
+12-02 16:58:02.623 I/Halley  ( 1614): Mic: audio 220.00 s en 220.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:58:07.618 I/Halley  ( 1614): Mic: RMS prom -55.6 dBFS, máx -50.1 dBFS, pico -40.4 dBFS
+12-02 16:58:07.622 I/Halley  ( 1614): Mic: audio 225.00 s en 225.08 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:58:09.103 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 186 ms
+12-02 16:58:12.612 I/Halley  ( 1614): Mic: RMS prom -54.5 dBFS, máx -49.7 dBFS, pico -39.0 dBFS
+12-02 16:58:12.614 I/Halley  ( 1614): Mic: audio 230.00 s en 230.07 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:58:16.905 I/Halley  ( 1614): Vosk final: "mañana"
+12-02 16:58:17.617 I/Halley  ( 1614): Mic: RMS prom -50.3 dBFS, máx -47.5 dBFS, pico -35.0 dBFS
+12-02 16:58:17.623 I/Halley  ( 1614): Mic: audio 235.00 s en 235.08 s de reloj, atraso mín 73 ms, máx 84 ms, pendiente HW máx 11 de 200 ms
+12-02 16:58:18.919 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 153 ms
+12-02 16:58:22.618 I/Halley  ( 1614): Mic: RMS prom -49.5 dBFS, máx -47.0 dBFS, pico -34.6 dBFS
+12-02 16:58:22.623 I/Halley  ( 1614): Mic: audio 240.00 s en 240.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:58:27.617 I/Halley  ( 1614): Mic: RMS prom -51.0 dBFS, máx -46.7 dBFS, pico -34.7 dBFS
+12-02 16:58:27.622 I/Halley  ( 1614): Mic: audio 245.00 s en 245.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:58:28.915 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 158 ms
+12-02 16:58:32.618 I/Halley  ( 1614): Mic: RMS prom -51.2 dBFS, máx -47.5 dBFS, pico -36.5 dBFS
+12-02 16:58:32.623 I/Halley  ( 1614): Mic: audio 250.00 s en 250.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-02 16:58:37.617 I/Halley  ( 1614): Mic: RMS prom -50.6 dBFS, máx -47.4 dBFS, pico -33.1 dBFS
+12-02 16:58:37.622 I/Halley  ( 1614): Mic: audio 255.00 s en 255.08 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:58:39.000 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 138 ms
+12-02 16:58:42.617 I/Halley  ( 1614): Mic: RMS prom -50.0 dBFS, máx -47.2 dBFS, pico -32.9 dBFS
+12-02 16:58:42.623 I/Halley  ( 1614): Mic: audio 260.00 s en 260.08 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-02 16:58:47.618 I/Halley  ( 1614): Mic: RMS prom -48.9 dBFS, máx -46.5 dBFS, pico -33.2 dBFS
+12-02 16:58:47.624 I/Halley  ( 1614): Mic: audio 265.00 s en 265.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:58:48.918 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 150 ms
+12-02 16:58:52.618 I/Halley  ( 1614): Mic: RMS prom -50.3 dBFS, máx -47.1 dBFS, pico -32.9 dBFS
+12-02 16:58:52.624 I/Halley  ( 1614): Mic: audio 270.00 s en 270.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-02 16:58:57.617 I/Halley  ( 1614): Mic: RMS prom -49.4 dBFS, máx -46.1 dBFS, pico -34.0 dBFS
+12-02 16:58:57.624 I/Halley  ( 1614): Mic: audio 275.00 s en 275.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:58:58.918 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 166 ms
+12-02 16:59:02.618 I/Halley  ( 1614): Mic: RMS prom -51.0 dBFS, máx -47.1 dBFS, pico -33.1 dBFS
+12-02 16:59:02.623 I/Halley  ( 1614): Mic: audio 280.00 s en 280.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:59:07.618 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -44.6 dBFS, pico -33.2 dBFS
+12-02 16:59:07.622 I/Halley  ( 1614): Mic: audio 285.00 s en 285.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:59:08.991 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 157 ms
+12-02 16:59:12.618 I/Halley  ( 1614): Mic: RMS prom -49.8 dBFS, máx -46.6 dBFS, pico -34.8 dBFS
+12-02 16:59:12.624 I/Halley  ( 1614): Mic: audio 290.00 s en 290.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-02 16:59:13.905 I/Halley  ( 1614): Mic (parcial, 12 bloques): RMS prom -50.6 dBFS, máx -47.9 dBFS, pico -34.7 dBFS
+12-02 16:59:13.914 I/Halley  ( 1614): Mic (parcial, 12 bloques): audio 291.20 s en 291.28 s de reloj, atraso mín 76 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-02 16:59:13.914 D/Halley  ( 1614): Micrófono liberado
+12-02 16:59:13.920 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 16:59:14.125 I/Halley  ( 1614): Beep terminado a 337 ms de la detección
+12-02 16:59:14.159 I/Halley  ( 1614): TTS empezó a hablar a 31 ms de pedirlo
+12-02 16:59:14.838 I/Halley  ( 1614): Respuesta terminada a 1050 ms de la detección
+12-02 16:59:14.915 I/Halley  ( 1614): Micrófono abierto en 45 ms
+12-02 16:59:15.045 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 16:59:19.993 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -46.2 dBFS, pico -33.7 dBFS
+12-02 16:59:19.997 I/Halley  ( 1614): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 16:59:20.193 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 151 ms
+12-02 16:59:24.993 I/Halley  ( 1614): Mic: RMS prom -50.1 dBFS, máx -47.7 dBFS, pico -36.5 dBFS
+12-02 16:59:24.998 I/Halley  ( 1614): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-02 16:59:29.987 I/Halley  ( 1614): Mic: RMS prom -49.1 dBFS, máx -47.0 dBFS, pico -34.6 dBFS
+12-02 16:59:29.989 I/Halley  ( 1614): Mic: audio 15.00 s en 15.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 16:59:30.193 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 144 ms
+12-02 16:59:34.987 I/Halley  ( 1614): Mic: RMS prom -51.1 dBFS, máx -48.4 dBFS, pico -33.9 dBFS
+12-02 16:59:34.990 I/Halley  ( 1614): Mic: audio 20.00 s en 20.07 s de reloj, atraso mín 70 ms, máx 84 ms, pendiente HW máx 15 de 200 ms
+12-02 16:59:39.991 I/Halley  ( 1614): Mic: RMS prom -49.9 dBFS, máx -47.0 dBFS, pico -33.8 dBFS
+12-02 16:59:39.997 I/Halley  ( 1614): Mic: audio 25.00 s en 25.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-02 16:59:40.235 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 159 ms
+12-02 16:59:44.993 I/Halley  ( 1614): Mic: RMS prom -50.3 dBFS, máx -46.9 dBFS, pico -33.2 dBFS
+12-02 16:59:44.997 I/Halley  ( 1614): Mic: audio 30.00 s en 30.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-02 16:59:49.993 I/Halley  ( 1614): Mic: RMS prom -49.0 dBFS, máx -46.7 dBFS, pico -32.7 dBFS
+12-02 16:59:50.000 I/Halley  ( 1614): Mic: audio 35.00 s en 35.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 16:59:50.193 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 159 ms
+12-02 16:59:54.993 I/Halley  ( 1614): Mic: RMS prom -49.9 dBFS, máx -46.8 dBFS, pico -32.2 dBFS
+12-02 16:59:54.998 I/Halley  ( 1614): Mic: audio 40.00 s en 40.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 16:59:59.992 I/Halley  ( 1614): Mic: RMS prom -49.4 dBFS, máx -46.6 dBFS, pico -32.4 dBFS
+12-02 16:59:59.998 I/Halley  ( 1614): Mic: audio 45.00 s en 45.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:00:00.227 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 136 ms
+12-02 17:00:04.992 I/Halley  ( 1614): Mic: RMS prom -51.3 dBFS, máx -47.5 dBFS, pico -32.9 dBFS
+12-02 17:00:04.998 I/Halley  ( 1614): Mic: audio 50.00 s en 50.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 17:00:09.989 I/Halley  ( 1614): Mic: RMS prom -52.8 dBFS, máx -49.5 dBFS, pico -37.4 dBFS
+12-02 17:00:09.991 I/Halley  ( 1614): Mic: audio 55.00 s en 55.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:00:10.245 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 167 ms
+12-02 17:00:14.992 I/Halley  ( 1614): Mic: RMS prom -55.8 dBFS, máx -50.4 dBFS, pico -39.7 dBFS
+12-02 17:00:14.997 I/Halley  ( 1614): Mic: audio 60.00 s en 60.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:00:19.993 I/Halley  ( 1614): Mic: RMS prom -55.6 dBFS, máx -44.1 dBFS, pico -32.9 dBFS
+12-02 17:00:19.999 I/Halley  ( 1614): Mic: audio 65.00 s en 65.07 s de reloj, atraso mín 70 ms, máx 76 ms, pendiente HW máx 6 de 200 ms
+12-02 17:00:20.194 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 140 ms
+12-02 17:00:24.993 I/Halley  ( 1614): Mic: RMS prom -49.3 dBFS, máx -43.2 dBFS, pico -34.2 dBFS
+12-02 17:00:24.998 I/Halley  ( 1614): Mic: audio 70.00 s en 70.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:00:29.986 I/Halley  ( 1614): Mic: RMS prom -50.1 dBFS, máx -45.5 dBFS, pico -35.5 dBFS
+12-02 17:00:29.988 I/Halley  ( 1614): Mic: audio 75.00 s en 75.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:00:30.193 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 155 ms
+12-02 17:00:34.992 I/Halley  ( 1614): Mic: RMS prom -50.6 dBFS, máx -43.7 dBFS, pico -32.5 dBFS
+12-02 17:00:34.997 I/Halley  ( 1614): Mic: audio 80.00 s en 80.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-02 17:00:39.993 I/Halley  ( 1614): Mic: RMS prom -49.1 dBFS, máx -44.6 dBFS, pico -34.5 dBFS
+12-02 17:00:39.999 I/Halley  ( 1614): Mic: audio 85.00 s en 85.08 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:00:40.259 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 136 ms
+12-02 17:00:44.992 I/Halley  ( 1614): Mic: RMS prom -49.8 dBFS, máx -45.4 dBFS, pico -33.1 dBFS
+12-02 17:00:44.998 I/Halley  ( 1614): Mic: audio 90.00 s en 90.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:00:49.992 I/Halley  ( 1614): Mic: RMS prom -50.1 dBFS, máx -45.1 dBFS, pico -34.2 dBFS
+12-02 17:00:49.998 I/Halley  ( 1614): Mic: audio 95.00 s en 95.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 17:00:50.192 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 166 ms
+12-02 17:00:54.993 I/Halley  ( 1614): Mic: RMS prom -49.4 dBFS, máx -44.8 dBFS, pico -34.1 dBFS
+12-02 17:00:54.998 I/Halley  ( 1614): Mic: audio 100.00 s en 100.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:00:59.991 I/Halley  ( 1614): Mic: RMS prom -48.9 dBFS, máx -45.5 dBFS, pico -33.6 dBFS
+12-02 17:00:59.996 I/Halley  ( 1614): Mic: audio 105.00 s en 105.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:00.225 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 161 ms
+12-02 17:01:04.986 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -44.2 dBFS, pico -33.3 dBFS
+12-02 17:01:04.990 I/Halley  ( 1614): Mic: audio 110.00 s en 110.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:09.993 I/Halley  ( 1614): Mic: RMS prom -51.6 dBFS, máx -46.2 dBFS, pico -35.2 dBFS
+12-02 17:01:09.998 I/Halley  ( 1614): Mic: audio 115.00 s en 115.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:10.250 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 162 ms
+12-02 17:01:14.993 I/Halley  ( 1614): Mic: RMS prom -49.0 dBFS, máx -43.2 dBFS, pico -33.2 dBFS
+12-02 17:01:14.998 I/Halley  ( 1614): Mic: audio 120.00 s en 120.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:19.993 I/Halley  ( 1614): Mic: RMS prom -49.5 dBFS, máx -45.1 dBFS, pico -32.6 dBFS
+12-02 17:01:19.997 I/Halley  ( 1614): Mic: audio 125.00 s en 125.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:20.194 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 136 ms
+12-02 17:01:24.992 I/Halley  ( 1614): Mic: RMS prom -49.4 dBFS, máx -43.9 dBFS, pico -34.4 dBFS
+12-02 17:01:24.998 I/Halley  ( 1614): Mic: audio 130.00 s en 130.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:29.993 I/Halley  ( 1614): Mic: RMS prom -50.4 dBFS, máx -46.2 dBFS, pico -35.2 dBFS
+12-02 17:01:29.998 I/Halley  ( 1614): Mic: audio 135.00 s en 135.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:30.193 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 135 ms
+12-02 17:01:34.992 I/Halley  ( 1614): Mic: RMS prom -52.3 dBFS, máx -47.6 dBFS, pico -36.0 dBFS
+12-02 17:01:34.997 I/Halley  ( 1614): Mic: audio 140.00 s en 140.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:39.993 I/Halley  ( 1614): Mic: RMS prom -50.7 dBFS, máx -48.1 dBFS, pico -34.9 dBFS
+12-02 17:01:39.999 I/Halley  ( 1614): Mic: audio 145.00 s en 145.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:40.253 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 149 ms
+12-02 17:01:44.993 I/Halley  ( 1614): Mic: RMS prom -49.3 dBFS, máx -45.4 dBFS, pico -32.6 dBFS
+12-02 17:01:44.998 I/Halley  ( 1614): Mic: audio 150.00 s en 150.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:01:49.993 I/Halley  ( 1614): Mic: RMS prom -50.5 dBFS, máx -47.4 dBFS, pico -35.5 dBFS
+12-02 17:01:49.999 I/Halley  ( 1614): Mic: audio 155.00 s en 155.08 s de reloj, atraso mín 70 ms, máx 76 ms, pendiente HW máx 6 de 200 ms
+12-02 17:01:50.195 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 154 ms
+12-02 17:01:54.993 I/Halley  ( 1614): Mic: RMS prom -49.3 dBFS, máx -45.2 dBFS, pico -34.2 dBFS
+12-02 17:01:54.998 I/Halley  ( 1614): Mic: audio 160.00 s en 160.07 s de reloj, atraso mín 70 ms, máx 78 ms, pendiente HW máx 8 de 200 ms
+12-02 17:01:59.992 I/Halley  ( 1614): Mic: RMS prom -48.9 dBFS, máx -45.6 dBFS, pico -33.3 dBFS
+12-02 17:01:59.997 I/Halley  ( 1614): Mic: audio 165.00 s en 165.07 s de reloj, atraso mín 70 ms, máx 77 ms, pendiente HW máx 7 de 200 ms
+12-02 17:02:00.193 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 157 ms
+12-02 17:02:04.993 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -44.7 dBFS, pico -32.6 dBFS
+12-02 17:02:04.997 I/Halley  ( 1614): Mic: audio 170.00 s en 170.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:09.992 I/Halley  ( 1614): Mic: RMS prom -51.3 dBFS, máx -45.1 dBFS, pico -32.7 dBFS
+12-02 17:02:09.998 I/Halley  ( 1614): Mic: audio 175.00 s en 175.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:10.249 I/Halley  ( 1614): Vosk: bloque prom 31 ms, máx 177 ms
+12-02 17:02:14.993 I/Halley  ( 1614): Mic: RMS prom -49.1 dBFS, máx -43.3 dBFS, pico -34.0 dBFS
+12-02 17:02:14.998 I/Halley  ( 1614): Mic: audio 180.00 s en 180.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:19.993 I/Halley  ( 1614): Mic: RMS prom -49.5 dBFS, máx -43.2 dBFS, pico -33.1 dBFS
+12-02 17:02:19.999 I/Halley  ( 1614): Mic: audio 185.00 s en 185.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:20.194 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 136 ms
+12-02 17:02:24.993 I/Halley  ( 1614): Mic: RMS prom -49.3 dBFS, máx -44.9 dBFS, pico -35.0 dBFS
+12-02 17:02:24.998 I/Halley  ( 1614): Mic: audio 190.00 s en 190.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:29.993 I/Halley  ( 1614): Mic: RMS prom -50.8 dBFS, máx -48.2 dBFS, pico -28.3 dBFS
+12-02 17:02:29.998 I/Halley  ( 1614): Mic: audio 195.00 s en 195.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:30.194 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 138 ms
+12-02 17:02:34.992 I/Halley  ( 1614): Mic: RMS prom -49.8 dBFS, máx -44.1 dBFS, pico -32.6 dBFS
+12-02 17:02:34.996 I/Halley  ( 1614): Mic: audio 200.00 s en 200.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:39.992 I/Halley  ( 1614): Mic: RMS prom -48.9 dBFS, máx -44.6 dBFS, pico -34.1 dBFS
+12-02 17:02:39.996 I/Halley  ( 1614): Mic: audio 205.00 s en 205.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:40.249 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 226 ms
+12-02 17:02:44.992 I/Halley  ( 1614): Mic: RMS prom -56.8 dBFS, máx -49.2 dBFS, pico -37.8 dBFS
+12-02 17:02:44.998 I/Halley  ( 1614): Mic: audio 210.00 s en 210.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:49.993 I/Halley  ( 1614): Mic: RMS prom -52.3 dBFS, máx -45.6 dBFS, pico -36.4 dBFS
+12-02 17:02:49.998 I/Halley  ( 1614): Mic: audio 215.00 s en 215.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:50.194 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 193 ms
+12-02 17:02:54.993 I/Halley  ( 1614): Mic: RMS prom -46.3 dBFS, máx -41.2 dBFS, pico -33.3 dBFS
+12-02 17:02:54.997 I/Halley  ( 1614): Mic: audio 220.00 s en 220.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:02:59.986 I/Halley  ( 1614): Mic: RMS prom -54.4 dBFS, máx -49.3 dBFS, pico -38.8 dBFS
+12-02 17:02:59.988 I/Halley  ( 1614): Mic: audio 225.00 s en 225.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:03:00.188 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 128 ms
+12-02 17:03:04.986 I/Halley  ( 1614): Mic: RMS prom -55.7 dBFS, máx -53.1 dBFS, pico -41.0 dBFS
+12-02 17:03:04.989 I/Halley  ( 1614): Mic: audio 230.00 s en 230.07 s de reloj, atraso mín 70 ms, máx 71 ms, pendiente HW máx 2 de 200 ms
+12-02 17:03:09.987 I/Halley  ( 1614): Mic: RMS prom -54.4 dBFS, máx -49.5 dBFS, pico -40.3 dBFS
+12-02 17:03:09.990 I/Halley  ( 1614): Mic: audio 235.00 s en 235.07 s de reloj, atraso mín 70 ms, máx 72 ms, pendiente HW máx 2 de 200 ms
+12-02 17:03:10.239 I/Halley  ( 1614): Vosk: bloque prom 25 ms, máx 119 ms
+12-02 17:03:14.988 I/Halley  ( 1614): Mic: RMS prom -55.5 dBFS, máx -51.8 dBFS, pico -41.1 dBFS
+12-02 17:03:14.991 I/Halley  ( 1614): Mic: audio 240.00 s en 240.07 s de reloj, atraso mín 70 ms, máx 73 ms, pendiente HW máx 3 de 200 ms
+12-02 17:03:19.986 I/Halley  ( 1614): Mic: RMS prom -54.7 dBFS, máx -52.3 dBFS, pico -40.7 dBFS
+12-02 17:03:19.988 I/Halley  ( 1614): Mic: audio 245.00 s en 245.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 17:03:20.245 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 178 ms
+12-02 17:03:24.988 I/Halley  ( 1614): Mic: RMS prom -54.3 dBFS, máx -51.8 dBFS, pico -38.1 dBFS
+12-02 17:03:24.990 I/Halley  ( 1614): Mic: audio 250.00 s en 250.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 17:03:29.987 I/Halley  ( 1614): Mic: RMS prom -54.1 dBFS, máx -51.5 dBFS, pico -36.4 dBFS
+12-02 17:03:29.990 I/Halley  ( 1614): Mic: audio 255.00 s en 255.07 s de reloj, atraso mín 70 ms, máx 73 ms, pendiente HW máx 4 de 200 ms
+12-02 17:03:30.189 I/Halley  ( 1614): Vosk: bloque prom 27 ms, máx 172 ms
+12-02 17:03:34.987 I/Halley  ( 1614): Mic: RMS prom -54.7 dBFS, máx -50.2 dBFS, pico -37.4 dBFS
+12-02 17:03:34.988 I/Halley  ( 1614): Mic: audio 260.00 s en 260.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 17:03:39.991 I/Halley  ( 1614): Mic: RMS prom -54.1 dBFS, máx -48.3 dBFS, pico -36.6 dBFS
+12-02 17:03:39.995 I/Halley  ( 1614): Mic: audio 265.00 s en 265.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:03:40.193 I/Halley  ( 1614): Vosk: bloque prom 27 ms, máx 150 ms
+12-02 17:03:44.993 I/Halley  ( 1614): Mic: RMS prom -52.9 dBFS, máx -45.2 dBFS, pico -34.7 dBFS
+12-02 17:03:44.997 I/Halley  ( 1614): Mic: audio 270.00 s en 270.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:03:49.993 I/Halley  ( 1614): Mic: RMS prom -54.1 dBFS, máx -51.5 dBFS, pico -37.7 dBFS
+12-02 17:03:49.998 I/Halley  ( 1614): Mic: audio 275.00 s en 275.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 17:03:50.256 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 186 ms
+12-02 17:03:54.993 I/Halley  ( 1614): Mic: RMS prom -54.6 dBFS, máx -50.6 dBFS, pico -37.3 dBFS
+12-02 17:03:54.998 I/Halley  ( 1614): Mic: audio 280.00 s en 280.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 17:03:59.991 I/Halley  ( 1614): Mic: RMS prom -53.0 dBFS, máx -47.7 dBFS, pico -36.3 dBFS
+12-02 17:03:59.998 I/Halley  ( 1614): Mic: audio 285.00 s en 285.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:04:00.194 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 157 ms
+12-02 17:04:04.993 I/Halley  ( 1614): Mic: RMS prom -53.9 dBFS, máx -50.8 dBFS, pico -37.8 dBFS
+12-02 17:04:04.998 I/Halley  ( 1614): Mic: audio 290.00 s en 290.07 s de reloj, atraso mín 70 ms, máx 76 ms, pendiente HW máx 7 de 200 ms
+12-02 17:04:09.993 I/Halley  ( 1614): Mic: RMS prom -54.2 dBFS, máx -48.3 dBFS, pico -31.0 dBFS
+12-02 17:04:09.997 I/Halley  ( 1614): Mic: audio 295.00 s en 295.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:04:10.194 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 148 ms
+12-02 17:04:14.987 I/Halley  ( 1614): Mic: RMS prom -54.5 dBFS, máx -50.8 dBFS, pico -36.5 dBFS
+12-02 17:04:14.989 I/Halley  ( 1614): Mic: audio 300.00 s en 300.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:04:19.993 I/Halley  ( 1614): Mic: RMS prom -54.7 dBFS, máx -50.4 dBFS, pico -35.9 dBFS
+12-02 17:04:19.997 I/Halley  ( 1614): Mic: audio 305.00 s en 305.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:04:20.250 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 128 ms
+12-02 17:04:24.992 I/Halley  ( 1614): Mic: RMS prom -55.3 dBFS, máx -52.0 dBFS, pico -38.3 dBFS
+12-02 17:04:24.997 I/Halley  ( 1614): Mic: audio 310.00 s en 310.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-02 17:04:29.993 I/Halley  ( 1614): Mic: RMS prom -54.5 dBFS, máx -50.8 dBFS, pico -37.8 dBFS
+12-02 17:04:29.998 I/Halley  ( 1614): Mic: audio 315.00 s en 315.07 s de reloj, atraso mín 70 ms, máx 78 ms, pendiente HW máx 8 de 200 ms
+12-02 17:04:30.193 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 148 ms
+12-02 17:04:34.993 I/Halley  ( 1614): Mic: RMS prom -54.7 dBFS, máx -50.7 dBFS, pico -41.3 dBFS
+12-02 17:04:34.997 I/Halley  ( 1614): Mic: audio 320.00 s en 320.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:04:39.996 I/Halley  ( 1614): Mic: RMS prom -55.0 dBFS, máx -50.8 dBFS, pico -39.4 dBFS
+12-02 17:04:40.002 I/Halley  ( 1614): Mic: audio 325.00 s en 325.07 s de reloj, atraso mín 70 ms, máx 80 ms, pendiente HW máx 11 de 200 ms
+12-02 17:04:40.193 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 144 ms
+12-02 17:04:44.989 I/Halley  ( 1614): Mic: RMS prom -54.4 dBFS, máx -49.4 dBFS, pico -37.9 dBFS
+12-02 17:04:44.994 I/Halley  ( 1614): Mic: audio 330.00 s en 330.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:04:49.993 I/Halley  ( 1614): Mic: RMS prom -54.3 dBFS, máx -50.6 dBFS, pico -37.6 dBFS
+12-02 17:04:49.997 I/Halley  ( 1614): Mic: audio 335.00 s en 335.07 s de reloj, atraso mín 71 ms, máx 81 ms, pendiente HW máx 11 de 200 ms
+12-02 17:04:50.276 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 129 ms
+12-02 17:04:54.992 I/Halley  ( 1614): Mic: RMS prom -54.2 dBFS, máx -51.0 dBFS, pico -36.1 dBFS
+12-02 17:04:54.997 I/Halley  ( 1614): Mic: audio 340.00 s en 340.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:04:59.992 I/Halley  ( 1614): Mic: RMS prom -54.4 dBFS, máx -50.5 dBFS, pico -37.7 dBFS
+12-02 17:04:59.997 I/Halley  ( 1614): Mic: audio 345.00 s en 345.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:00.193 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 135 ms
+12-02 17:05:04.994 I/Halley  ( 1614): Mic: RMS prom -53.2 dBFS, máx -49.3 dBFS, pico -37.6 dBFS
+12-02 17:05:04.999 I/Halley  ( 1614): Mic: audio 350.00 s en 350.08 s de reloj, atraso mín 70 ms, máx 76 ms, pendiente HW máx 6 de 200 ms
+12-02 17:05:09.993 I/Halley  ( 1614): Mic: RMS prom -54.1 dBFS, máx -49.8 dBFS, pico -38.0 dBFS
+12-02 17:05:09.999 I/Halley  ( 1614): Mic: audio 355.00 s en 355.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:10.193 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 129 ms
+12-02 17:05:14.993 I/Halley  ( 1614): Mic: RMS prom -58.6 dBFS, máx -55.5 dBFS, pico -41.7 dBFS
+12-02 17:05:14.998 I/Halley  ( 1614): Mic: audio 360.00 s en 360.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:19.993 I/Halley  ( 1614): Mic: RMS prom -58.9 dBFS, máx -53.3 dBFS, pico -42.4 dBFS
+12-02 17:05:19.997 I/Halley  ( 1614): Mic: audio 365.00 s en 365.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:20.267 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 143 ms
+12-02 17:05:24.993 I/Halley  ( 1614): Mic: RMS prom -49.9 dBFS, máx -45.9 dBFS, pico -33.5 dBFS
+12-02 17:05:24.998 I/Halley  ( 1614): Mic: audio 370.00 s en 370.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:29.994 I/Halley  ( 1614): Mic: RMS prom -49.9 dBFS, máx -45.7 dBFS, pico -33.4 dBFS
+12-02 17:05:29.999 I/Halley  ( 1614): Mic: audio 375.00 s en 375.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:30.194 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 166 ms
+12-02 17:05:34.992 I/Halley  ( 1614): Mic: RMS prom -48.7 dBFS, máx -45.0 dBFS, pico -32.9 dBFS
+12-02 17:05:34.997 I/Halley  ( 1614): Mic: audio 380.00 s en 380.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:39.993 I/Halley  ( 1614): Mic: RMS prom -48.8 dBFS, máx -45.4 dBFS, pico -34.1 dBFS
+12-02 17:05:39.999 I/Halley  ( 1614): Mic: audio 385.00 s en 385.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:40.193 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 146 ms
+12-02 17:05:44.993 I/Halley  ( 1614): Mic: RMS prom -49.1 dBFS, máx -45.3 dBFS, pico -34.8 dBFS
+12-02 17:05:44.998 I/Halley  ( 1614): Mic: audio 390.00 s en 390.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:49.993 I/Halley  ( 1614): Mic: RMS prom -47.9 dBFS, máx -45.7 dBFS, pico -34.0 dBFS
+12-02 17:05:49.998 I/Halley  ( 1614): Mic: audio 395.00 s en 395.07 s de reloj, atraso mín 70 ms, máx 77 ms, pendiente HW máx 7 de 200 ms
+12-02 17:05:50.260 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 128 ms
+12-02 17:05:54.993 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -45.6 dBFS, pico -32.9 dBFS
+12-02 17:05:54.998 I/Halley  ( 1614): Mic: audio 400.00 s en 400.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:05:59.993 I/Halley  ( 1614): Mic: RMS prom -48.1 dBFS, máx -45.5 dBFS, pico -33.5 dBFS
+12-02 17:05:59.998 I/Halley  ( 1614): Mic: audio 405.00 s en 405.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:06:00.193 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 152 ms
+12-02 17:06:04.993 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -45.6 dBFS, pico -32.3 dBFS
+12-02 17:06:04.998 I/Halley  ( 1614): Mic: audio 410.00 s en 410.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:06:09.993 I/Halley  ( 1614): Mic: RMS prom -50.0 dBFS, máx -43.9 dBFS, pico -32.6 dBFS
+12-02 17:06:09.998 I/Halley  ( 1614): Mic: audio 415.00 s en 415.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:06:10.194 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 139 ms
+12-02 17:06:14.993 I/Halley  ( 1614): Mic: RMS prom -48.3 dBFS, máx -43.5 dBFS, pico -32.8 dBFS
+12-02 17:06:14.999 I/Halley  ( 1614): Mic: audio 420.00 s en 420.08 s de reloj, atraso mín 71 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 17:06:19.993 I/Halley  ( 1614): Mic: RMS prom -48.0 dBFS, máx -43.9 dBFS, pico -32.9 dBFS
+12-02 17:06:19.998 I/Halley  ( 1614): Mic: audio 425.00 s en 425.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:06:20.257 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 158 ms
+12-02 17:06:24.549 I/Halley  ( 1614): Vosk final: "gana"
+12-02 17:06:24.993 I/Halley  ( 1614): Mic: RMS prom -49.4 dBFS, máx -45.6 dBFS, pico -33.9 dBFS
+12-02 17:06:24.998 I/Halley  ( 1614): Mic: audio 430.00 s en 430.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:06:29.630 I/Halley  ( 1614): Vosk final: "amor"
+12-02 17:06:29.993 I/Halley  ( 1614): Mic: RMS prom -48.8 dBFS, máx -45.8 dBFS, pico -32.2 dBFS
+12-02 17:06:29.998 I/Halley  ( 1614): Mic: audio 435.00 s en 435.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 17:06:30.194 I/Halley  ( 1614): Vosk: bloque prom 31 ms, máx 207 ms
+12-02 17:06:34.989 I/Halley  ( 1614): Mic: RMS prom -49.2 dBFS, máx -46.0 dBFS, pico -33.1 dBFS
+12-02 17:06:34.993 I/Halley  ( 1614): Mic: audio 440.00 s en 440.07 s de reloj, atraso mín 70 ms, máx 76 ms, pendiente HW máx 6 de 200 ms
+12-02 17:06:39.731 I/Halley  ( 1614): Vosk final: "amor"
+12-02 17:06:39.993 I/Halley  ( 1614): Mic: RMS prom -48.9 dBFS, máx -45.5 dBFS, pico -32.6 dBFS
+12-02 17:06:39.997 I/Halley  ( 1614): Mic: audio 445.00 s en 445.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:06:40.193 I/Halley  ( 1614): Vosk: bloque prom 31 ms, máx 178 ms
+12-02 17:06:44.994 I/Halley  ( 1614): Mic: RMS prom -48.6 dBFS, máx -45.6 dBFS, pico -32.6 dBFS
+12-02 17:06:44.998 I/Halley  ( 1614): Mic: audio 450.00 s en 450.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:06:49.989 I/Halley  ( 1614): Mic: RMS prom -49.3 dBFS, máx -45.9 dBFS, pico -33.7 dBFS
+12-02 17:06:49.993 I/Halley  ( 1614): Mic: audio 455.00 s en 455.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 17:06:50.243 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 184 ms
+12-02 17:06:54.990 I/Halley  ( 1614): Mic: RMS prom -48.4 dBFS, máx -45.8 dBFS, pico -33.9 dBFS
+12-02 17:06:54.992 I/Halley  ( 1614): Mic: audio 460.00 s en 460.07 s de reloj, atraso mín 71 ms, máx 77 ms, pendiente HW máx 7 de 200 ms
+12-02 17:06:59.991 I/Halley  ( 1614): Mic: RMS prom -48.0 dBFS, máx -45.5 dBFS, pico -33.0 dBFS
+12-02 17:06:59.993 I/Halley  ( 1614): Mic: audio 465.00 s en 465.07 s de reloj, atraso mín 71 ms, máx 85 ms, pendiente HW máx 15 de 200 ms
+12-02 17:07:00.193 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 143 ms
+12-02 17:07:04.969 I/Halley  ( 1614): Vosk final: "gana"
+12-02 17:07:04.992 I/Halley  ( 1614): Mic: RMS prom -48.6 dBFS, máx -46.2 dBFS, pico -33.9 dBFS
+12-02 17:07:04.995 I/Halley  ( 1614): Mic: audio 470.00 s en 470.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:07:08.256 I/Halley  ( 1614): Vosk final: "amor"
+12-02 17:07:09.993 I/Halley  ( 1614): Mic: RMS prom -48.3 dBFS, máx -44.8 dBFS, pico -32.7 dBFS
+12-02 17:07:09.998 I/Halley  ( 1614): Mic: audio 475.00 s en 475.07 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:07:10.194 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 178 ms
+12-02 17:07:14.993 I/Halley  ( 1614): Mic: RMS prom -47.3 dBFS, máx -44.2 dBFS, pico -31.3 dBFS
+12-02 17:07:14.998 I/Halley  ( 1614): Mic: audio 480.00 s en 480.07 s de reloj, atraso mín 71 ms, máx 80 ms, pendiente HW máx 10 de 200 ms
+12-02 17:07:19.993 I/Halley  ( 1614): Mic: RMS prom -49.8 dBFS, máx -43.3 dBFS, pico -31.2 dBFS
+12-02 17:07:19.997 I/Halley  ( 1614): Mic: audio 485.00 s en 485.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 17:07:20.276 I/Halley  ( 1614): Vosk: bloque prom 30 ms, máx 174 ms
+12-02 17:07:24.993 I/Halley  ( 1614): Mic: RMS prom -50.8 dBFS, máx -45.6 dBFS, pico -33.4 dBFS
+12-02 17:07:24.998 I/Halley  ( 1614): Mic: audio 490.00 s en 490.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 17:07:27.324 D/Halley  ( 1614): onStartCommand action=com.luiscoronel.halley.action.PAUSE
+12-02 17:07:27.400 D/Halley  ( 1614): Estado: PAUSED
+12-02 17:07:27.610 I/Halley  ( 1614): Mic (parcial, 24 bloques): RMS prom -47.7 dBFS, máx -45.7 dBFS, pico -33.1 dBFS
+12-02 17:07:27.612 I/Halley  ( 1614): Mic (parcial, 24 bloques): audio 492.40 s en 492.47 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 17:07:27.612 D/Halley  ( 1614): Micrófono liberado

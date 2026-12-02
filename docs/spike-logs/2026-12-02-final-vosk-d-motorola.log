@@ -1,0 +1,380 @@
+--------- beginning of main
+12-02 15:26:21.951 D/Halley  ( 1614): onStartCommand action=com.luiscoronel.halley.action.START
+12-02 15:26:21.994 D/Halley  ( 1614): Servicio en primer plano
+12-02 15:26:21.997 I/Halley  ( 1614): Motor de palabra clave: vosk
+12-02 15:26:22.051 I/Halley  ( 1614): Modelo de Vosk copiado/verificado en 26 ms
+12-02 15:26:23.791 I/Halley  ( 1614): TTS inicializado en 1775 ms
+12-02 15:26:24.481 I/Halley  ( 1614): Modelo de Vosk cargado en 2429 ms
+12-02 15:26:25.449 I/Halley  ( 1614): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-02 15:26:25.759 I/Halley  ( 1614): Micrófono abierto en 53 ms
+12-02 15:26:25.949 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:26:30.919 I/Halley  ( 1614): Mic: RMS prom -67.0 dBFS, máx -61.4 dBFS, pico -41.1 dBFS
+12-02 15:26:30.925 I/Halley  ( 1614): Mic: audio 5.00 s en 5.16 s de reloj, atraso mín 153 ms, máx 157 ms, pendiente HW máx 24 de 200 ms
+12-02 15:26:35.919 I/Halley  ( 1614): Mic: RMS prom -58.0 dBFS, máx -42.0 dBFS, pico -22.7 dBFS
+12-02 15:26:35.923 I/Halley  ( 1614): Mic: audio 10.00 s en 10.16 s de reloj, atraso mín 153 ms, máx 173 ms, pendiente HW máx 40 de 200 ms
+12-02 15:26:35.980 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 271 ms
+12-02 15:26:40.925 I/Halley  ( 1614): Mic: RMS prom -62.6 dBFS, máx -48.9 dBFS, pico -33.2 dBFS
+12-02 15:26:40.936 I/Halley  ( 1614): Mic: audio 15.00 s en 15.16 s de reloj, atraso mín 153 ms, máx 157 ms, pendiente HW máx 24 de 200 ms
+12-02 15:26:45.915 I/Halley  ( 1614): Mic: RMS prom -66.7 dBFS, máx -64.4 dBFS, pico -52.7 dBFS
+12-02 15:26:45.918 I/Halley  ( 1614): Mic: audio 20.00 s en 20.15 s de reloj, atraso mín 153 ms, máx 177 ms, pendiente HW máx 43 de 200 ms
+12-02 15:26:45.954 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 131 ms
+12-02 15:26:50.921 I/Halley  ( 1614): Mic: RMS prom -67.7 dBFS, máx -64.5 dBFS, pico -53.8 dBFS
+12-02 15:26:50.943 I/Halley  ( 1614): Mic: audio 25.00 s en 25.16 s de reloj, atraso mín 153 ms, máx 159 ms, pendiente HW máx 27 de 200 ms
+12-02 15:26:55.930 I/Halley  ( 1614): Mic: RMS prom -67.3 dBFS, máx -60.6 dBFS, pico -40.0 dBFS
+12-02 15:26:55.941 I/Halley  ( 1614): Mic: audio 30.00 s en 30.16 s de reloj, atraso mín 154 ms, máx 159 ms, pendiente HW máx 26 de 200 ms
+12-02 15:26:56.064 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 209 ms
+12-02 15:27:00.926 I/Halley  ( 1614): Mic: RMS prom -62.6 dBFS, máx -52.7 dBFS, pico -29.5 dBFS
+12-02 15:27:00.938 I/Halley  ( 1614): Mic: audio 35.00 s en 35.16 s de reloj, atraso mín 153 ms, máx 161 ms, pendiente HW máx 28 de 200 ms
+12-02 15:27:05.926 I/Halley  ( 1614): Mic: RMS prom -67.0 dBFS, máx -63.3 dBFS, pico -51.8 dBFS
+12-02 15:27:05.938 I/Halley  ( 1614): Mic: audio 40.00 s en 40.16 s de reloj, atraso mín 154 ms, máx 158 ms, pendiente HW máx 25 de 200 ms
+12-02 15:27:06.079 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 140 ms
+12-02 15:27:10.926 I/Halley  ( 1614): Mic: RMS prom -66.4 dBFS, máx -62.8 dBFS, pico -50.3 dBFS
+12-02 15:27:10.939 I/Halley  ( 1614): Mic: audio 45.00 s en 45.16 s de reloj, atraso mín 153 ms, máx 157 ms, pendiente HW máx 24 de 200 ms
+12-02 15:27:15.929 I/Halley  ( 1614): Mic: RMS prom -66.7 dBFS, máx -63.9 dBFS, pico -51.0 dBFS
+12-02 15:27:15.942 I/Halley  ( 1614): Mic: audio 50.00 s en 50.16 s de reloj, atraso mín 153 ms, máx 158 ms, pendiente HW máx 25 de 200 ms
+12-02 15:27:15.948 I/Halley  ( 1614): Vosk: bloque prom 27 ms, máx 137 ms
+12-02 15:27:20.925 I/Halley  ( 1614): Mic: RMS prom -65.6 dBFS, máx -60.5 dBFS, pico -44.0 dBFS
+12-02 15:27:20.939 I/Halley  ( 1614): Mic: audio 55.00 s en 55.16 s de reloj, atraso mín 153 ms, máx 158 ms, pendiente HW máx 26 de 200 ms
+12-02 15:27:25.925 I/Halley  ( 1614): Mic: RMS prom -67.4 dBFS, máx -61.4 dBFS, pico -45.7 dBFS
+12-02 15:27:25.937 I/Halley  ( 1614): Mic: audio 60.00 s en 60.16 s de reloj, atraso mín 154 ms, máx 162 ms, pendiente HW máx 30 de 200 ms
+12-02 15:27:26.009 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 121 ms
+12-02 15:27:30.925 I/Halley  ( 1614): Mic: RMS prom -64.7 dBFS, máx -50.8 dBFS, pico -35.5 dBFS
+12-02 15:27:30.937 I/Halley  ( 1614): Mic: audio 65.00 s en 65.16 s de reloj, atraso mín 154 ms, máx 157 ms, pendiente HW máx 24 de 200 ms
+12-02 15:27:35.926 I/Halley  ( 1614): Mic: RMS prom -61.9 dBFS, máx -48.3 dBFS, pico -32.3 dBFS
+12-02 15:27:35.938 I/Halley  ( 1614): Mic: audio 70.00 s en 70.16 s de reloj, atraso mín 153 ms, máx 157 ms, pendiente HW máx 24 de 200 ms
+12-02 15:27:36.000 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 120 ms
+12-02 15:27:38.301 I/Halley  ( 2563): FINAL VOSK D: INTENTOS
+12-02 15:27:40.925 I/Halley  ( 1614): Mic: RMS prom -62.3 dBFS, máx -50.0 dBFS, pico -31.4 dBFS
+12-02 15:27:40.941 I/Halley  ( 1614): Mic: audio 75.00 s en 75.16 s de reloj, atraso mín 153 ms, máx 159 ms, pendiente HW máx 27 de 200 ms
+12-02 15:27:42.112 I/Halley  ( 1614): Mic (parcial, 11 bloques): RMS prom -46.1 dBFS, máx -38.7 dBFS, pico -23.4 dBFS
+12-02 15:27:42.123 I/Halley  ( 1614): Mic (parcial, 11 bloques): audio 76.10 s en 76.26 s de reloj, atraso mín 153 ms, máx 157 ms, pendiente HW máx 24 de 200 ms
+12-02 15:27:42.123 D/Halley  ( 1614): Micrófono liberado
+12-02 15:27:42.134 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:27:42.322 I/Halley  ( 1614): Beep terminado a 325 ms de la detección
+12-02 15:27:42.961 I/Halley  ( 1614): TTS empezó a hablar a 637 ms de pedirlo
+12-02 15:27:43.672 I/Halley  ( 1614): Respuesta terminada a 1674 ms de la detección
+12-02 15:27:43.750 I/Halley  ( 1614): Micrófono abierto en 34 ms
+12-02 15:27:43.903 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:27:47.426 I/Halley  ( 1614): Mic (parcial, 35 bloques): RMS prom -52.2 dBFS, máx -41.9 dBFS, pico -28.1 dBFS
+12-02 15:27:47.435 I/Halley  ( 1614): Mic (parcial, 35 bloques): audio 3.50 s en 3.58 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-02 15:27:47.435 D/Halley  ( 1614): Micrófono liberado
+12-02 15:27:47.446 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:27:47.622 I/Halley  ( 1614): Beep terminado a 343 ms de la detección
+12-02 15:27:47.637 I/Halley  ( 1614): TTS empezó a hablar a 12 ms de pedirlo
+12-02 15:27:48.325 I/Halley  ( 1614): Respuesta terminada a 1046 ms de la detección
+12-02 15:27:48.405 I/Halley  ( 1614): Micrófono abierto en 37 ms
+12-02 15:27:48.553 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:27:49.091 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 157 ms
+12-02 15:27:51.270 I/Halley  ( 1614): Mic (parcial, 27 bloques): RMS prom -53.0 dBFS, máx -44.7 dBFS, pico -32.3 dBFS
+12-02 15:27:51.280 I/Halley  ( 1614): Mic (parcial, 27 bloques): audio 2.70 s en 2.78 s de reloj, atraso mín 77 ms, máx 80 ms, pendiente HW máx 4 de 200 ms
+12-02 15:27:51.280 D/Halley  ( 1614): Micrófono liberado
+12-02 15:27:51.287 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:27:51.471 I/Halley  ( 1614): Beep terminado a 330 ms de la detección
+12-02 15:27:51.483 I/Halley  ( 1614): TTS empezó a hablar a 10 ms de pedirlo
+12-02 15:27:52.159 I/Halley  ( 1614): Respuesta terminada a 1018 ms de la detección
+12-02 15:27:52.248 I/Halley  ( 1614): Micrófono abierto en 39 ms
+12-02 15:27:52.384 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:27:54.727 I/Halley  ( 1614): Mic (parcial, 23 bloques): RMS prom -55.9 dBFS, máx -48.2 dBFS, pico -37.0 dBFS
+12-02 15:27:54.737 I/Halley  ( 1614): Mic (parcial, 23 bloques): audio 2.30 s en 2.37 s de reloj, atraso mín 70 ms, máx 73 ms, pendiente HW máx 4 de 200 ms
+12-02 15:27:54.737 D/Halley  ( 1614): Micrófono liberado
+12-02 15:27:54.743 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:27:54.919 I/Halley  ( 1614): Beep terminado a 343 ms de la detección
+12-02 15:27:54.942 I/Halley  ( 1614): TTS empezó a hablar a 20 ms de pedirlo
+12-02 15:27:55.616 I/Halley  ( 1614): Respuesta terminada a 1040 ms de la detección
+12-02 15:27:55.672 I/Halley  ( 1614): Micrófono abierto en 25 ms
+12-02 15:27:55.813 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:27:59.051 I/Halley  ( 1614): Mic (parcial, 32 bloques): RMS prom -57.2 dBFS, máx -48.1 dBFS, pico -34.3 dBFS
+12-02 15:27:59.063 I/Halley  ( 1614): Mic (parcial, 32 bloques): audio 3.20 s en 3.28 s de reloj, atraso mín 75 ms, máx 80 ms, pendiente HW máx 4 de 200 ms
+12-02 15:27:59.064 D/Halley  ( 1614): Micrófono liberado
+12-02 15:27:59.076 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:27:59.252 I/Halley  ( 1614): Beep terminado a 325 ms de la detección
+12-02 15:27:59.276 I/Halley  ( 1614): TTS empezó a hablar a 20 ms de pedirlo
+12-02 15:27:59.959 I/Halley  ( 1614): Respuesta terminada a 1032 ms de la detección
+12-02 15:28:00.041 I/Halley  ( 1614): Micrófono abierto en 40 ms
+12-02 15:28:00.183 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:02.714 I/Halley  ( 1614): Mic (parcial, 25 bloques): RMS prom -54.5 dBFS, máx -44.8 dBFS, pico -32.9 dBFS
+12-02 15:28:02.725 I/Halley  ( 1614): Mic (parcial, 25 bloques): audio 2.50 s en 2.57 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:02.726 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:02.733 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:02.911 I/Halley  ( 1614): Beep terminado a 330 ms de la detección
+12-02 15:28:02.931 I/Halley  ( 1614): TTS empezó a hablar a 16 ms de pedirlo
+12-02 15:28:03.615 I/Halley  ( 1614): Respuesta terminada a 1035 ms de la detección
+12-02 15:28:03.697 I/Halley  ( 1614): Micrófono abierto en 36 ms
+12-02 15:28:03.833 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:04.154 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 85 ms
+12-02 15:28:06.367 I/Halley  ( 1614): Mic (parcial, 25 bloques): RMS prom -55.2 dBFS, máx -46.7 dBFS, pico -35.5 dBFS
+12-02 15:28:06.377 I/Halley  ( 1614): Mic (parcial, 25 bloques): audio 2.50 s en 2.58 s de reloj, atraso mín 75 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:06.377 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:06.385 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:06.567 I/Halley  ( 1614): Beep terminado a 329 ms de la detección
+12-02 15:28:06.602 I/Halley  ( 1614): TTS empezó a hablar a 33 ms de pedirlo
+12-02 15:28:07.288 I/Halley  ( 1614): Respuesta terminada a 1051 ms de la detección
+12-02 15:28:07.371 I/Halley  ( 1614): Micrófono abierto en 35 ms
+12-02 15:28:07.516 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:09.548 I/Halley  ( 1614): Mic (parcial, 20 bloques): RMS prom -56.0 dBFS, máx -48.3 dBFS, pico -34.7 dBFS
+12-02 15:28:09.559 I/Halley  ( 1614): Mic (parcial, 20 bloques): audio 2.00 s en 2.08 s de reloj, atraso mín 76 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:09.560 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:09.569 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:09.750 I/Halley  ( 1614): Beep terminado a 332 ms de la detección
+12-02 15:28:09.793 I/Halley  ( 1614): TTS empezó a hablar a 39 ms de pedirlo
+12-02 15:28:10.483 I/Halley  ( 1614): Respuesta terminada a 1066 ms de la detección
+12-02 15:28:10.578 I/Halley  ( 1614): Micrófono abierto en 47 ms
+12-02 15:28:10.721 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:12.838 I/Halley  ( 1614): Mic (parcial, 21 bloques): RMS prom -56.9 dBFS, máx -49.2 dBFS, pico -37.4 dBFS
+12-02 15:28:12.842 I/Halley  ( 1614): Mic (parcial, 21 bloques): audio 2.10 s en 2.18 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:12.842 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:12.847 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:13.024 I/Halley  ( 1614): Beep terminado a 298 ms de la detección
+12-02 15:28:13.041 I/Halley  ( 1614): TTS empezó a hablar a 15 ms de pedirlo
+12-02 15:28:13.751 I/Halley  ( 1614): Respuesta terminada a 1025 ms de la detección
+12-02 15:28:13.844 I/Halley  ( 1614): Micrófono abierto en 49 ms
+12-02 15:28:13.978 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:15.995 I/Halley  ( 1614): Mic (parcial, 20 bloques): RMS prom -56.0 dBFS, máx -48.3 dBFS, pico -36.6 dBFS
+12-02 15:28:15.998 I/Halley  ( 1614): Mic (parcial, 20 bloques): audio 2.00 s en 2.07 s de reloj, atraso mín 70 ms, máx 73 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:15.998 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:16.003 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:16.183 I/Halley  ( 1614): Beep terminado a 279 ms de la detección
+12-02 15:28:16.206 I/Halley  ( 1614): TTS empezó a hablar a 20 ms de pedirlo
+12-02 15:28:16.903 I/Halley  ( 1614): Respuesta terminada a 999 ms de la detección
+12-02 15:28:17.003 I/Halley  ( 1614): Micrófono abierto en 56 ms
+12-02 15:28:17.136 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:19.238 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 98 ms
+12-02 15:28:19.687 I/Halley  ( 1614): Mic (parcial, 25 bloques): RMS prom -55.3 dBFS, máx -45.4 dBFS, pico -34.5 dBFS
+12-02 15:28:19.698 I/Halley  ( 1614): Mic (parcial, 25 bloques): audio 2.50 s en 2.58 s de reloj, atraso mín 79 ms, máx 83 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:19.699 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:19.707 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:19.892 I/Halley  ( 1614): Beep terminado a 337 ms de la detección
+12-02 15:28:19.912 I/Halley  ( 1614): TTS empezó a hablar a 16 ms de pedirlo
+12-02 15:28:20.599 I/Halley  ( 1614): Respuesta terminada a 1044 ms de la detección
+12-02 15:28:20.674 I/Halley  ( 1614): Micrófono abierto en 31 ms
+12-02 15:28:20.809 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:22.854 I/Halley  ( 1614): Mic (parcial, 20 bloques): RMS prom -55.3 dBFS, máx -46.3 dBFS, pico -32.8 dBFS
+12-02 15:28:22.863 I/Halley  ( 1614): Mic (parcial, 20 bloques): audio 2.00 s en 2.07 s de reloj, atraso mín 73 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:22.864 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:22.871 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:23.057 I/Halley  ( 1614): Beep terminado a 337 ms de la detección
+12-02 15:28:23.093 I/Halley  ( 1614): TTS empezó a hablar a 32 ms de pedirlo
+12-02 15:28:23.761 I/Halley  ( 1614): Respuesta terminada a 1041 ms de la detección
+12-02 15:28:23.840 I/Halley  ( 1614): Micrófono abierto en 34 ms
+12-02 15:28:24.015 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:26.019 I/Halley  ( 1614): Mic (parcial, 20 bloques): RMS prom -53.6 dBFS, máx -44.9 dBFS, pico -31.9 dBFS
+12-02 15:28:26.030 I/Halley  ( 1614): Mic (parcial, 20 bloques): audio 2.00 s en 2.08 s de reloj, atraso mín 80 ms, máx 83 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:26.030 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:26.039 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:26.226 I/Halley  ( 1614): Beep terminado a 338 ms de la detección
+12-02 15:28:26.242 I/Halley  ( 1614): TTS empezó a hablar a 13 ms de pedirlo
+12-02 15:28:26.949 I/Halley  ( 1614): Respuesta terminada a 1062 ms de la detección
+12-02 15:28:27.037 I/Halley  ( 1614): Micrófono abierto en 41 ms
+12-02 15:28:27.159 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:29.218 I/Halley  ( 1614): Mic (parcial, 20 bloques): RMS prom -54.8 dBFS, máx -46.2 dBFS, pico -33.9 dBFS
+12-02 15:28:29.226 I/Halley  ( 1614): Mic (parcial, 20 bloques): audio 2.00 s en 2.07 s de reloj, atraso mín 73 ms, máx 80 ms, pendiente HW máx 6 de 200 ms
+12-02 15:28:29.226 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:29.234 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:29.422 I/Halley  ( 1614): Beep terminado a 345 ms de la detección
+12-02 15:28:29.440 I/Halley  ( 1614): TTS empezó a hablar a 15 ms de pedirlo
+12-02 15:28:30.131 I/Halley  ( 1614): Respuesta terminada a 1053 ms de la detección
+12-02 15:28:30.217 I/Halley  ( 1614): Micrófono abierto en 42 ms
+12-02 15:28:30.347 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:32.193 I/Halley  ( 1614): Mic (parcial, 18 bloques): RMS prom -55.7 dBFS, máx -46.5 dBFS, pico -32.3 dBFS
+12-02 15:28:32.203 I/Halley  ( 1614): Mic (parcial, 18 bloques): audio 1.80 s en 1.87 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-02 15:28:32.203 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:32.213 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:32.391 I/Halley  ( 1614): Beep terminado a 328 ms de la detección
+12-02 15:28:32.414 I/Halley  ( 1614): TTS empezó a hablar a 20 ms de pedirlo
+12-02 15:28:33.108 I/Halley  ( 1614): Respuesta terminada a 1046 ms de la detección
+12-02 15:28:33.188 I/Halley  ( 1614): Micrófono abierto en 40 ms
+12-02 15:28:33.315 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:35.366 I/Halley  ( 1614): Mic (parcial, 20 bloques): RMS prom -54.6 dBFS, máx -46.2 dBFS, pico -32.6 dBFS
+12-02 15:28:35.378 I/Halley  ( 1614): Mic (parcial, 20 bloques): audio 2.00 s en 2.07 s de reloj, atraso mín 72 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:35.378 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:35.383 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:35.562 I/Halley  ( 1614): Beep terminado a 330 ms de la detección
+12-02 15:28:35.580 I/Halley  ( 1614): TTS empezó a hablar a 15 ms de pedirlo
+12-02 15:28:36.272 I/Halley  ( 1614): Respuesta terminada a 1040 ms de la detección
+12-02 15:28:36.346 I/Halley  ( 1614): Micrófono abierto en 31 ms
+12-02 15:28:36.461 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:36.819 I/Halley  ( 1614): Vosk: bloque prom 27 ms, máx 95 ms
+12-02 15:28:38.312 I/Halley  ( 1614): Mic (parcial, 18 bloques): RMS prom -55.1 dBFS, máx -48.5 dBFS, pico -35.8 dBFS
+12-02 15:28:38.321 I/Halley  ( 1614): Mic (parcial, 18 bloques): audio 1.80 s en 1.87 s de reloj, atraso mín 69 ms, máx 72 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:38.322 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:38.331 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:38.502 I/Halley  ( 1614): Beep terminado a 314 ms de la detección
+12-02 15:28:38.520 I/Halley  ( 1614): TTS empezó a hablar a 15 ms de pedirlo
+12-02 15:28:39.223 I/Halley  ( 1614): Respuesta terminada a 1035 ms de la detección
+12-02 15:28:39.298 I/Halley  ( 1614): Micrófono abierto en 33 ms
+12-02 15:28:39.411 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:41.081 I/Halley  ( 1614): Mic (parcial, 16 bloques): RMS prom -55.0 dBFS, máx -46.7 dBFS, pico -32.3 dBFS
+12-02 15:28:41.094 I/Halley  ( 1614): Mic (parcial, 16 bloques): audio 1.60 s en 1.68 s de reloj, atraso mín 77 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:41.095 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:41.102 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:41.275 I/Halley  ( 1614): Beep terminado a 336 ms de la detección
+12-02 15:28:41.290 I/Halley  ( 1614): TTS empezó a hablar a 13 ms de pedirlo
+12-02 15:28:41.990 I/Halley  ( 1614): Respuesta terminada a 1051 ms de la detección
+12-02 15:28:42.089 I/Halley  ( 1614): Micrófono abierto en 49 ms
+12-02 15:28:42.190 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:44.235 I/Halley  ( 1614): Mic (parcial, 20 bloques): RMS prom -55.6 dBFS, máx -46.7 dBFS, pico -32.6 dBFS
+12-02 15:28:44.248 I/Halley  ( 1614): Mic (parcial, 20 bloques): audio 2.00 s en 2.07 s de reloj, atraso mín 73 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-02 15:28:44.248 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:44.254 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:44.434 I/Halley  ( 1614): Beep terminado a 299 ms de la detección
+12-02 15:28:44.461 I/Halley  ( 1614): TTS empezó a hablar a 24 ms de pedirlo
+12-02 15:28:45.141 I/Halley  ( 1614): Respuesta terminada a 1005 ms de la detección
+12-02 15:28:45.258 I/Halley  ( 1614): Micrófono abierto en 72 ms
+12-02 15:28:45.376 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:47.228 I/Halley  ( 1614): Mic (parcial, 18 bloques): RMS prom -57.2 dBFS, máx -49.6 dBFS, pico -36.0 dBFS
+12-02 15:28:47.236 I/Halley  ( 1614): Mic (parcial, 18 bloques): audio 1.80 s en 1.87 s de reloj, atraso mín 69 ms, máx 73 ms, pendiente HW máx 5 de 200 ms
+12-02 15:28:47.236 D/Halley  ( 1614): Micrófono liberado
+12-02 15:28:47.246 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:28:47.413 I/Halley  ( 1614): Beep terminado a 310 ms de la detección
+12-02 15:28:47.430 I/Halley  ( 1614): TTS empezó a hablar a 14 ms de pedirlo
+12-02 15:28:48.116 I/Halley  ( 1614): Respuesta terminada a 1013 ms de la detección
+12-02 15:28:48.206 I/Halley  ( 1614): Micrófono abierto en 43 ms
+12-02 15:28:48.327 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:28:49.189 I/Halley  ( 2755): FINAL VOSK D: TRAMPA 1
+12-02 15:28:51.949 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 94 ms
+12-02 15:28:53.289 I/Halley  ( 1614): Mic: RMS prom -57.6 dBFS, máx -45.9 dBFS, pico -33.2 dBFS
+12-02 15:28:53.301 I/Halley  ( 1614): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 15:28:54.749 I/Halley  ( 1614): Vosk final: "ganas"
+12-02 15:28:58.289 I/Halley  ( 1614): Mic: RMS prom -55.7 dBFS, máx -43.1 dBFS, pico -31.0 dBFS
+12-02 15:28:58.302 I/Halley  ( 1614): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 6 de 200 ms
+12-02 15:28:59.548 I/Halley  ( 1614): Vosk final: "amor gana"
+12-02 15:29:01.942 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 140 ms
+12-02 15:29:03.168 I/Halley  ( 1614): Vosk final: "amor gana"
+12-02 15:29:03.289 I/Halley  ( 1614): Mic: RMS prom -56.9 dBFS, máx -48.2 dBFS, pico -23.4 dBFS
+12-02 15:29:03.301 I/Halley  ( 1614): Mic: audio 15.00 s en 15.07 s de reloj, atraso mín 72 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 15:29:06.551 I/Halley  ( 1614): Vosk final: "amor gana"
+12-02 15:29:08.288 I/Halley  ( 1614): Mic: RMS prom -57.8 dBFS, máx -49.3 dBFS, pico -38.1 dBFS
+12-02 15:29:08.303 I/Halley  ( 1614): Mic: audio 20.00 s en 20.07 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:29:09.457 I/Halley  ( 1614): Vosk final: "amor gana"
+12-02 15:29:11.107 I/Halley  ( 2763): FINAL VOSK D: TRAMPA 2
+12-02 15:29:11.885 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 85 ms
+12-02 15:29:13.279 I/Halley  ( 1614): Mic: RMS prom -59.8 dBFS, máx -48.0 dBFS, pico -32.1 dBFS
+12-02 15:29:13.283 I/Halley  ( 1614): Mic: audio 25.00 s en 25.07 s de reloj, atraso mín 71 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 15:29:17.857 I/Halley  ( 1614): Vosk final: "mañana"
+12-02 15:29:18.288 I/Halley  ( 1614): Mic: RMS prom -52.2 dBFS, máx -44.1 dBFS, pico -33.1 dBFS
+12-02 15:29:18.302 I/Halley  ( 1614): Mic: audio 30.00 s en 30.07 s de reloj, atraso mín 72 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 15:29:21.948 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 112 ms
+12-02 15:29:22.343 I/Halley  ( 1614): Vosk final: "gana"
+12-02 15:29:23.289 I/Halley  ( 1614): Mic: RMS prom -54.4 dBFS, máx -47.0 dBFS, pico -31.7 dBFS
+12-02 15:29:23.300 I/Halley  ( 1614): Mic: audio 35.00 s en 35.07 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 15:29:23.545 I/Halley  ( 1614): Vosk final: "mañana"
+12-02 15:29:27.962 I/Halley  ( 1614): Vosk final: "mañana"
+12-02 15:29:28.289 I/Halley  ( 1614): Mic: RMS prom -53.5 dBFS, máx -45.6 dBFS, pico -35.5 dBFS
+12-02 15:29:28.301 I/Halley  ( 1614): Mic: audio 40.00 s en 40.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:29:31.941 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 97 ms
+12-02 15:29:33.010 I/Halley  ( 1614): Vosk final: "mañana"
+12-02 15:29:33.282 I/Halley  ( 1614): Mic: RMS prom -55.6 dBFS, máx -49.7 dBFS, pico -34.4 dBFS
+12-02 15:29:33.286 I/Halley  ( 1614): Mic: audio 45.00 s en 45.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:29:37.093 I/Halley  ( 1614): Vosk final: "mañana"
+12-02 15:29:37.647 I/Halley  ( 2770): FINAL VOSK D: TRAMPA 3
+12-02 15:29:38.289 I/Halley  ( 1614): Mic: RMS prom -53.8 dBFS, máx -45.5 dBFS, pico -35.4 dBFS
+12-02 15:29:38.303 I/Halley  ( 1614): Mic: audio 50.00 s en 50.08 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:29:41.886 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 128 ms
+12-02 15:29:43.289 I/Halley  ( 1614): Mic: RMS prom -50.7 dBFS, máx -39.9 dBFS, pico -28.5 dBFS
+12-02 15:29:43.301 I/Halley  ( 1614): Mic: audio 55.00 s en 55.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:29:46.077 I/Halley  ( 1614): Mic (parcial, 27 bloques): RMS prom -52.6 dBFS, máx -46.1 dBFS, pico -33.9 dBFS
+12-02 15:29:46.088 I/Halley  ( 1614): Mic (parcial, 27 bloques): audio 57.70 s en 57.77 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:29:46.088 D/Halley  ( 1614): Micrófono liberado
+12-02 15:29:46.092 I/Halley  ( 1614): Palabra clave detectada: morgana
+12-02 15:29:46.290 I/Halley  ( 1614): Beep terminado a 332 ms de la detección
+12-02 15:29:46.317 I/Halley  ( 1614): TTS empezó a hablar a 25 ms de pedirlo
+12-02 15:29:46.997 I/Halley  ( 1614): Respuesta terminada a 1039 ms de la detección
+12-02 15:29:47.102 I/Halley  ( 1614): Micrófono abierto en 57 ms
+12-02 15:29:47.230 I/Halley  ( 1614): Micrófono: dispositivo moto g22 (tipo 15), disponibles AGC true, NS true, AEC true
+12-02 15:29:52.186 I/Halley  ( 1614): Mic: RMS prom -55.1 dBFS, máx -45.3 dBFS, pico -34.5 dBFS
+12-02 15:29:52.196 I/Halley  ( 1614): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:29:53.255 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 120 ms
+12-02 15:29:57.185 I/Halley  ( 1614): Mic: RMS prom -54.4 dBFS, máx -47.3 dBFS, pico -34.9 dBFS
+12-02 15:29:57.198 I/Halley  ( 1614): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:29:58.036 I/Halley  ( 2789): FINAL VOSK D: TRAMPA 4
+12-02 15:30:02.185 I/Halley  ( 1614): Mic: RMS prom -53.3 dBFS, máx -44.1 dBFS, pico -34.1 dBFS
+12-02 15:30:02.191 I/Halley  ( 1614): Mic: audio 15.00 s en 15.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:30:03.055 I/Halley  ( 1614): Vosk final: "gana"
+12-02 15:30:03.229 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 130 ms
+12-02 15:30:04.950 I/Halley  ( 1614): Vosk final: "margarita"
+12-02 15:30:07.185 I/Halley  ( 1614): Mic: RMS prom -55.5 dBFS, máx -47.3 dBFS, pico -35.0 dBFS
+12-02 15:30:07.196 I/Halley  ( 1614): Mic: audio 20.00 s en 20.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:30:08.588 I/Halley  ( 1614): Vosk final: "margarita"
+12-02 15:30:09.556 I/Halley  ( 1614): Vosk final: "gana"
+12-02 15:30:11.957 I/Halley  ( 1614): Vosk final: "margarita"
+12-02 15:30:12.185 I/Halley  ( 1614): Mic: RMS prom -53.5 dBFS, máx -48.0 dBFS, pico -35.0 dBFS
+12-02 15:30:12.197 I/Halley  ( 1614): Mic: audio 25.00 s en 25.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 15:30:12.849 I/Halley  ( 1614): Vosk final: "órgano"
+12-02 15:30:13.181 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 109 ms
+12-02 15:30:17.184 I/Halley  ( 1614): Mic: RMS prom -55.2 dBFS, máx -45.2 dBFS, pico -34.9 dBFS
+12-02 15:30:17.195 I/Halley  ( 1614): Mic: audio 30.00 s en 30.07 s de reloj, atraso mín 70 ms, máx 78 ms, pendiente HW máx 9 de 200 ms
+12-02 15:30:17.481 I/Halley  ( 2799): FINAL VOSK D: TRAMPA 5
+12-02 15:30:21.256 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:30:22.185 I/Halley  ( 1614): Mic: RMS prom -52.4 dBFS, máx -42.9 dBFS, pico -31.3 dBFS
+12-02 15:30:22.198 I/Halley  ( 1614): Mic: audio 35.00 s en 35.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:30:23.280 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 131 ms
+12-02 15:30:25.869 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:30:27.185 I/Halley  ( 1614): Mic: RMS prom -55.9 dBFS, máx -45.8 dBFS, pico -35.9 dBFS
+12-02 15:30:27.198 I/Halley  ( 1614): Mic: audio 40.00 s en 40.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:30:30.155 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:30:32.185 I/Halley  ( 1614): Mic: RMS prom -54.8 dBFS, máx -45.0 dBFS, pico -34.1 dBFS
+12-02 15:30:32.200 I/Halley  ( 1614): Mic: audio 45.00 s en 45.07 s de reloj, atraso mín 71 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-02 15:30:33.263 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 119 ms
+12-02 15:30:33.754 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:30:37.184 I/Halley  ( 1614): Mic: RMS prom -55.2 dBFS, máx -46.8 dBFS, pico -35.2 dBFS
+12-02 15:30:37.198 I/Halley  ( 1614): Mic: audio 50.00 s en 50.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:30:37.847 I/Halley  ( 1614): Vosk final: "morgan"
+12-02 15:30:39.221 I/Halley  ( 2809): FINAL VOSK D: TRAMPA 6
+12-02 15:30:42.184 I/Halley  ( 1614): Mic: RMS prom -56.2 dBFS, máx -48.4 dBFS, pico -34.2 dBFS
+12-02 15:30:42.196 I/Halley  ( 1614): Mic: audio 55.00 s en 55.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:30:43.173 I/Halley  ( 1614): Vosk final: "ganamos amor"
+12-02 15:30:43.177 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 125 ms
+12-02 15:30:47.185 I/Halley  ( 1614): Mic: RMS prom -54.6 dBFS, máx -46.2 dBFS, pico -33.4 dBFS
+12-02 15:30:47.198 I/Halley  ( 1614): Mic: audio 60.00 s en 60.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-02 15:30:47.305 I/Halley  ( 1614): Vosk final: "ganamos amor margarita"
+12-02 15:30:49.651 I/Halley  ( 1614): Vosk final: "ganamos amor"
+12-02 15:30:52.184 I/Halley  ( 1614): Mic: RMS prom -52.3 dBFS, máx -45.3 dBFS, pico -31.6 dBFS
+12-02 15:30:52.194 I/Halley  ( 1614): Mic: audio 65.00 s en 65.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:30:52.747 I/Halley  ( 1614): Vosk final: "ganamos amor"
+12-02 15:30:53.247 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 105 ms
+12-02 15:30:56.053 I/Halley  ( 1614): Vosk final: "ganamos amor"
+12-02 15:30:56.996 I/Halley  ( 2818): FINAL VOSK D: TRAMPA 7
+12-02 15:30:57.184 I/Halley  ( 1614): Mic: RMS prom -55.4 dBFS, máx -45.9 dBFS, pico -33.3 dBFS
+12-02 15:30:57.196 I/Halley  ( 1614): Mic: audio 70.00 s en 70.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-02 15:31:00.652 I/Halley  ( 1614): Vosk final: "organizamos"
+12-02 15:31:02.186 I/Halley  ( 1614): Mic: RMS prom -51.0 dBFS, máx -43.5 dBFS, pico -32.9 dBFS
+12-02 15:31:02.197 I/Halley  ( 1614): Mic: audio 75.00 s en 75.08 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:31:03.049 I/Halley  ( 1614): Vosk final: "organizamos"
+12-02 15:31:03.229 I/Halley  ( 1614): Vosk: bloque prom 29 ms, máx 118 ms
+12-02 15:31:05.247 I/Halley  ( 1614): Vosk final: "organizamos"
+12-02 15:31:07.185 I/Halley  ( 1614): Mic: RMS prom -52.2 dBFS, máx -45.2 dBFS, pico -33.8 dBFS
+12-02 15:31:07.196 I/Halley  ( 1614): Mic: audio 80.00 s en 80.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:31:07.858 I/Halley  ( 1614): Vosk final: "organizamos"
+12-02 15:31:10.445 I/Halley  ( 1614): Vosk final: "órgano"
+12-02 15:31:11.542 I/Halley  ( 2822): FINAL VOSK D: TRAMPA 8
+12-02 15:31:12.183 I/Halley  ( 1614): Mic: RMS prom -54.2 dBFS, máx -46.1 dBFS, pico -33.9 dBFS
+12-02 15:31:12.195 I/Halley  ( 1614): Mic: audio 85.00 s en 85.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:31:13.182 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 87 ms
+12-02 15:31:15.246 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:17.184 I/Halley  ( 1614): Mic: RMS prom -51.8 dBFS, máx -41.7 dBFS, pico -30.0 dBFS
+12-02 15:31:17.198 I/Halley  ( 1614): Mic: audio 90.00 s en 90.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:31:17.440 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:19.343 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:21.054 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:22.185 I/Halley  ( 1614): Mic: RMS prom -53.1 dBFS, máx -43.4 dBFS, pico -32.9 dBFS
+12-02 15:31:22.196 I/Halley  ( 1614): Mic: audio 95.00 s en 95.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:31:23.248 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 128 ms
+12-02 15:31:23.452 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:25.350 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:27.185 I/Halley  ( 1614): Mic: RMS prom -52.2 dBFS, máx -43.6 dBFS, pico -34.3 dBFS
+12-02 15:31:27.196 I/Halley  ( 1614): Mic: audio 100.00 s en 100.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:31:27.268 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:29.262 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:31.159 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:32.185 I/Halley  ( 1614): Mic: RMS prom -52.9 dBFS, máx -44.5 dBFS, pico -32.0 dBFS
+12-02 15:31:32.197 I/Halley  ( 1614): Mic: audio 105.00 s en 105.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:31:32.856 I/Halley  ( 1614): Vosk final: "amor"
+12-02 15:31:33.235 I/Halley  ( 1614): Vosk: bloque prom 28 ms, máx 87 ms
+12-02 15:31:33.416 I/Halley  ( 2825): FINAL VOSK D: FIN
+12-02 15:31:37.178 I/Halley  ( 1614): Mic: RMS prom -62.9 dBFS, máx -50.8 dBFS, pico -32.4 dBFS
+12-02 15:31:37.185 I/Halley  ( 1614): Mic: audio 110.00 s en 110.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:31:39.935 D/Halley  ( 1614): onStartCommand action=com.luiscoronel.halley.action.PAUSE
+12-02 15:31:39.970 D/Halley  ( 1614): Estado: PAUSED
+12-02 15:31:40.058 I/Halley  ( 1614): Mic (parcial, 28 bloques): RMS prom -66.5 dBFS, máx -61.8 dBFS, pico -44.7 dBFS
+12-02 15:31:40.063 I/Halley  ( 1614): Mic (parcial, 28 bloques): audio 112.80 s en 112.87 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-02 15:31:40.063 D/Halley  ( 1614): Micrófono liberado
