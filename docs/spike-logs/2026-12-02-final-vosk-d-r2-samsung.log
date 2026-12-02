@@ -1,0 +1,403 @@
+--------- beginning of main
+12-02 19:28:29.826 D/Halley  (20802): onStartCommand action=com.luiscoronel.halley.action.START
+12-02 19:28:29.849 D/Halley  (20802): Servicio en primer plano
+12-02 19:28:29.849 I/Halley  (20802): Motor de palabra clave: vosk
+12-02 19:28:29.873 I/Halley  (20802): Modelo de Vosk copiado/verificado en 13 ms
+12-02 19:28:30.703 I/Halley  (20802): TTS inicializado en 843 ms
+12-02 19:28:30.717 I/Halley  (20802): Modelo de Vosk cargado en 843 ms
+12-02 19:28:30.895 I/Halley  (20802): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-02 19:28:31.145 I/Halley  (20802): Micrófono abierto en 24 ms
+12-02 19:28:31.175 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:28:36.325 I/Halley  (20802): Mic: RMS prom -46.6 dBFS, máx -32.1 dBFS, pico -11.6 dBFS
+12-02 19:28:36.327 I/Halley  (20802): Mic: audio 5.00 s en 5.18 s de reloj, atraso mín 154 ms, máx 176 ms, pendiente HW máx 22 de 200 ms
+12-02 19:28:41.322 I/Halley  (20802): Mic: RMS prom -56.1 dBFS, máx -50.9 dBFS, pico -31.7 dBFS
+12-02 19:28:41.323 I/Halley  (20802): Mic: audio 10.00 s en 10.18 s de reloj, atraso mín 154 ms, máx 177 ms, pendiente HW máx 22 de 200 ms
+12-02 19:28:41.340 I/Halley  (20802): Vosk: bloque prom 9 ms, máx 76 ms
+12-02 19:28:46.302 I/Halley  (20802): Mic: RMS prom -52.2 dBFS, máx -39.7 dBFS, pico -18.4 dBFS
+12-02 19:28:46.303 I/Halley  (20802): Mic: audio 15.00 s en 15.16 s de reloj, atraso mín 155 ms, máx 177 ms, pendiente HW máx 22 de 200 ms
+12-02 19:28:51.302 I/Halley  (20802): Mic: RMS prom -51.7 dBFS, máx -37.9 dBFS, pico -14.9 dBFS
+12-02 19:28:51.302 I/Halley  (20802): Mic: audio 20.00 s en 20.16 s de reloj, atraso mín 155 ms, máx 160 ms, pendiente HW máx 4 de 200 ms
+12-02 19:28:51.304 I/Halley  (20802): Vosk: bloque prom 11 ms, máx 62 ms
+12-02 19:28:56.321 I/Halley  (20802): Mic: RMS prom -47.7 dBFS, máx -35.4 dBFS, pico -13.5 dBFS
+12-02 19:28:56.322 I/Halley  (20802): Mic: audio 25.00 s en 25.18 s de reloj, atraso mín 154 ms, máx 176 ms, pendiente HW máx 22 de 200 ms
+12-02 19:29:01.351 I/Halley  (20802): Mic: RMS prom -48.1 dBFS, máx -33.4 dBFS, pico -12.1 dBFS
+12-02 19:29:01.352 I/Halley  (20802): Mic: audio 30.00 s en 30.20 s de reloj, atraso mín 154 ms, máx 202 ms, pendiente HW máx 48 de 200 ms
+12-02 19:29:01.442 I/Halley  (20802): Vosk: bloque prom 10 ms, máx 88 ms
+12-02 19:29:04.349 I/Halley  (21592): FINAL VOSK D RONDA 2: INTENTOS
+12-02 19:29:06.303 I/Halley  (20802): Mic: RMS prom -56.2 dBFS, máx -47.1 dBFS, pico -23.6 dBFS
+12-02 19:29:06.304 I/Halley  (20802): Mic: audio 35.00 s en 35.16 s de reloj, atraso mín 154 ms, máx 219 ms, pendiente HW máx 64 de 200 ms
+12-02 19:29:07.718 I/Halley  (20802): Mic (parcial, 13 bloques): RMS prom -40.0 dBFS, máx -32.8 dBFS, pico -19.9 dBFS
+12-02 19:29:07.719 I/Halley  (20802): Mic (parcial, 13 bloques): audio 36.30 s en 36.46 s de reloj, atraso mín 155 ms, máx 176 ms, pendiente HW máx 22 de 200 ms
+12-02 19:29:07.719 D/Halley  (20802): Micrófono liberado
+12-02 19:29:07.723 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:07.946 I/Halley  (20802): Beep terminado a 402 ms de la detección
+12-02 19:29:08.191 I/Halley  (20802): TTS empezó a hablar a 243 ms de pedirlo
+12-02 19:29:08.921 I/Halley  (20802): Respuesta terminada a 1376 ms de la detección
+12-02 19:29:08.971 I/Halley  (20802): Micrófono abierto en 15 ms
+12-02 19:29:08.992 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:11.916 I/Halley  (20802): Mic (parcial, 27 bloques): RMS prom -48.5 dBFS, máx -40.2 dBFS, pico -26.8 dBFS
+12-02 19:29:11.917 I/Halley  (20802): Mic (parcial, 27 bloques): audio 2.70 s en 2.84 s de reloj, atraso mín 133 ms, máx 157 ms, pendiente HW máx 25 de 200 ms
+12-02 19:29:11.917 D/Halley  (20802): Micrófono liberado
+12-02 19:29:11.919 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:12.128 I/Halley  (20802): Beep terminado a 397 ms de la detección
+12-02 19:29:12.139 I/Halley  (20802): TTS empezó a hablar a 9 ms de pedirlo
+12-02 19:29:12.864 I/Halley  (20802): Respuesta terminada a 1133 ms de la detección
+12-02 19:29:12.914 I/Halley  (20802): Micrófono abierto en 14 ms
+12-02 19:29:12.936 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:14.277 I/Halley  (20802): Vosk: bloque prom 10 ms, máx 59 ms
+12-02 19:29:15.640 I/Halley  (20802): Mic (parcial, 25 bloques): RMS prom -46.3 dBFS, máx -38.3 dBFS, pico -25.7 dBFS
+12-02 19:29:15.640 I/Halley  (20802): Mic (parcial, 25 bloques): audio 2.50 s en 2.64 s de reloj, atraso mín 138 ms, máx 143 ms, pendiente HW máx 4 de 200 ms
+12-02 19:29:15.640 D/Halley  (20802): Micrófono liberado
+12-02 19:29:15.642 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:15.838 I/Halley  (20802): Beep terminado a 364 ms de la detección
+12-02 19:29:15.845 I/Halley  (20802): TTS empezó a hablar a 6 ms de pedirlo
+12-02 19:29:16.514 I/Halley  (20802): Respuesta terminada a 1040 ms de la detección
+12-02 19:29:16.560 I/Halley  (20802): Micrófono abierto en 15 ms
+12-02 19:29:16.586 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:19.621 I/Halley  (20802): Mic (parcial, 28 bloques): RMS prom -46.4 dBFS, máx -35.4 dBFS, pico -23.6 dBFS
+12-02 19:29:19.621 I/Halley  (20802): Mic (parcial, 28 bloques): audio 2.80 s en 2.95 s de reloj, atraso mín 142 ms, máx 147 ms, pendiente HW máx 5 de 200 ms
+12-02 19:29:19.622 D/Halley  (20802): Micrófono liberado
+12-02 19:29:19.625 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:19.847 I/Halley  (20802): Beep terminado a 419 ms de la detección
+12-02 19:29:19.858 I/Halley  (20802): TTS empezó a hablar a 9 ms de pedirlo
+12-02 19:29:20.565 I/Halley  (20802): Respuesta terminada a 1138 ms de la detección
+12-02 19:29:20.612 I/Halley  (20802): Micrófono abierto en 13 ms
+12-02 19:29:20.634 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:24.060 I/Halley  (20802): Mic (parcial, 32 bloques): RMS prom -44.3 dBFS, máx -34.9 dBFS, pico -20.7 dBFS
+12-02 19:29:24.060 I/Halley  (20802): Mic (parcial, 32 bloques): audio 3.20 s en 3.34 s de reloj, atraso mín 140 ms, máx 162 ms, pendiente HW máx 22 de 200 ms
+12-02 19:29:24.060 D/Halley  (20802): Micrófono liberado
+12-02 19:29:24.062 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:24.261 I/Halley  (20802): Beep terminado a 369 ms de la detección
+12-02 19:29:24.270 I/Halley  (20802): TTS empezó a hablar a 8 ms de pedirlo
+12-02 19:29:24.959 I/Halley  (20802): Respuesta terminada a 1067 ms de la detección
+12-02 19:29:25.016 I/Halley  (20802): Micrófono abierto en 17 ms
+12-02 19:29:25.037 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:27.565 I/Halley  (20802): Mic (parcial, 23 bloques): RMS prom -44.7 dBFS, máx -36.0 dBFS, pico -22.3 dBFS
+12-02 19:29:27.565 I/Halley  (20802): Mic (parcial, 23 bloques): audio 2.30 s en 2.44 s de reloj, atraso mín 137 ms, máx 141 ms, pendiente HW máx 3 de 200 ms
+12-02 19:29:27.565 D/Halley  (20802): Micrófono liberado
+12-02 19:29:27.567 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:27.784 I/Halley  (20802): Beep terminado a 405 ms de la detección
+12-02 19:29:27.794 I/Halley  (20802): TTS empezó a hablar a 8 ms de pedirlo
+12-02 19:29:28.528 I/Halley  (20802): Respuesta terminada a 1150 ms de la detección
+12-02 19:29:28.580 I/Halley  (20802): Micrófono abierto en 16 ms
+12-02 19:29:28.604 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:29.527 I/Halley  (20802): Vosk: bloque prom 10 ms, máx 41 ms
+12-02 19:29:31.028 I/Halley  (20802): Mic (parcial, 22 bloques): RMS prom -46.3 dBFS, máx -38.4 dBFS, pico -26.0 dBFS
+12-02 19:29:31.029 I/Halley  (20802): Mic (parcial, 22 bloques): audio 2.20 s en 2.34 s de reloj, atraso mín 141 ms, máx 162 ms, pendiente HW máx 22 de 200 ms
+12-02 19:29:31.029 D/Halley  (20802): Micrófono liberado
+12-02 19:29:31.034 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:31.237 I/Halley  (20802): Beep terminado a 393 ms de la detección
+12-02 19:29:31.251 I/Halley  (20802): TTS empezó a hablar a 13 ms de pedirlo
+12-02 19:29:31.978 I/Halley  (20802): Respuesta terminada a 1135 ms de la detección
+12-02 19:29:32.029 I/Halley  (20802): Micrófono abierto en 18 ms
+12-02 19:29:32.062 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:35.057 I/Halley  (20802): Mic (parcial, 25 bloques): RMS prom -47.5 dBFS, máx -38.6 dBFS, pico -24.5 dBFS
+12-02 19:29:35.057 I/Halley  (20802): Mic (parcial, 25 bloques): audio 2.50 s en 2.67 s de reloj, atraso mín 144 ms, máx 171 ms, pendiente HW máx 26 de 200 ms
+12-02 19:29:35.057 D/Halley  (20802): Micrófono liberado
+12-02 19:29:35.060 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:35.285 I/Halley  (20802): Beep terminado a 656 ms de la detección
+12-02 19:29:35.301 I/Halley  (20802): TTS empezó a hablar a 13 ms de pedirlo
+12-02 19:29:36.033 I/Halley  (20802): Respuesta terminada a 1403 ms de la detección
+12-02 19:29:36.107 I/Halley  (20802): Micrófono abierto en 19 ms
+12-02 19:29:36.126 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:39.064 I/Halley  (20802): Mic (parcial, 25 bloques): RMS prom -42.9 dBFS, máx -31.9 dBFS, pico -18.9 dBFS
+12-02 19:29:39.065 I/Halley  (20802): Mic (parcial, 25 bloques): audio 2.50 s en 2.63 s de reloj, atraso mín 131 ms, máx 152 ms, pendiente HW máx 21 de 200 ms
+12-02 19:29:39.065 D/Halley  (20802): Micrófono liberado
+12-02 19:29:39.067 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:39.267 I/Halley  (20802): Beep terminado a 610 ms de la detección
+12-02 19:29:39.276 I/Halley  (20802): TTS empezó a hablar a 8 ms de pedirlo
+12-02 19:29:39.963 I/Halley  (20802): Respuesta terminada a 1307 ms de la detección
+12-02 19:29:40.025 I/Halley  (20802): Micrófono abierto en 24 ms
+12-02 19:29:40.046 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:43.468 I/Halley  (20802): Mic (parcial, 32 bloques): RMS prom -48.0 dBFS, máx -37.5 dBFS, pico -23.7 dBFS
+12-02 19:29:43.469 I/Halley  (20802): Mic (parcial, 32 bloques): audio 3.20 s en 3.33 s de reloj, atraso mín 130 ms, máx 133 ms, pendiente HW máx 2 de 200 ms
+12-02 19:29:43.470 D/Halley  (20802): Micrófono liberado
+12-02 19:29:43.473 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:43.682 I/Halley  (20802): Beep terminado a 386 ms de la detección
+12-02 19:29:43.697 I/Halley  (20802): TTS empezó a hablar a 13 ms de pedirlo
+12-02 19:29:44.450 I/Halley  (20802): Respuesta terminada a 1154 ms de la detección
+12-02 19:29:44.524 I/Halley  (20802): Micrófono abierto en 25 ms
+12-02 19:29:44.542 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:45.494 I/Halley  (20802): Vosk: bloque prom 9 ms, máx 52 ms
+12-02 19:29:46.581 I/Halley  (20802): Mic (parcial, 18 bloques): RMS prom -45.3 dBFS, máx -36.6 dBFS, pico -24.9 dBFS
+12-02 19:29:46.582 I/Halley  (20802): Mic (parcial, 18 bloques): audio 1.80 s en 1.94 s de reloj, atraso mín 142 ms, máx 166 ms, pendiente HW máx 22 de 200 ms
+12-02 19:29:46.582 D/Halley  (20802): Micrófono liberado
+12-02 19:29:46.588 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:46.801 I/Halley  (20802): Beep terminado a 398 ms de la detección
+12-02 19:29:46.818 I/Halley  (20802): TTS empezó a hablar a 14 ms de pedirlo
+12-02 19:29:47.576 I/Halley  (20802): Respuesta terminada a 1173 ms de la detección
+12-02 19:29:47.654 I/Halley  (20802): Micrófono abierto en 25 ms
+12-02 19:29:47.674 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:49.505 I/Halley  (20802): Mic (parcial, 16 bloques): RMS prom -44.7 dBFS, máx -37.7 dBFS, pico -23.8 dBFS
+12-02 19:29:49.508 I/Halley  (20802): Mic (parcial, 16 bloques): audio 1.60 s en 1.74 s de reloj, atraso mín 135 ms, máx 156 ms, pendiente HW máx 22 de 200 ms
+12-02 19:29:49.508 D/Halley  (20802): Micrófono liberado
+12-02 19:29:49.515 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:49.749 I/Halley  (20802): Beep terminado a 426 ms de la detección
+12-02 19:29:49.764 I/Halley  (20802): TTS empezó a hablar a 13 ms de pedirlo
+12-02 19:29:50.507 I/Halley  (20802): Respuesta terminada a 1185 ms de la detección
+12-02 19:29:50.573 I/Halley  (20802): Micrófono abierto en 18 ms
+12-02 19:29:50.594 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:53.497 I/Halley  (20802): Mic (parcial, 27 bloques): RMS prom -48.6 dBFS, máx -39.6 dBFS, pico -26.4 dBFS
+12-02 19:29:53.498 I/Halley  (20802): Mic (parcial, 27 bloques): audio 2.70 s en 2.84 s de reloj, atraso mín 135 ms, máx 140 ms, pendiente HW máx 3 de 200 ms
+12-02 19:29:53.498 D/Halley  (20802): Micrófono liberado
+12-02 19:29:53.500 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:53.723 I/Halley  (20802): Beep terminado a 390 ms de la detección
+12-02 19:29:53.733 I/Halley  (20802): TTS empezó a hablar a 8 ms de pedirlo
+12-02 19:29:54.411 I/Halley  (20802): Respuesta terminada a 1077 ms de la detección
+12-02 19:29:54.457 I/Halley  (20802): Micrófono abierto en 20 ms
+12-02 19:29:54.480 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:56.712 I/Halley  (20802): Mic (parcial, 20 bloques): RMS prom -44.6 dBFS, máx -34.4 dBFS, pico -21.7 dBFS
+12-02 19:29:56.713 I/Halley  (20802): Mic (parcial, 20 bloques): audio 2.00 s en 2.14 s de reloj, atraso mín 134 ms, máx 156 ms, pendiente HW máx 23 de 200 ms
+12-02 19:29:56.713 D/Halley  (20802): Micrófono liberado
+12-02 19:29:56.722 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:29:56.930 I/Halley  (20802): Beep terminado a 404 ms de la detección
+12-02 19:29:56.944 I/Halley  (20802): TTS empezó a hablar a 12 ms de pedirlo
+12-02 19:29:57.692 I/Halley  (20802): Respuesta terminada a 1166 ms de la detección
+12-02 19:29:57.786 I/Halley  (20802): Micrófono abierto en 27 ms
+12-02 19:29:57.808 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:29:59.834 I/Halley  (20802): Mic (parcial, 18 bloques): RMS prom -45.7 dBFS, máx -38.3 dBFS, pico -24.5 dBFS
+12-02 19:29:59.835 I/Halley  (20802): Mic (parcial, 18 bloques): audio 1.80 s en 1.94 s de reloj, atraso mín 137 ms, máx 141 ms, pendiente HW máx 5 de 200 ms
+12-02 19:29:59.835 D/Halley  (20802): Micrófono liberado
+12-02 19:29:59.838 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:30:00.044 I/Halley  (20802): Beep terminado a 385 ms de la detección
+12-02 19:30:00.061 I/Halley  (20802): TTS empezó a hablar a 15 ms de pedirlo
+12-02 19:30:00.814 I/Halley  (20802): Respuesta terminada a 1155 ms de la detección
+12-02 19:30:00.976 I/Halley  (20802): Micrófono abierto en 28 ms
+12-02 19:30:01.003 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:30:02.537 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 53 ms
+12-02 19:30:03.252 I/Halley  (20802): Mic (parcial, 20 bloques): RMS prom -46.4 dBFS, máx -39.3 dBFS, pico -26.3 dBFS
+12-02 19:30:03.252 I/Halley  (20802): Mic (parcial, 20 bloques): audio 2.00 s en 2.14 s de reloj, atraso mín 133 ms, máx 154 ms, pendiente HW máx 22 de 200 ms
+12-02 19:30:03.253 D/Halley  (20802): Micrófono liberado
+12-02 19:30:03.256 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:30:03.467 I/Halley  (20802): Beep terminado a 420 ms de la detección
+12-02 19:30:03.483 I/Halley  (20802): TTS empezó a hablar a 14 ms de pedirlo
+12-02 19:30:04.242 I/Halley  (20802): Respuesta terminada a 1196 ms de la detección
+12-02 19:30:04.322 I/Halley  (20802): Micrófono abierto en 18 ms
+12-02 19:30:04.345 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:30:06.626 I/Halley  (20802): Mic (parcial, 20 bloques): RMS prom -45.7 dBFS, máx -37.0 dBFS, pico -22.7 dBFS
+12-02 19:30:06.628 I/Halley  (20802): Mic (parcial, 20 bloques): audio 2.00 s en 2.15 s de reloj, atraso mín 145 ms, máx 148 ms, pendiente HW máx 4 de 200 ms
+12-02 19:30:06.628 D/Halley  (20802): Micrófono liberado
+12-02 19:30:06.637 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:30:06.874 I/Halley  (20802): Beep terminado a 475 ms de la detección
+12-02 19:30:06.889 I/Halley  (20802): TTS empezó a hablar a 13 ms de pedirlo
+12-02 19:30:07.641 I/Halley  (20802): Respuesta terminada a 1243 ms de la detección
+12-02 19:30:07.701 I/Halley  (20802): Micrófono abierto en 26 ms
+12-02 19:30:07.728 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:30:10.459 I/Halley  (20802): Mic (parcial, 25 bloques): RMS prom -43.6 dBFS, máx -34.7 dBFS, pico -20.9 dBFS
+12-02 19:30:10.460 I/Halley  (20802): Mic (parcial, 25 bloques): audio 2.50 s en 2.64 s de reloj, atraso mín 137 ms, máx 142 ms, pendiente HW máx 4 de 200 ms
+12-02 19:30:10.460 D/Halley  (20802): Micrófono liberado
+12-02 19:30:10.465 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:30:10.668 I/Halley  (20802): Beep terminado a 398 ms de la detección
+12-02 19:30:10.682 I/Halley  (20802): TTS empezó a hablar a 11 ms de pedirlo
+12-02 19:30:11.425 I/Halley  (20802): Respuesta terminada a 1155 ms de la detección
+12-02 19:30:11.514 I/Halley  (20802): Micrófono abierto en 20 ms
+12-02 19:30:11.535 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:30:14.070 I/Halley  (20802): Mic (parcial, 23 bloques): RMS prom -46.2 dBFS, máx -38.5 dBFS, pico -24.1 dBFS
+12-02 19:30:14.073 I/Halley  (20802): Mic (parcial, 23 bloques): audio 2.30 s en 2.44 s de reloj, atraso mín 134 ms, máx 155 ms, pendiente HW máx 22 de 200 ms
+12-02 19:30:14.074 D/Halley  (20802): Micrófono liberado
+12-02 19:30:14.077 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:30:14.284 I/Halley  (20802): Beep terminado a 407 ms de la detección
+12-02 19:30:14.298 I/Halley  (20802): TTS empezó a hablar a 11 ms de pedirlo
+12-02 19:30:15.047 I/Halley  (20802): Respuesta terminada a 1170 ms de la detección
+12-02 19:30:15.117 I/Halley  (20802): Micrófono abierto en 19 ms
+12-02 19:30:15.140 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:30:17.009 I/Halley  (21855): FINAL VOSK D RONDA 2: TRAMPA 1
+12-02 19:30:18.272 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 54 ms
+12-02 19:30:20.270 I/Halley  (20802): Mic: RMS prom -50.0 dBFS, máx -35.4 dBFS, pico -12.2 dBFS
+12-02 19:30:20.272 I/Halley  (20802): Mic: audio 5.00 s en 5.15 s de reloj, atraso mín 148 ms, máx 169 ms, pendiente HW máx 22 de 200 ms
+12-02 19:30:23.907 I/Halley  (20802): Vosk final: "amor ganas"
+12-02 19:30:25.267 I/Halley  (20802): Mic: RMS prom -44.2 dBFS, máx -33.8 dBFS, pico -17.4 dBFS
+12-02 19:30:25.268 I/Halley  (20802): Mic: audio 10.00 s en 10.15 s de reloj, atraso mín 147 ms, máx 170 ms, pendiente HW máx 23 de 200 ms
+12-02 19:30:27.277 I/Halley  (20802): Vosk final: "amor ganas"
+12-02 19:30:28.280 I/Halley  (20802): Vosk: bloque prom 10 ms, máx 63 ms
+12-02 19:30:30.265 I/Halley  (20802): Mic: RMS prom -44.0 dBFS, máx -33.1 dBFS, pico -18.6 dBFS
+12-02 19:30:30.265 I/Halley  (20802): Mic: audio 15.00 s en 15.15 s de reloj, atraso mín 146 ms, máx 167 ms, pendiente HW máx 21 de 200 ms
+12-02 19:30:31.099 I/Halley  (20802): Vosk final: "amor ganas"
+12-02 19:30:34.698 I/Halley  (20802): Vosk final: "amor ganas"
+12-02 19:30:35.267 I/Halley  (20802): Mic: RMS prom -48.1 dBFS, máx -37.3 dBFS, pico -18.9 dBFS
+12-02 19:30:35.270 I/Halley  (20802): Mic: audio 20.00 s en 20.15 s de reloj, atraso mín 147 ms, máx 152 ms, pendiente HW máx 3 de 200 ms
+12-02 19:30:38.299 I/Halley  (20802): Vosk: bloque prom 11 ms, máx 38 ms
+12-02 19:30:39.099 I/Halley  (20802): Vosk final: "amor ganas"
+12-02 19:30:40.269 I/Halley  (20802): Mic: RMS prom -45.6 dBFS, máx -30.8 dBFS, pico -17.7 dBFS
+12-02 19:30:40.270 I/Halley  (20802): Mic: audio 25.00 s en 25.15 s de reloj, atraso mín 147 ms, máx 170 ms, pendiente HW máx 23 de 200 ms
+12-02 19:30:43.403 I/Halley  (20802): Vosk final: "amor ganas"
+12-02 19:30:43.939 I/Halley  (22412): FINAL VOSK D RONDA 2: TRAMPA 2
+12-02 19:30:45.268 I/Halley  (20802): Mic: RMS prom -47.0 dBFS, máx -37.5 dBFS, pico -17.9 dBFS
+12-02 19:30:45.270 I/Halley  (20802): Mic: audio 30.00 s en 30.15 s de reloj, atraso mín 147 ms, máx 152 ms, pendiente HW máx 4 de 200 ms
+12-02 19:30:47.904 I/Halley  (20802): Vosk final: "morgan"
+12-02 19:30:48.271 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 56 ms
+12-02 19:30:49.907 I/Halley  (20802): Vosk final: "mañana"
+12-02 19:30:50.269 I/Halley  (20802): Mic: RMS prom -42.4 dBFS, máx -33.5 dBFS, pico -20.6 dBFS
+12-02 19:30:50.271 I/Halley  (20802): Mic: audio 35.00 s en 35.15 s de reloj, atraso mín 147 ms, máx 171 ms, pendiente HW máx 23 de 200 ms
+12-02 19:30:51.521 I/Halley  (20802): Vosk final: "morgan"
+12-02 19:30:53.206 I/Halley  (20802): Vosk final: "gana"
+12-02 19:30:54.701 I/Halley  (20802): Vosk final: "mañana"
+12-02 19:30:55.285 I/Halley  (20802): Mic: RMS prom -46.4 dBFS, máx -37.5 dBFS, pico -25.7 dBFS
+12-02 19:30:55.286 I/Halley  (20802): Mic: audio 40.00 s en 40.17 s de reloj, atraso mín 147 ms, máx 168 ms, pendiente HW máx 21 de 200 ms
+12-02 19:30:58.305 I/Halley  (20802): Vosk: bloque prom 11 ms, máx 42 ms
+12-02 19:30:59.707 I/Halley  (20802): Vosk final: "gana mañana"
+12-02 19:31:00.268 I/Halley  (20802): Mic: RMS prom -46.2 dBFS, máx -38.6 dBFS, pico -25.3 dBFS
+12-02 19:31:00.269 I/Halley  (20802): Mic: audio 45.00 s en 45.15 s de reloj, atraso mín 147 ms, máx 171 ms, pendiente HW máx 22 de 200 ms
+12-02 19:31:02.661 I/Halley  (20802): Vosk final: "morgan"
+12-02 19:31:04.567 I/Halley  (20802): Vosk final: "mañana"
+12-02 19:31:05.331 I/Halley  (20802): Mic: RMS prom -45.7 dBFS, máx -39.1 dBFS, pico -26.2 dBFS
+12-02 19:31:05.333 I/Halley  (20802): Mic: audio 50.00 s en 50.21 s de reloj, atraso mín 149 ms, máx 214 ms, pendiente HW máx 64 de 200 ms
+12-02 19:31:07.663 I/Halley  (20802): Vosk final: "morgan"
+12-02 19:31:08.356 I/Halley  (20802): Vosk: bloque prom 11 ms, máx 44 ms
+12-02 19:31:09.564 I/Halley  (20802): Vosk final: "mañana"
+12-02 19:31:10.331 I/Halley  (20802): Mic: RMS prom -43.1 dBFS, máx -34.4 dBFS, pico -23.0 dBFS
+12-02 19:31:10.333 I/Halley  (20802): Mic: audio 55.00 s en 55.21 s de reloj, atraso mín 207 ms, máx 214 ms, pendiente HW máx 64 de 200 ms
+12-02 19:31:10.521 I/Halley  (22445): FINAL VOSK D RONDA 2: TRAMPA 3
+12-02 19:31:15.331 I/Halley  (20802): Mic: RMS prom -40.8 dBFS, máx -27.3 dBFS, pico -14.6 dBFS
+12-02 19:31:15.333 I/Halley  (20802): Mic: audio 60.00 s en 60.21 s de reloj, atraso mín 210 ms, máx 214 ms, pendiente HW máx 64 de 200 ms
+12-02 19:31:15.896 I/Halley  (20802): Mic (parcial, 3 bloques): RMS prom -47.5 dBFS, máx -46.7 dBFS, pico -37.3 dBFS
+12-02 19:31:15.896 I/Halley  (20802): Mic (parcial, 3 bloques): audio 60.30 s en 60.51 s de reloj, atraso mín 211 ms, máx 212 ms, pendiente HW máx 64 de 200 ms
+12-02 19:31:15.896 D/Halley  (20802): Micrófono liberado
+12-02 19:31:15.898 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:31:16.101 I/Halley  (20802): Beep terminado a 542 ms de la detección
+12-02 19:31:16.119 I/Halley  (20802): TTS empezó a hablar a 15 ms de pedirlo
+12-02 19:31:16.837 I/Halley  (20802): Respuesta terminada a 1277 ms de la detección
+12-02 19:31:16.899 I/Halley  (20802): Micrófono abierto en 18 ms
+12-02 19:31:16.923 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:31:19.844 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 53 ms
+12-02 19:31:20.162 I/Halley  (20802): Mic (parcial, 30 bloques): RMS prom -42.2 dBFS, máx -31.6 dBFS, pico -18.6 dBFS
+12-02 19:31:20.166 I/Halley  (20802): Mic (parcial, 30 bloques): audio 3.00 s en 3.14 s de reloj, atraso mín 140 ms, máx 151 ms, pendiente HW máx 12 de 200 ms
+12-02 19:31:20.166 D/Halley  (20802): Micrófono liberado
+12-02 19:31:20.168 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:31:20.399 I/Halley  (20802): Beep terminado a 420 ms de la detección
+12-02 19:31:20.416 I/Halley  (20802): TTS empezó a hablar a 14 ms de pedirlo
+12-02 19:31:21.157 I/Halley  (20802): Respuesta terminada a 1178 ms de la detección
+12-02 19:31:21.229 I/Halley  (20802): Micrófono abierto en 17 ms
+12-02 19:31:21.250 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:31:25.186 I/Halley  (20802): Mic (parcial, 37 bloques): RMS prom -45.3 dBFS, máx -34.7 dBFS, pico -20.7 dBFS
+12-02 19:31:25.187 I/Halley  (20802): Mic (parcial, 37 bloques): audio 3.70 s en 3.84 s de reloj, atraso mín 138 ms, máx 142 ms, pendiente HW máx 4 de 200 ms
+12-02 19:31:25.187 D/Halley  (20802): Micrófono liberado
+12-02 19:31:25.192 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:31:25.412 I/Halley  (20802): Beep terminado a 416 ms de la detección
+12-02 19:31:25.428 I/Halley  (20802): TTS empezó a hablar a 13 ms de pedirlo
+12-02 19:31:26.178 I/Halley  (20802): Respuesta terminada a 1182 ms de la detección
+12-02 19:31:26.266 I/Halley  (20802): Micrófono abierto en 28 ms
+12-02 19:31:26.291 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:31:30.529 I/Halley  (20802): Mic (parcial, 40 bloques): RMS prom -44.3 dBFS, máx -32.9 dBFS, pico -20.9 dBFS
+12-02 19:31:30.530 I/Halley  (20802): Mic (parcial, 40 bloques): audio 4.00 s en 4.14 s de reloj, atraso mín 137 ms, máx 159 ms, pendiente HW máx 22 de 200 ms
+12-02 19:31:30.530 D/Halley  (20802): Micrófono liberado
+12-02 19:31:30.536 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:31:30.780 I/Halley  (20802): Beep terminado a 440 ms de la detección
+12-02 19:31:30.796 I/Halley  (20802): TTS empezó a hablar a 14 ms de pedirlo
+12-02 19:31:31.546 I/Halley  (20802): Respuesta terminada a 1207 ms de la detección
+12-02 19:31:31.648 I/Halley  (20802): Micrófono abierto en 29 ms
+12-02 19:31:31.676 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:31:34.217 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 54 ms
+12-02 19:31:35.106 I/Halley  (20802): Mic (parcial, 32 bloques): RMS prom -42.5 dBFS, máx -34.9 dBFS, pico -13.0 dBFS
+12-02 19:31:35.107 I/Halley  (20802): Mic (parcial, 32 bloques): audio 3.20 s en 3.34 s de reloj, atraso mín 138 ms, máx 143 ms, pendiente HW máx 4 de 200 ms
+12-02 19:31:35.107 D/Halley  (20802): Micrófono liberado
+12-02 19:31:35.111 I/Halley  (20802): Palabra clave detectada: morgana
+12-02 19:31:35.338 I/Halley  (20802): Beep terminado a 406 ms de la detección
+12-02 19:31:35.354 I/Halley  (20802): TTS empezó a hablar a 14 ms de pedirlo
+12-02 19:31:36.104 I/Halley  (20802): Respuesta terminada a 1172 ms de la detección
+12-02 19:31:36.200 I/Halley  (20802): Micrófono abierto en 19 ms
+12-02 19:31:36.227 I/Halley  (20802): Micrófono: dispositivo SM-A346M (tipo 15), disponibles AGC false, NS true, AEC true
+12-02 19:31:40.454 I/Halley  (22504): FINAL VOSK D RONDA 2: TRAMPA 4
+12-02 19:31:41.341 I/Halley  (20802): Mic: RMS prom -55.9 dBFS, máx -43.3 dBFS, pico -21.1 dBFS
+12-02 19:31:41.342 I/Halley  (20802): Mic: audio 5.00 s en 5.14 s de reloj, atraso mín 135 ms, máx 140 ms, pendiente HW máx 4 de 200 ms
+12-02 19:31:43.769 I/Halley  (20802): Vosk final: "mañana"
+12-02 19:31:45.680 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 50 ms
+12-02 19:31:46.341 I/Halley  (20802): Mic: RMS prom -45.8 dBFS, máx -38.7 dBFS, pico -24.3 dBFS
+12-02 19:31:46.342 I/Halley  (20802): Mic: audio 10.00 s en 10.14 s de reloj, atraso mín 136 ms, máx 140 ms, pendiente HW máx 4 de 200 ms
+12-02 19:31:48.390 I/Halley  (20802): Vosk final: "gana gana"
+12-02 19:31:51.341 I/Halley  (20802): Mic: RMS prom -47.4 dBFS, máx -39.1 dBFS, pico -26.8 dBFS
+12-02 19:31:51.342 I/Halley  (20802): Mic: audio 15.00 s en 15.14 s de reloj, atraso mín 136 ms, máx 140 ms, pendiente HW máx 4 de 200 ms
+12-02 19:31:55.642 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 50 ms
+12-02 19:31:56.342 I/Halley  (20802): Mic: RMS prom -47.4 dBFS, máx -40.9 dBFS, pico -24.7 dBFS
+12-02 19:31:56.343 I/Halley  (20802): Mic: audio 20.00 s en 20.14 s de reloj, atraso mín 135 ms, máx 140 ms, pendiente HW máx 4 de 200 ms
+12-02 19:31:56.970 I/Halley  (20802): Vosk final: "gana"
+12-02 19:32:00.908 I/Halley  (20802): Vosk final: "mañana"
+12-02 19:32:01.364 I/Halley  (20802): Mic: RMS prom -49.0 dBFS, máx -41.9 dBFS, pico -21.4 dBFS
+12-02 19:32:01.366 I/Halley  (20802): Mic: audio 25.00 s en 25.16 s de reloj, atraso mín 136 ms, máx 163 ms, pendiente HW máx 26 de 200 ms
+12-02 19:32:02.259 I/Halley  (22512): FINAL VOSK D RONDA 2: TRAMPA 5
+12-02 19:32:05.690 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 51 ms
+12-02 19:32:06.365 I/Halley  (20802): Mic: RMS prom -42.8 dBFS, máx -28.9 dBFS, pico -16.3 dBFS
+12-02 19:32:06.367 I/Halley  (20802): Mic: audio 30.00 s en 30.16 s de reloj, atraso mín 159 ms, máx 164 ms, pendiente HW máx 27 de 200 ms
+12-02 19:32:06.597 I/Halley  (20802): Vosk final: "morgan"
+12-02 19:32:09.989 I/Halley  (20802): Vosk final: "amor"
+12-02 19:32:11.364 I/Halley  (20802): Mic: RMS prom -43.3 dBFS, máx -29.5 dBFS, pico -17.2 dBFS
+12-02 19:32:11.366 I/Halley  (20802): Mic: audio 35.00 s en 35.16 s de reloj, atraso mín 158 ms, máx 164 ms, pendiente HW máx 27 de 200 ms
+12-02 19:32:15.713 I/Halley  (20802): Vosk final: "morgan"
+12-02 19:32:15.714 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 49 ms
+12-02 19:32:16.366 I/Halley  (20802): Mic: RMS prom -46.7 dBFS, máx -35.6 dBFS, pico -19.8 dBFS
+12-02 19:32:16.367 I/Halley  (20802): Mic: audio 40.00 s en 40.16 s de reloj, atraso mín 159 ms, máx 164 ms, pendiente HW máx 27 de 200 ms
+12-02 19:32:21.365 I/Halley  (20802): Mic: RMS prom -50.8 dBFS, máx -42.2 dBFS, pico -17.3 dBFS
+12-02 19:32:21.367 I/Halley  (20802): Mic: audio 45.00 s en 45.16 s de reloj, atraso mín 158 ms, máx 164 ms, pendiente HW máx 27 de 200 ms
+12-02 19:32:23.396 I/Halley  (20802): Vosk final: "órgano"
+12-02 19:32:25.666 I/Halley  (20802): Vosk: bloque prom 11 ms, máx 56 ms
+12-02 19:32:26.363 I/Halley  (20802): Mic: RMS prom -40.4 dBFS, máx -32.1 dBFS, pico -8.9 dBFS
+12-02 19:32:26.364 I/Halley  (20802): Mic: audio 50.00 s en 50.16 s de reloj, atraso mín 156 ms, máx 165 ms, pendiente HW máx 27 de 200 ms
+12-02 19:32:31.366 I/Halley  (20802): Mic: RMS prom -45.2 dBFS, máx -35.4 dBFS, pico -10.9 dBFS
+12-02 19:32:31.367 I/Halley  (20802): Mic: audio 55.00 s en 55.16 s de reloj, atraso mín 157 ms, máx 164 ms, pendiente HW máx 27 de 200 ms
+12-02 19:32:35.688 I/Halley  (20802): Vosk: bloque prom 11 ms, máx 83 ms
+12-02 19:32:36.362 I/Halley  (20802): Mic: RMS prom -45.1 dBFS, máx -38.2 dBFS, pico -17.0 dBFS
+12-02 19:32:36.364 I/Halley  (20802): Mic: audio 60.00 s en 60.16 s de reloj, atraso mín 156 ms, máx 164 ms, pendiente HW máx 27 de 200 ms
+12-02 19:32:41.365 I/Halley  (20802): Mic: RMS prom -42.4 dBFS, máx -34.3 dBFS, pico -10.8 dBFS
+12-02 19:32:41.367 I/Halley  (20802): Mic: audio 65.00 s en 65.16 s de reloj, atraso mín 156 ms, máx 164 ms, pendiente HW máx 26 de 200 ms
+12-02 19:32:45.689 I/Halley  (20802): Vosk: bloque prom 12 ms, máx 69 ms
+12-02 19:32:46.367 I/Halley  (20802): Mic: RMS prom -45.0 dBFS, máx -34.1 dBFS, pico -12.9 dBFS
+12-02 19:32:46.368 I/Halley  (20802): Mic: audio 70.00 s en 70.17 s de reloj, atraso mín 157 ms, máx 165 ms, pendiente HW máx 28 de 200 ms
+12-02 19:32:46.961 I/Halley  (22526): FINAL VOSK D RONDA 2: TRAMPA 6
+12-02 19:32:51.279 I/Halley  (20802): Vosk final: "ganamos amor"
+12-02 19:32:51.359 I/Halley  (20802): Mic: RMS prom -44.1 dBFS, máx -34.2 dBFS, pico -16.2 dBFS
+12-02 19:32:51.360 I/Halley  (20802): Mic: audio 75.00 s en 75.16 s de reloj, atraso mín 155 ms, máx 164 ms, pendiente HW máx 28 de 200 ms
+12-02 19:32:55.086 I/Halley  (20802): Vosk final: "ganamos amor"
+12-02 19:32:55.659 I/Halley  (20802): Vosk: bloque prom 9 ms, máx 60 ms
+12-02 19:32:56.359 I/Halley  (20802): Mic: RMS prom -45.6 dBFS, máx -35.3 dBFS, pico -23.0 dBFS
+12-02 19:32:56.361 I/Halley  (20802): Mic: audio 80.00 s en 80.16 s de reloj, atraso mín 155 ms, máx 162 ms, pendiente HW máx 27 de 200 ms
+12-02 19:32:59.185 I/Halley  (20802): Vosk final: "ganamos amor"
+12-02 19:33:01.365 I/Halley  (20802): Mic: RMS prom -46.5 dBFS, máx -36.3 dBFS, pico -23.5 dBFS
+12-02 19:33:01.366 I/Halley  (20802): Mic: audio 85.00 s en 85.16 s de reloj, atraso mín 156 ms, máx 166 ms, pendiente HW máx 29 de 200 ms
+12-02 19:33:03.491 I/Halley  (20802): Vosk final: "ganamos amor"
+12-02 19:33:05.674 I/Halley  (20802): Vosk: bloque prom 10 ms, máx 48 ms
+12-02 19:33:06.362 I/Halley  (20802): Mic: RMS prom -44.8 dBFS, máx -35.4 dBFS, pico -15.1 dBFS
+12-02 19:33:06.364 I/Halley  (20802): Mic: audio 90.00 s en 90.16 s de reloj, atraso mín 154 ms, máx 166 ms, pendiente HW máx 28 de 200 ms
+12-02 19:33:07.592 I/Halley  (20802): Vosk final: "ganamos amor"
+12-02 19:33:09.673 I/Halley  (23265): FINAL VOSK D RONDA 2: TRAMPA 7
+12-02 19:33:11.364 I/Halley  (20802): Mic: RMS prom -47.6 dBFS, máx -37.0 dBFS, pico -16.8 dBFS
+12-02 19:33:11.365 I/Halley  (20802): Mic: audio 95.00 s en 95.16 s de reloj, atraso mín 155 ms, máx 164 ms, pendiente HW máx 28 de 200 ms
+12-02 19:33:14.096 I/Halley  (20802): Vosk final: "organizamos"
+12-02 19:33:15.693 I/Halley  (20802): Vosk: bloque prom 10 ms, máx 56 ms
+12-02 19:33:16.363 I/Halley  (20802): Mic: RMS prom -42.3 dBFS, máx -30.1 dBFS, pico -16.2 dBFS
+12-02 19:33:16.365 I/Halley  (20802): Mic: audio 100.00 s en 100.16 s de reloj, atraso mín 155 ms, máx 164 ms, pendiente HW máx 28 de 200 ms
+12-02 19:33:17.398 I/Halley  (20802): Vosk final: "organizamos"
+12-02 19:33:20.299 I/Halley  (20802): Vosk final: "organizamos"
+12-02 19:33:21.364 I/Halley  (20802): Mic: RMS prom -43.4 dBFS, máx -32.3 dBFS, pico -17.4 dBFS
+12-02 19:33:21.365 I/Halley  (20802): Mic: audio 105.00 s en 105.16 s de reloj, atraso mín 156 ms, máx 164 ms, pendiente HW máx 27 de 200 ms
+12-02 19:33:22.896 I/Halley  (20802): Vosk final: "organizamos"
+12-02 19:33:25.291 I/Halley  (20802): Vosk final: "organizamos"
+12-02 19:33:25.438 I/Halley  (23501): FINAL VOSK D RONDA 2: TRAMPA 8
+12-02 19:33:25.658 I/Halley  (20802): Vosk: bloque prom 11 ms, máx 40 ms
+12-02 19:33:26.358 I/Halley  (20802): Mic: RMS prom -42.9 dBFS, máx -31.6 dBFS, pico -17.7 dBFS
+12-02 19:33:26.358 I/Halley  (20802): Mic: audio 110.00 s en 110.16 s de reloj, atraso mín 156 ms, máx 163 ms, pendiente HW máx 26 de 200 ms
+12-02 19:33:28.888 I/Halley  (20802): Vosk final: "amor"
+12-02 19:33:30.883 I/Halley  (20802): Vosk final: "amor"
+12-02 19:33:31.359 I/Halley  (20802): Mic: RMS prom -46.9 dBFS, máx -36.3 dBFS, pico -21.1 dBFS
+12-02 19:33:31.359 I/Halley  (20802): Mic: audio 115.00 s en 115.16 s de reloj, atraso mín 156 ms, máx 160 ms, pendiente HW máx 25 de 200 ms
+12-02 19:33:33.482 I/Halley  (20802): Vosk final: "amor"
+12-02 19:33:34.882 I/Halley  (20802): Vosk final: "amor"
+12-02 19:33:35.682 I/Halley  (20802): Vosk: bloque prom 11 ms, máx 43 ms
+12-02 19:33:36.364 I/Halley  (20802): Mic: RMS prom -46.3 dBFS, máx -37.1 dBFS, pico -22.3 dBFS
+12-02 19:33:36.365 I/Halley  (20802): Mic: audio 120.00 s en 120.16 s de reloj, atraso mín 156 ms, máx 163 ms, pendiente HW máx 26 de 200 ms
+12-02 19:33:36.899 I/Halley  (20802): Vosk final: "amor"
+12-02 19:33:38.298 I/Halley  (20802): Vosk final: "amor"
+12-02 19:33:40.197 I/Halley  (20802): Vosk final: "amor"
+12-02 19:33:41.366 I/Halley  (20802): Mic: RMS prom -47.2 dBFS, máx -39.0 dBFS, pico -23.3 dBFS
+12-02 19:33:41.367 I/Halley  (20802): Mic: audio 125.00 s en 125.16 s de reloj, atraso mín 158 ms, máx 164 ms, pendiente HW máx 27 de 200 ms
+12-02 19:33:43.805 I/Halley  (20802): Vosk final: "amor"
+12-02 19:33:45.702 I/Halley  (20802): Vosk: bloque prom 11 ms, máx 39 ms
+12-02 19:33:46.365 I/Halley  (20802): Mic: RMS prom -47.8 dBFS, máx -37.1 dBFS, pico -27.1 dBFS
+12-02 19:33:46.367 I/Halley  (20802): Mic: audio 130.00 s en 130.16 s de reloj, atraso mín 159 ms, máx 164 ms, pendiente HW máx 27 de 200 ms
+12-02 19:33:46.747 I/Halley  (23742): FINAL VOSK D RONDA 2: FIN
+12-02 19:33:51.334 I/Halley  (20802): Mic: RMS prom -52.8 dBFS, máx -40.0 dBFS, pico -16.6 dBFS
+12-02 19:33:51.335 I/Halley  (20802): Mic: audio 135.00 s en 135.13 s de reloj, atraso mín 134 ms, máx 175 ms, pendiente HW máx 41 de 200 ms
+12-02 19:33:52.691 D/Halley  (20802): onStartCommand action=com.luiscoronel.halley.action.PAUSE
+12-02 19:33:52.701 D/Halley  (20802): Estado: PAUSED
+12-02 19:33:52.792 I/Halley  (20802): Mic (parcial, 14 bloques): RMS prom -57.6 dBFS, máx -53.4 dBFS, pico -40.6 dBFS
+12-02 19:33:52.793 I/Halley  (20802): Mic (parcial, 14 bloques): audio 136.40 s en 136.53 s de reloj, atraso mín 134 ms, máx 137 ms, pendiente HW máx 3 de 200 ms
+12-02 19:33:52.794 D/Halley  (20802): Micrófono liberado
