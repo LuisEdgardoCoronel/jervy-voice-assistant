@@ -1,15 +1,25 @@
 #!/usr/bin/env bash
 # Marca en el log de Halley cada tramo de una ronda de comparación de palabras clave.
-# Uso: bash tools/ronda.sh <serial> <morgana|hailey> <etiqueta> [intentos]
+# Uso: bash tools/ronda.sh <serial> <morgana|hailey|final|audio> <etiqueta> [intentos]
 #   Motorola: ZT3229NHLB    Samsung: RFCW91LFNTV
-#   Con "intentos" al final, solo marca los 10 intentos (escalón de ajuste), sin trampas.
+#   morgana: 10 intentos + trampas de ajuste de Morgana.
+#   hailey:  10 intentos ("hey jeili") + trampas de "Halley" (1.2b.3b).
+#   final:   20 intentos de "morgana" + 8 trampas nuevas (medición final, nunca usadas para ajustar).
+#   audio:   solo marca los tramos de audio real (MÚSICA, PODCAST, RADIO, FIN); sin intentos ni trampas.
+#   Con "intentos" al final, solo marca los intentos (escalón de ajuste), sin trampas.
 # Solo escribe líneas en logcat (adb shell log); no toca nada más del teléfono.
 set -u
 SERIAL=${1:?serial del teléfono}
-CONJUNTO=${2:?morgana o hailey}
+CONJUNTO=${2:?morgana, hailey, final o audio}
 ETIQUETA=${3:?etiqueta, por ejemplo "E1 MORGANA"}
 MODO=${4:-completo}
 
+marcar() {
+  adb -s "$SERIAL" shell log -t Halley "'$1'" || { echo "No se pudo escribir la marca: $1" >&2; exit 1; }
+  echo "  [marca: $1]"
+}
+
+INTENTOS=10
 case "$CONJUNTO" in
   morgana)
     CLAVE="morgana"
@@ -28,21 +38,44 @@ case "$CONJUNTO" in
     CLAVE="hey jeili"
     TRAMPAS=("hay ley" "ahí lee" "hay líos" "hey, listo" "jalea" "Leila" "Kelly" "Heidi")
     ;;
+  final)
+    CLAVE="morgana"
+    INTENTOS=20
+    TRAMPAS=(
+      "Mi amor, ganaste"
+      "Mora y Ana vienen mañana"
+      "Se llama Morena"
+      "Mariana ganó ayer"
+      "La morgue está cerrada"
+      "Vamos a morfar algo"
+      "Me organicé bien"
+      "Una mortadela, por favor"
+    )
+    ;;
+  audio)
+    echo "$ETIQUETA en $SERIAL. Parlante de la PC a ~1 m, volumen de conversación; nadie habla durante los tramos."
+    for tramo in "MÚSICA:10 min de música en inglés" "PODCAST:10 min de podcast en español" "RADIO:10 min de radio en español (o en el auto)"; do
+      nombre=${tramo%%:*}
+      echo "Con el audio listo, apretá Enter para empezar $nombre (${tramo#*:})."
+      read -r
+      marcar "$ETIQUETA: $nombre"
+    done
+    echo "Al terminar el último tramo, apretá Enter."
+    read -r
+    marcar "$ETIQUETA: FIN"
+    echo "$ETIQUETA terminado."
+    exit 0
+    ;;
   *)
-    echo "Conjunto desconocido: $CONJUNTO (morgana o hailey)" >&2
+    echo "Conjunto desconocido: $CONJUNTO (morgana, hailey, final o audio)" >&2
     exit 1
     ;;
 esac
 
-marcar() {
-  adb -s "$SERIAL" shell log -t Halley "'$1'" || { echo "No se pudo escribir la marca: $1" >&2; exit 1; }
-  echo "  [marca: $1]"
-}
-
 echo "$ETIQUETA en $SERIAL. Con Halley escuchando, apretá Enter para empezar."
 read -r
 marcar "$ETIQUETA: INTENTOS"
-echo "Decí 10 veces \"$CLAVE\" (natural, a ~30 cm, dejando que termine el 'hola'). Enter al terminar."
+echo "Decí $INTENTOS veces \"$CLAVE\" (natural, a ~30 cm, dejando que termine el 'hola'). Enter al terminar."
 read -r
 
 if [ "$MODO" != "intentos" ]; then

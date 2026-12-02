@@ -218,13 +218,17 @@ Sobre el máximo en el Motorola, una hipótesis a confirmar: el modelo decodific
 - 10 min de música en inglés ≤ 1 falsa;
 - máximo por bloque < 100 ms (reemplazado el 2026-11-27, después de medir los desbordes).
 
-Si sherpa no los cumple después de ajustar umbral y refuerzo, el siguiente paso es probar "HEY HAILEY" (`▁HE Y ▁HA IL E Y`).
+Sherpa se ajustó con umbral y refuerzo y no cumplió: HEY HAILEY quedó descartado y MORGANA llegó como mucho a 2/10 (ver "Escalera de umbral").
 
-**La medición final se hace en los dos teléfonos**, con Vosk D y con la mejor configuración de sherpa. Incluye:
-- 20 intentos a ~30 cm;
-- los 30 min de audio real;
-- las 8 frases trampa nuevas, 5 veces cada una, marcadas con `tools/ronda.sh`;
-- el tiempo por bloque.
+**La medición final se hace solo con Vosk D** (sherpa no cumple). Incluye:
+- 20 intentos a ~30 cm, en los dos teléfonos;
+- las 8 frases trampa nuevas, 5 veces cada una, en los dos teléfonos, marcadas con `tools/ronda.sh … final`;
+- los 30 min de audio real, solo en el Motorola (decisión del usuario), con `tools/ronda.sh … audio`;
+- el tiempo por bloque y la pérdida de audio (`AudioDrift`).
+
+**Lo que esta medición no prueba:** el Motorola queda enchufado por USB toda la sesión, así que no mide el consumo de batería ni cómo se comporta el ahorro de batería del teléfono. Eso queda para el 1.3.
+
+Si Vosk D no cumple, se frena y se traen opciones: plan B "Oye Morgana" y, como última opción, openWakeWord. No se ajusta la gramática a medida de las frases nuevas.
 
 ## Comparación de palabras clave: "Morgana" y "HEY HAILEY" (rama `spike/wake-word`)
 
@@ -263,7 +267,7 @@ Para "HEY HAILEY" se usan las 8 trampas de "Halley" (1.2b.3b).
 | E | Vosk, gramática de la D, detección sobre el final con confianza (umbral 0, calibración) | 9 / 10 | 6 / 40 con umbral 0 | 18–21 / 55–161 ms |
 | Escalera E3 | sherpa HEY HAILEY `:2.0 #0.15` | 0 / 10 | 0 durante los intentos | 28–31 / 110–141 ms |
 
-Criterios: aciertos ≥ 18 / 20, trampas ≤ 2 / 40, máximo por bloque < 100 ms en el Motorola.
+Estas rondas se midieron con los criterios anteriores (trampas ≤ 2 / 40, máximo por bloque < 100 ms). Los vigentes están en "Criterios de aceptación (revisados el 2026-11-27)": aciertos ≥ 18 / 20, ≤ 1 falsa en 30 min de audio real, trampas como referencia y, en el Motorola, sin pérdida de audio y promedio por bloque < 50 ms.
 
 ### Ronda A — Vosk, "morgana" sola
 
@@ -430,7 +434,15 @@ bash tools/ronda.sh ZT3229NHLB morgana "RONDA D"            # 10 intentos + 8 tr
 bash tools/ronda.sh ZT3229NHLB hailey "E3 HEY HAILEY" intentos  # solo 10 intentos ("hey jeili")
 ```
 - Seriales: Motorola `ZT3229NHLB`, Samsung `RFCW91LFNTV`.
-- Conjuntos: `morgana` (trampas de ajuste de Morgana) y `hailey` (trampas de "Halley", 1.2b.3b).
+- Conjuntos:
+  - `morgana`: trampas de ajuste de Morgana;
+  - `hailey`: trampas de "Halley" (1.2b.3b);
+  - `final`: 20 intentos de "morgana" y las 8 trampas nuevas de la medición final;
+  - `audio`: solo marca los tramos `MÚSICA`, `PODCAST`, `RADIO` y `FIN` del audio real.
+  ```bash
+  bash tools/ronda.sh ZT3229NHLB final "FINAL VOSK D"
+  bash tools/ronda.sh ZT3229NHLB audio "AUDIO VOSK D"
+  ```
 - Activar Halley y esperar ~5 s (o ver `Micrófono abierto` en el log) **antes** de correrlo: Halley no habla al arrancar, solo al detectar.
 - El log se captura aparte: `adb -s <serial> logcat -v time -s Halley -T "<fecha del teléfono>" > archivo.log` (la fecha sale de `adb shell date +"%m-%d %H:%M:%S.000"`). Las detecciones se asignan al tramo entre dos marcas.
 

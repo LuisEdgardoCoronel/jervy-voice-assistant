@@ -46,7 +46,7 @@ El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decision
      - HEY HAILEY `:2.0 #0.15`: 0/10. El control positivo con la voz en inglés del Traductor sí detectó, pero el modelo no reconoce la pronunciación rioplatense. Quedó descartado y el E5 no se hizo.
      - MORGANA `:3.0`: 0/10 con `#0.15` y 2/10 con `#0.10`.
      - Sin falsas en ningún escalón. **Sherpa no cumple: la medición final se hace solo con Vosk D.** Detalle en "Escalera de umbral" del doc del spike.
-  4. **Medición final con Vosk D. Plan propuesto (2026-11-27); el usuario lo aprueba al empezar la sesión siguiente.** Claude no edita nada hasta tener ese OK, y lo primero es avisar de las decisiones abiertas de más abajo.
+  4. **Medición final con Vosk D. Plan aprobado (2026-12-01); preparación hecha, falta que el usuario la commitee antes de medir.** Decisiones abiertas resueltas: audio real desde el parlante de la PC a ~1 m; las 8 frases trampa quedan como están; si Vosk D no cumple, frenar y traer opciones (plan B "Oye Morgana"). Con el teléfono enchufado, esta medición no prueba el ahorro de batería: queda para el 1.3.
      - **Qué y por qué (R2):** medir Vosk D contra los criterios de aceptación revisados (ver "Criterios de aceptación" en el doc del spike) para decidir el motor y el nombre (Morgana) en el paso 5.
      - **Preparación (un cambio, que el usuario commitea antes de medir):**
        - `VoskKeywordSpotter.kt` vuelve exactamente al del commit `116a1ec` con `git restore --source 116a1ec -- app/src/main/java/com/luiscoronel/halley/audio/VoskKeywordSpotter.kt`. Eso deja la detección sobre el parcial (y sobre el final si el parcial no la mostró), la misma gramática de 10 distractoras y sin `setWords`. El comando no toca el historial, solo el archivo de trabajo.
@@ -90,19 +90,19 @@ El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decision
      - **Decisiones abiertas (confirmar al empezar):**
        1. **Fuente del audio real.** Propuesta: un parlante externo (la PC) a ~1 m del teléfono, a volumen de conversación, con Halley escuchando por el micrófono del teléfono. Si la música sale del mismo teléfono, el cancelador de eco (AEC) cambia el caso; eso queda para NF6.
        2. **Las 8 frases trampa** de arriba: cambiar las que no suenen naturales.
-       3. **Si Vosk D no cumple:** frenar y traer opciones (plan B "Oye Halley", openWakeWord) sin ajustar la gramática a medida de estas frases.
+       3. **Si Vosk D no cumple:** frenar y traer opciones (plan B "Oye Morgana", openWakeWord) sin ajustar la gramática a medida de estas frases.
      - **Riesgos:**
        - La sesión dura más de una hora. El Motorola tiene que estar enchufado por USB.
        - Con la pantalla apagada, la gestión de batería no debería cortar el servicio en primer plano, pero si se corta se ve en el log.
        - `Vosk final` loguea las palabras de la gramática (NF4, aceptado en debug).
-  5. Con eso se decide el motor y el nombre. Se pasa a `main` en un paso aparte y se borra el motor que pierde junto con `-PwakeEngine` y `buildConfig`. Si ninguno cumple: plan B "Oye Halley"; openWakeWord queda como última opción. Después, la parte 2 del 1.2b.2b. El renombre del repo y de la carpeta quedó para la etapa 8 (ver Pendientes).
+  5. Con eso se decide el motor y el nombre. Se pasa a `main` en un paso aparte y se borra el motor que pierde junto con `-PwakeEngine` y `buildConfig`. Si ninguno cumple: plan B "Oye Morgana"; openWakeWord queda como última opción. Después, la parte 2 del 1.2b.2b. El renombre del repo y de la carpeta quedó para la etapa 8 (ver Pendientes).
 - **Anterior:** Vosk con la gramática de "Halley" quedó descartado por 17/40 falsas (~43 %) en el Samsung. Antes se cerró el diagnóstico del micrófono (VOICE_RECOGNITION fija).
 
 ### Datos para el ajuste de la gramática
 - Vocabulario del modelo (100.003 palabras, revisado): están `hailey`, `haley`, `hayley`, `halley`, `hey`, `ey`, `ei`, `jay`, `jai`, `li`, `lee`, `ley`, `lei`; **no** están `jeili`, `jei`, `jey`. El modelo chico no trae el diccionario de pronunciaciones (está compilado en el grafo): no se sabe si `hailey` suena "jeili" o "ailei", ni si `hey` suena "ei" o "jei".
 - Se prefieren las variantes de una sola palabra; las de dos ("hey li"…) están solo para medirlas (mismo riesgo que "jer vi"). En la prueba del 3b, "hey li" fue la más detectada en los dos teléfonos (16 de 24 aciertos); de una palabra solo apareció `hayley` (4); `hailey`, `haley` y `halley`, nunca.
 - Si ninguna variante anda bien: probar sherpa-onnx en inglés (1.2c) antes de pensar otro nombre. "Hailey" es un nombre inglés común.
-- El plan B ante activaciones falsas ("Oye Halley") va en el plan del 1.3.
+- El plan B ante activaciones falsas ("Oye Morgana") va en el plan del 1.3.
 
 ### Acordado para el 1.2b.2b
 **Parte 2:**
@@ -241,6 +241,7 @@ adb logcat -s Halley           # ver logs
 - 2026-11-27 — "HEY HAILEY" con sherpa descartado. — Dio 0/10 con el umbral en 0.15 (y 1/10 con 0.25) con la pronunciación natural del usuario. Con la voz en inglés del Traductor sí detecta: la integración funciona, pero el modelo en inglés no reconoce la pronunciación rioplatense, y el usuario no le va a hablar en inglés. Sherpa sigue solo con MORGANA, que se pronuncia parecido en los dos idiomas.
 - 2026-11-27 — Criterio de tiempo por bloque: "sin pérdida de audio (0 desbordes y la base del atraso estable) y promedio < 50 ms", en lugar de "máximo < 100 ms". — En el Motorola, bloques de hasta 125 ms dejaron como máximo 56 ms pendientes en un búfer de 200 ms, sin perder audio: un pico aislado se recupera en las lecturas siguientes. Lo que importa es no perder audio, no el pico.
 - 2026-11-26 — El AAR de sherpa-onnx se baja de los releases de GitHub con una tarea de Gradle (URL y SHA-256 fijados en `libs.versions.toml`, caché `~/.gradle/jervy-models/`) y entra como `files(...)`. — No hay un artefacto Maven verificado y no se commitean 52 MB. Consecuencia: Android Studio no ve las clases de sherpa hasta el primer build.
+- 2026-12-01 — El plan B ante activaciones falsas es "Oye Morgana" (antes "Oye Halley"). — Sigue al cambio de palabra clave candidata a "Morgana". La decisión del 2026-11-26 queda como estaba, como registro de lo que se decidió entonces.
 
 ## Pendientes
 - v2: LLM con tool calling para lenguaje natural (con defensa contra inyección de prompts desde notificaciones; API key fuera del APK o configurada por el usuario).
