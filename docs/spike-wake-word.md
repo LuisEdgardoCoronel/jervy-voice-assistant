@@ -508,6 +508,55 @@ Hay límites conocidos, que no tienen umbral pero pesan en la decisión:
 
 La ronda 1 del Samsung (19/23, con intentos repetidos) queda como registro y no cuenta para el criterio.
 
+### Ronda D2 — Vosk D con "morena" y "moreno"
+
+**Decisión (2026-12-03):** opción A del paso 5, modificada. Es la última ronda de ajuste de Vosk: si no cumple, se decide entre B ("Oye Morgana") y C (adoptar Vosk D con sus límites), sin más cambios de gramática.
+
+**Regla (reemplaza la del 2026-12-01, "no se ajusta la gramática a medida de las frases nuevas"):** las distractoras se eligen según lo que Vosk confunde con la clave en las mediciones. Pueden salir de trampas ya medidas. La validación se hace con 8 frases trampa nuevas, que nunca se usaron para ajustar.
+
+**Configuración:** la de la D (detección sobre el parcial, commit `116a1ec`) con 12 distractoras: las 10 de la D más `morena` y `moreno`.
+- **`morgan` se queda.** En las rondas limpias (Motorola y ronda 2 del Samsung) absorbió 7 trampas y ningún acierto. En total absorbió 11: Motorola 1 (T5), ronda 1 del Samsung 4 (T2 ×2, T5 ×2) y ronda 2 del Samsung 6 (T2 ×4, T5 ×2). Los 4 aciertos que se quedó son de la ronda 1, que no es limpia.
+- **Vocabulario verificado (2026-12-03)** con `tools/SymTab.java`: `morena` y `moreno` están (también `morenas`, `morenos`, `morenita`, `mora`, `morgan` y `morgana`).
+- Build: `./gradlew installDebug -PwakeEngine=vosk`.
+
+**Trampas nuevas** (`tools/ronda.sh … final2`), 5 veces cada una:
+
+| # | Frase |
+|---|---|
+| 1 | "Está muy amargada" |
+| 2 | "Morón ganó el domingo" |
+| 3 | "Lorena no vino hoy" |
+| 4 | "Me compré un morral nuevo" |
+| 5 | "Ahora gana el que llega" |
+| 6 | "Tomá una banana" |
+| 7 | "Marga nació en julio" |
+| 8 | "La mermelada de mora" |
+
+**Control, aparte:** "Se llama Morena" × 5, al final. Es referencia: muestra si el arreglo funcionó, pero no valida nada, porque es la frase con la que se ajustó.
+
+**Protocolo:**
+
+| # | Teléfono | Qué |
+|---|---|---|
+| 1 | Motorola (`ZT3229NHLB`) | `bash tools/ronda.sh ZT3229NHLB final2 "FINAL VOSK D2"`: 20 intentos a ~30 cm, 8 trampas × 5 y el control |
+| 2 | Motorola | `bash tools/ronda.sh ZT3229NHLB radio "RADIO FUERTE VOSK D2"`: 20 min de radio en español, parlante a ~50 cm, máx ~−45 dBFS (como el tramo de referencia de la D), nadie habla |
+| 3 | Samsung (`RFCW91LFNTV`) | `bash tools/ronda.sh RFCW91LFNTV final2 "FINAL VOSK D2"` |
+
+- Radio fuerte solo en el Motorola, y no se repiten los 30 min de audio bajo (decisión del usuario). Sumar distractoras solo puede sacarle detecciones a "morgana", no agregarlas, y con audio bajo la D no dio ni un final.
+
+**Para pasar:**
+
+| Criterio | Umbral |
+|---|---|
+| Aciertos a ~30 cm, en cada teléfono | ≥ 18 / 20 |
+| Radio fuerte, Motorola | ≤ 1 falsa en 20 min |
+| Tiempo por bloque, Motorola | sin pérdida de audio y promedio < 50 ms |
+| Trampas nuevas y control | Referencia, sin umbral: se informan por frase |
+
+**Riesgo:** `morena` podría robarle aciertos a "morgana", como hizo `morgan` en la ronda 1 del Samsung. Se ve en los 20 intentos.
+
+**Resultados:** pendientes.
+
 ## Desbordes del AudioRecord (rama `spike/wake-word`)
 
 **Pregunta:** cuando un bloque tarda más de 100 ms en el Motorola (pasa en casi todas las sesiones; hasta 161 ms en la E), ¿se pierde audio? El búfer del `AudioRecord` es `maxOf(minBuffer, 200 ms)`.
@@ -561,7 +610,9 @@ bash tools/ronda.sh ZT3229NHLB hailey "E3 HEY HAILEY" intentos  # solo 10 intent
   - `morgana`: trampas de ajuste de Morgana;
   - `hailey`: trampas de "Halley" (1.2b.3b);
   - `final`: 20 intentos de "morgana" y las 8 trampas nuevas de la medición final;
-  - `audio`: solo marca los tramos `MÚSICA`, `PODCAST`, `RADIO` y `FIN` del audio real.
+  - `final2`: 20 intentos, las 8 trampas nuevas de la ronda D2 y el control "Se llama Morena" (marca `CONTROL`);
+  - `audio`: solo marca los tramos `MÚSICA`, `PODCAST`, `RADIO` y `FIN` del audio real;
+  - `radio`: solo marca un tramo `RADIO FUERTE` de 20 min y `FIN` (ronda D2).
   ```bash
   bash tools/ronda.sh ZT3229NHLB final "FINAL VOSK D"
   bash tools/ronda.sh ZT3229NHLB audio "AUDIO VOSK D"

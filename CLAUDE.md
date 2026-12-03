@@ -32,7 +32,7 @@ El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decision
 - **Último paso cerrado:** 1.2c.1 (en `main`) — sherpa-onnx 2.0.3 con el modelo KWS en inglés y "HAILEY", junto a Vosk, con el selector temporal `-PwakeEngine=sherpa|vosk` (por defecto sherpa; se compila con `./gradlew installDebug -PwakeEngine=vosk`). `BlockTimer` es común a los dos motores. Con los valores por defecto, sherpa acierta poco (Samsung 2/~10, Motorola 1/~10).
 - **En curso: comparación de palabras clave en la rama `spike/wake-word`.** El nombre de la app (Halley o Morgana) se decide con estos resultados. Detalle completo en `docs/spike-wake-word.md`, sección "Comparación de palabras clave".
   - **Forma de trabajo:** cada ronda la commitea el usuario en la rama, con su configuración (gramática, `keywords.txt`, código de prueba) y su resultado en el doc del spike. No se revierte nada a mano ni se guardan diffs aparte. Lo que gane pasa a `main` en un paso aparte.
-  - **Protocolo de cada ronda:** Claude instala y lee el log; el usuario habla. Antes de cada prueba, Claude avisa el teléfono y la configuración. El usuario activa Halley, espera ~5 s (Halley no habla al arrancar, solo al detectar) y corre `bash tools/ronda.sh <serial> <morgana|hailey> "<etiqueta>" [intentos]`, que escribe las marcas en el log. Los escalones de ajuste llevan solo 10 intentos; las rondas completas, 10 intentos más las 8 trampas × 5. Se mide primero en el Motorola (`ZT3229NHLB`) y después en el Samsung (`RFCW91LFNTV`). Herramientas (script, vocabulario de Vosk, `text2token`): sección "Herramientas del spike" del doc.
+  - **Protocolo de cada ronda:** Claude instala y lee el log; el usuario habla. Antes de cada prueba, Claude avisa el teléfono y la configuración. El usuario activa Halley, espera ~5 s (Halley no habla al arrancar, solo al detectar) y corre `bash tools/ronda.sh <serial> <morgana|hailey|final|final2|audio|radio> "<etiqueta>" [intentos]`, que escribe las marcas en el log. Los escalones de ajuste llevan solo 10 intentos; las rondas completas, 10 intentos más las 8 trampas × 5. Se mide primero en el Motorola (`ZT3229NHLB`) y después en el Samsung (`RFCW91LFNTV`). Herramientas (script, vocabulario de Vosk, `text2token`): sección "Herramientas del spike" del doc.
   - **Resultados en el Motorola (2026-11-27):**
     - A: Vosk "morgana" sola, 7/10 y 22/40 falsas, más dobles en silencio.
     - B y escalera sherpa: MORGANA 0/10 con refuerzo 1.0, 2.0 y 3.0; HEY HAILEY con refuerzo 2.0, 1/10 a 30 cm (3/3 de cerca). Sherpa no tuvo ninguna falsa.
@@ -57,17 +57,14 @@ El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decision
        - Ronda 1: 19/23. Al principio se repitieron intentos, así que no es una medición limpia; queda como registro. Sus 4 fallos salieron como la distractora "morgan".
        - Promedio por bloque de 8 a 13 ms. Dentro de una misma apertura hubo saltos de −40 a +60 ms en el atraso: parece variación de la medición, no pérdida de audio. Este criterio se aplica solo al Motorola.
        - El audio real no se midió, por decisión del usuario.
-  5. **Decisión pendiente: elegir una opción en la próxima sesión.** Ninguna está aprobada. La opción elegida se planea como un paso aparte y se registra en "Decisiones tomadas".
-     - **(A) Una última ronda D2 de Vosk, con regla explícita:**
-       - las distractoras son solo palabras comunes: sale "morgan" (le roba aciertos y casi no se dice) y entran "morena" y "moreno";
-       - se valida con un tercer juego de 8 frases trampa nuevas, que no se usen para ajustar;
-       - se mide en los dos teléfonos;
-       - radio fuerte durante 20 min, con ≤ 1 falsa como umbral;
-       - si no cumple, se pasa a B, sin más ajustes de la gramática.
-       - **Notas para el plan:**
-         - Esta regla reemplaza a la del 2026-12-01 ("sin ajustar la gramática a medida de estas frases"), que sumar "morena" no respeta.
-         - Sin "morgan", "La morgue…" y "Mora y Ana…" pueden pasar a activar: esa distractora las absorbió 5 veces entre los dos teléfonos.
-         - Antes de medir, confirmar que "morena" y "moreno" están en el vocabulario del modelo.
+  5. **Elegida la opción A, modificada (2026-12-03): ronda D2 de Vosk, la última de ajuste.** Se registró en "Decisiones tomadas". Detalle en "Ronda D2" del doc del spike.
+     - **Gramática:** la de la D más "morena" y "moreno". "morgan" se queda: en las rondas limpias (Motorola y ronda 2 del Samsung) absorbió 7 trampas y ningún acierto. En total absorbió 11: Motorola 1, ronda 1 del Samsung 4 y ronda 2 del Samsung 6 (T2 ×4, T5 ×2). Sus 4 aciertos robados son de la ronda 1, que no es limpia.
+     - **Vocabulario verificado (2026-12-03):** `morena` y `moreno` están en el modelo, como palabras sueltas.
+     - **Validación:** `tools/ronda.sh <serial> final2 "FINAL VOSK D2"`, con 20 intentos, 8 trampas nuevas × 5 y el control "Se llama Morena" × 5 (referencia), en los dos teléfonos. En el Motorola, además, `tools/ronda.sh ZT3229NHLB radio "RADIO FUERTE VOSK D2"`: 20 min de radio fuerte. Los 30 min de audio bajo no se repiten (decisión del usuario).
+     - **Para pasar:** aciertos ≥ 18/20 en cada teléfono; radio fuerte ≤ 1 falsa en 20 min; en el Motorola, sin pérdida de audio y promedio por bloque < 50 ms. Las trampas y el control se informan, sin umbral.
+     - **Si no cumple:** se decide entre B y C, sin más cambios de gramática.
+     - **Estado:** D2.1 (preparación) listo, a commitear antes de medir. Sigue: Motorola (`final2` y `radio`), después Samsung (`final2`).
+     - Las otras opciones, por si D2 no cumple:
      - **(B) "Oye Morgana":** la clave pasa a ser dos palabras, en la gramática de Vosk. Es el plan B que ya estaba previsto.
      - **(C) Adoptar Vosk D para la v1, con sus límites documentados:**
        - Samsung 19/19 (ronda 2);
@@ -221,6 +218,7 @@ adb logcat -s Halley           # ver logs
 - 2026-11-27 — Criterio de tiempo por bloque: "sin pérdida de audio (0 desbordes y la base del atraso estable) y promedio < 50 ms", en lugar de "máximo < 100 ms". — En el Motorola, bloques de hasta 125 ms dejaron como máximo 56 ms pendientes en un búfer de 200 ms, sin perder audio: un pico aislado se recupera en las lecturas siguientes. Lo que importa es no perder audio, no el pico.
 - 2026-11-26 — El AAR de sherpa-onnx se baja de los releases de GitHub con una tarea de Gradle (URL y SHA-256 fijados en `libs.versions.toml`, caché `~/.gradle/jervy-models/`) y entra como `files(...)`. — No hay un artefacto Maven verificado y no se commitean 52 MB. Consecuencia: Android Studio no ve las clases de sherpa hasta el primer build.
 - 2026-12-01 — El plan B ante activaciones falsas es "Oye Morgana" (antes "Oye Halley"). — Sigue al cambio de palabra clave candidata a "Morgana". La decisión del 2026-11-26 queda como estaba, como registro de lo que se decidió entonces.
+- 2026-12-03 — Ronda D2, última de ajuste de Vosk. Las distractoras se eligen según lo que Vosk confunde con la clave en las mediciones. Pueden salir de trampas ya medidas: así entran "morena" y "moreno", y "morgan" se queda porque en las rondas limpias absorbió 7 trampas y ningún acierto. La validación se hace con 8 frases trampa nuevas, que nunca se usaron para ajustar. Reemplaza la regla del 2026-12-01 ("no se ajusta la gramática a medida de las frases nuevas"). Si D2 no cumple, se decide entre B y C sin más cambios de gramática.
 
 ## Pendientes
 - v2: LLM con tool calling para lenguaje natural (con defensa contra inyección de prompts desde notificaciones; API key fuera del APK o configurada por el usuario).

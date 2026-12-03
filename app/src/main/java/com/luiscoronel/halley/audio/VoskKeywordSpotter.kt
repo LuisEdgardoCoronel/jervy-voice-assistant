@@ -69,6 +69,8 @@ class VoskKeywordSpotter private constructor(
                 "órganos",
                 "organizamos",
                 "margarita",
+                "morena",
+                "moreno",
             )
         private val GRAMMAR = (KEYWORDS + DISTRACTORS + "[unk]").joinToString(",", "[", "]") { "\"$it\"" }
 
