@@ -63,7 +63,7 @@ El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decision
      - **Validación:** `tools/ronda.sh <serial> final2 "FINAL VOSK D2"`, con 20 intentos, 8 trampas nuevas × 5 y el control "Se llama Morena" × 5 (referencia), en los dos teléfonos. En el Motorola, además, `tools/ronda.sh ZT3229NHLB radio "RADIO FUERTE VOSK D2"`: 20 min de radio fuerte. Los 30 min de audio bajo no se repiten (decisión del usuario).
      - **Para pasar:** aciertos ≥ 18/20 en cada teléfono; radio fuerte ≤ 1 falsa en 20 min; en el Motorola, sin pérdida de audio y promedio por bloque < 50 ms. Las trampas y el control se informan, sin umbral.
      - **Si no cumple:** se decide entre B y C, sin más cambios de gramática.
-     - **Estado:** D2.1 (preparación) commiteado (`9c86333`). **Motorola `final2` (2026-12-03): aciertos 20/20, trampas 2/40 (T2 "Morón ganó el domingo" 1, T4 "Me compré un morral nuevo" 1), control "Se llama Morena" 0/5, sin pérdida de audio, promedio por bloque 27–30 ms.** Sigue: radio fuerte en el Motorola y después `final2` en el Samsung.
+     - **Estado:** D2.1 (preparación) commiteado (`9c86333`). **Motorola `final2` (2026-12-03): aciertos 20/20, trampas 2/40 (T2 "Morón ganó el domingo" 1, T4 "Me compré un morral nuevo" 1), control "Se llama Morena" 0/5, sin pérdida de audio, promedio por bloque 27–30 ms.** **Motorola radio fuerte (2026-12-03): 0 falsas en 20 min, sin pérdida de audio. El Motorola cumple todo.** Sigue: `final2` en el Samsung.
      - Las otras opciones, por si D2 no cumple:
      - **(B) "Oye Morgana":** la clave pasa a ser dos palabras, en la gramática de Vosk. Es el plan B que ya estaba previsto.
      - **(C) Adoptar Vosk D para la v1, con sus límites documentados:**

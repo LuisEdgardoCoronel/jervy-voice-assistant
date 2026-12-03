@@ -585,7 +585,22 @@ Falsas por trampa y lo que salió en `Vosk final`:
 - El beep terminó a 270–352 ms de la detección; la respuesta, a ~1,1 s.
 - Log: `docs/spike-logs/2026-12-03-final-vosk-d2-motorola.log`.
 
-**Pendientes:** radio fuerte en el Motorola y `final2` en el Samsung.
+**Motorola, radio fuerte, 2026-12-03, 17:35:51–17:56:02 (20 min 11 s).** Misma build y misma sesión del servicio. Radio en español, parlante a ~50 cm, nadie habló. Antes de la marca se ajustó el volumen mirando el log de nivel hasta un máximo por ventana de ~−47 dBFS, con promedio ~−51 dBFS, como el tramo de referencia de la D (−50,7). Marcas con `tools/ronda.sh ZT3229NHLB radio "RADIO FUERTE VOSK D2"`: `RADIO FUERTE` a las 17:35:51 y `FIN` a las 17:56:17. El tramo se cuenta hasta la pausa (17:56:02), cuando se soltó el micrófono.
+
+| | Resultado |
+|---|---|
+| Falsas | **0 en 20 min: cumple** (≤ 1) |
+| `Vosk final` | 10, todos de distractoras: "gana" ×3, "ganamos" ×2, "margarita", "morena", "mañana", "organizamos", "órgano". Vosk oyó la radio, como en el tramo fuerte de la D |
+| Nivel, por ventana de 5 s | 243 ventanas, RMS prom medio −49,3 dBFS; máx de −57 a −19 dBFS. Hubo picos de −27 dBFS (17:46:37) y de −19/−20 dBFS (17:51:12–17), mucho más fuertes que el resto, sin detecciones |
+| Por bloque, prom / máx | 28–33 / 271 ms |
+| Pérdida de audio | ninguna: 1334,50 s de audio en 1334,58 s de reloj, base del atraso de 76 a 79 ms, pendiente HW máx 31 de 200 ms, 0 desbordes |
+
+- Con la D, en el mismo montaje, había salido 1 falsa en 13 min. Con la D2, 0 en 20 min. Las dos muestras son chicas: no prueban que la D2 sea mejor con radio, solo que esta vez cumplió el umbral.
+- Log: `docs/spike-logs/2026-12-03-radio-fuerte-vosk-d2-motorola.log`.
+
+**Motorola: cumple todo** (aciertos 20/20, radio fuerte 0 en 20 min, sin pérdida de audio y promedio por bloque < 50 ms).
+
+**Pendiente:** `final2` en el Samsung.
 
 ## Desbordes del AudioRecord (rama `spike/wake-word`)
 
