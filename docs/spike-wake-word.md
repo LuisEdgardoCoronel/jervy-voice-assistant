@@ -555,7 +555,37 @@ La ronda 1 del Samsung (19/23, con intentos repetidos) queda como registro y no 
 
 **Riesgo:** `morena` podría robarle aciertos a "morgana", como hizo `morgan` en la ronda 1 del Samsung. Se ve en los 20 intentos.
 
-**Resultados:** pendientes.
+**Motorola (`ZT3229NHLB`), `final2`, 2026-12-03, 17:20:12–17:24:37.** Build `-PwakeEngine=vosk` del commit `9c86333`. Vosk cargó la gramática D2 (`UpdateGrammarFst` con las 14 entradas, `morena` y `moreno` incluidas) sin "Ignoring word missing in vocabulary". Micrófono abierto a las 17:01:44.
+
+| | Resultado |
+|---|---|
+| Aciertos | **20 / 20** (17:20:20–17:21:35), sin dobles: cumple (≥ 18/20) |
+| Falsas en trampas | **2 / 40**: T2 1, T4 1 |
+| Control "Se llama Morena" | **0 / 5**: los 5 salieron como la distractora `morena` (uno como `moreno`) |
+| Por bloque, prom / máx | 27–30 / 207 ms |
+| Pérdida de audio | ninguna: 0 desbordes; base del atraso 124 ms en la primera apertura y 67–78 ms después de cada reapertura, estable; pendiente HW máx 54 de 200 ms |
+
+Falsas por trampa y lo que salió en `Vosk final`:
+
+| # | Frase | Falsas | `Vosk final` |
+|---|---|---|---|
+| 1 | "Está muy amargada" | 0 | "morgan margarita" ×4, "amor margarita" |
+| 2 | "Morón ganó el domingo" | **1** (17:22:02) | "morgan ganas" ×2, "morgan gana" ×2 |
+| 3 | "Lorena no vino hoy" | 0 | "morena" ×5 |
+| 4 | "Me compré un morral nuevo" | **1** (17:22:55) | ninguno |
+| 5 | "Ahora gana el que llega" | 0 | "gana" ×4, "órgano" |
+| 6 | "Tomá una banana" | 0 | "gana" ×2, "mañana gana", "mañana mañana", "ganamos" |
+| 7 | "Marga nació en julio" | 0 | "margarita", "ganas" ×2 |
+| 8 | "La mermelada de mora" | 0 | "moreno" ×4, "morgan", "ganas" (este último, justo después de la marca) |
+
+- **El arreglo de "Morena" funciona:** el control dio 0/5 (con la D había dado 1/5 en este teléfono). `morena` también absorbió "Lorena" ×5, y `moreno` absorbió "mora" ×4.
+- **`morena` no le robó aciertos a "morgana":** 20/20.
+- `morgan` absorbió 5 repeticiones de la T1 y 4 de la T2. La falsa de la T2 ("Morón ganó") es la única repetición de esa frase que no se quedó la distractora.
+- La T4 ("morral") se comportó como "Morena" en la D: ningún final en todo el tramo y una detección desde el parcial, a los 21 s de la marca.
+- El beep terminó a 270–352 ms de la detección; la respuesta, a ~1,1 s.
+- Log: `docs/spike-logs/2026-12-03-final-vosk-d2-motorola.log`.
+
+**Pendientes:** radio fuerte en el Motorola y `final2` en el Samsung.
 
 ## Desbordes del AudioRecord (rama `spike/wake-word`)
 
