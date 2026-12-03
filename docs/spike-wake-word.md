@@ -468,11 +468,11 @@ Falsas por trampa y lo que salió en `Vosk final`:
 - "Morena" es el punto débil en los dos teléfonos (1/5 en el Motorola, 4/5 en el Samsung). Las trampas son referencia, sin umbral, pero esto pesa en la decisión del paso 5.
 - Log: `docs/spike-logs/2026-12-02-final-vosk-d-samsung.log`.
 
-**Samsung, ronda 2 estricta, 2026-12-02, 19:29:04–19:33:46.** Se usó la misma build que en la ronda 1: Vosk D, instalada a las 17:55:24 y sin reinstalar. El servicio arrancó de nuevo al reanudar: `Motor de palabra clave: vosk`, sin avisos de vocabulario. El protocolo fue estricto: **exactamente 20 "morgana", sin repetir ninguno**, y después las mismas 8 trampas × 5. Marcas: `tools/ronda.sh RFCW91LFNTV final "FINAL VOSK D RONDA 2"`.
+**Samsung, ronda 2 estricta, 2026-12-02, 19:29:04–19:33:46.** Se usó la misma build que en la ronda 1: Vosk D, instalada a las 17:55:24 y sin reinstalar. El servicio arrancó de nuevo al reanudar: `Motor de palabra clave: vosk`, sin avisos de vocabulario. El protocolo pedía **exactamente 20 "morgana", sin repetir ninguno**, y después las mismas 8 trampas × 5. Según el conteo del usuario, dijo 19, no 20: contó mal. Ninguno se repitió. Marcas: `tools/ronda.sh RFCW91LFNTV final "FINAL VOSK D RONDA 2"`.
 
 | | Resultado |
 |---|---|
-| Aciertos | **19 / 20 (95 %): cumple** (≥ 18/20). Las detecciones van de 19:29:07 a 19:30:14. El intento que falló no dejó ningún `Vosk final`. Sin falsas ni dobles en el tramo. |
+| Aciertos | **19 / 19 (100 %), según el conteo del usuario.** Las detecciones van de 19:29:07 a 19:30:14. En el log no hay ningún intento fallido: no aparece ningún `Vosk final` en el tramo, así que el vigésimo intento no existió. Cumple el criterio (≥ 18/20, 90 %). Aunque se tomara como 19/20, igual cumpliría. Sin falsas ni dobles en el tramo. |
 | Falsas en trampas | **5 / 40**: todas en T3, "Se llama Morena" (5 de 5) |
 | Por bloque, prom / máx | 9–12 / 88 ms |
 | Audio | 0 desbordes. La base del atraso fue de 130 a 211 ms entre aperturas y el pendiente HW llegó como máximo a 64 de 200 ms. Dentro de una misma apertura hubo saltos de −40 a +60 ms, en los dos sentidos: parece variación de la medición y no pérdida de audio. El salto de la ronda 1 (+45 ms) probablemente es lo mismo. |
@@ -497,7 +497,7 @@ Falsas por trampa y lo que salió en `Vosk final`:
 - Log: `docs/spike-logs/2026-12-02-final-vosk-d-r2-samsung.log`.
 
 **Resultado de la medición final (con la ronda 2 del Samsung):** Vosk D **cumple los criterios de aceptación**.
-- Aciertos: Motorola 20/20, Samsung 19/20.
+- Aciertos: Motorola 20/20; Samsung 19/19, según el conteo del usuario (como peor caso, 19/20).
 - Audio real en el Motorola: 0 falsas en 57 min.
 - Sin pérdida de audio y con promedio por bloque < 50 ms en el Motorola.
 

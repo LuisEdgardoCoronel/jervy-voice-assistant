@@ -53,7 +53,7 @@ El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decision
        - Sin pérdida de audio; promedio por bloque de 27 a 34 ms.
        - Tramo de referencia con radio fuerte, parlante a ~50 cm y máx ~−45 dBFS: 1 falsa en 13 min, equivale a ~4,6 por hora.
      - **Samsung:** cumple los aciertos en la ronda 2 estricta.
-       - Ronda 2, con exactamente 20 intentos y sin repetir: aciertos 19/20 (95 %); trampas 5/40, todas de "Morena" (5/5).
+       - Ronda 2, sin repetir intentos: aciertos 19/19, según el conteo del usuario. Dijo 19 en lugar de los 20 previstos; en el peor caso serían 19/20, que también cumple. Trampas 5/40, todas de "Morena" (5/5).
        - Ronda 1: 19/23. Al principio se repitieron intentos, así que no es una medición limpia; queda como registro. Sus 4 fallos salieron como la distractora "morgan".
        - Promedio por bloque de 8 a 13 ms. Dentro de una misma apertura hubo saltos de −40 a +60 ms en el atraso: parece variación de la medición, no pérdida de audio. Este criterio se aplica solo al Motorola.
        - El audio real no se midió, por decisión del usuario.
@@ -70,7 +70,7 @@ El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decision
          - Antes de medir, confirmar que "morena" y "moreno" están en el vocabulario del modelo.
      - **(B) "Oye Morgana":** la clave pasa a ser dos palabras, en la gramática de Vosk. Es el plan B que ya estaba previsto.
      - **(C) Adoptar Vosk D para la v1, con sus límites documentados:**
-       - Samsung 19/20;
+       - Samsung 19/19 (ronda 2);
        - "Morena" activa (5/5 en el Samsung);
        - ~1 falsa cada 13 min con radio fuerte, en el Motorola.
        - Con el uso real se decide en el 1.3.
