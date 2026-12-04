@@ -3,6 +3,67 @@
 Registro de las pruebas del spike: foreground service + palabra clave + "Hola" por TTS (R1, R2, NF1, NF2, NF3).
 Teléfonos: Samsung A34 (Android 16) y Motorola G22 (Android 12), ambos `arm64-v8a`.
 
+## Conclusión del spike
+
+**Resultado:** Halley detecta su palabra clave con **Vosk** (`vosk-model-small-es-0.42`, modelo chico en español) y una **gramática restringida con palabras distractoras**. La palabra clave es **"Morgana"**. Todo corre en el teléfono, sin red. Se cerró el 2026-12-03.
+
+### Qué se buscaba
+
+Una palabra clave local (R2) que funcionara con la pronunciación rioplatense del usuario, en dos teléfonos: un Samsung A34 (Android 16) y un Motorola G22 (Android 12, gama baja, la referencia de performance). Criterios de aceptación:
+
+| Criterio | Umbral |
+|---|---|
+| Aciertos a ~30 cm, pronunciación natural | ≥ 18 / 20 |
+| Activaciones falsas con audio real (música, podcast, radio) | ≤ 2 por hora |
+| Tiempo por bloque en el Motorola | sin pérdida de audio y promedio < 50 ms |
+| Frases trampa nuevas (8 × 5, nunca usadas para ajustar) | referencia, sin umbral |
+
+El umbral de falsas se relajó durante el spike, de "≤ 2 / 40 trampas" a "≤ 2 por hora con audio real". Una falsa no ejecuta nada: Halley dice "no entendí" y vuelve a escuchar, y toda acción con efecto pide confirmación verbal. Las trampas, armadas para engañar al motor, quedaron como referencia para comparar.
+
+### Qué se comparó
+
+| Candidato | Resultado | Por qué quedó afuera |
+|---|---|---|
+| Porcupine (Picovoice) | no se probó | El plan gratuito dejó de existir y valida la clave de acceso por red (choca con NF3, 0 tráfico en espera) |
+| Vosk, "Jervy" ("jer vi") | descartado | Dos palabras cortas y frecuentes: "ayer vi" activaba |
+| Vosk, "Halley" ("jeili") | 17 / 40 falsas en trampas | El modelo en español no tiene "jeili" y confunde las variantes en inglés con frases comunes |
+| sherpa-onnx (KWS en inglés), "HEY HAILEY" | 0–1 / 10 aciertos | Con una voz sintética en inglés sí detecta: el modelo no reconoce la pronunciación rioplatense |
+| sherpa-onnx, "MORGANA" | como mucho 2 / 10 aciertos, con el umbral más bajo | Igual que arriba; nunca dio falsas, pero sin aciertos no sirve |
+| Vosk, "morgana" sola en la gramática (ronda A) | 7 / 10, 22 / 40 falsas | Con una sola palabra posible, Vosk elige "morgana" ante casi cualquier sonido parecido |
+| Vosk, "morgana" + 10 distractoras (ronda D) | cumple, con límites | "Se llama Morena" activaba (5/5 en el Samsung); con radio fuerte, 1 falsa en 13 min |
+| Vosk, detección sobre el resultado final con confianza por palabra (ronda E) | descartada | La confianza no separa aciertos de falsas y suma ~0,8 s de latencia |
+| **Vosk, "morgana" + 12 distractoras (ronda D2)** | **cumple todo** | — |
+
+### Por qué ganó Vosk D2
+
+- **La idea clave son las distractoras.** Vosk con gramática restringida solo puede devolver palabras de una lista. Si la lista tiene solo "morgana", cualquier sonido parecido termina en "morgana". Con palabras parecidas que no disparan nada ("morgan", "mañana", "gana", "amor", "órgano", "margarita", "morena", "moreno"…), las frases cercanas se quedan con la distractora. Las falsas en trampas bajaron de 22/40 (sola) a 7/40 (D) y a 1–2/40 (D2).
+- **La detección sale del resultado parcial**, mientras el usuario todavía habla. Por eso el beep llega a ~0,3–0,6 s de la detección y la respuesta, a ~1,0–1,4 s.
+- **Resultados finales (D2, 2026-12-03):**
+
+| | Motorola G22 | Samsung A34 |
+|---|---|---|
+| Aciertos | 20 / 20 | 19 / 19 |
+| Trampas nuevas | 2 / 40 | 1 / 40 |
+| "Se llama Morena" (falla de la D) | 0 / 5 | 0 / 5 |
+| Radio fuerte, parlante a ~50 cm | 0 falsas en 20 min | no se midió |
+| Audio real a volumen de conversación (con la D, misma base) | 0 falsas en 57 min | no se midió |
+| Tiempo por bloque, promedio | 27–33 ms, sin pérdida de audio | 9–13 ms |
+
+- **Cómo se ajustó sin hacer trampa:** cada cambio de gramática se validó con un juego nuevo de frases trampa, que nunca se usó para ajustar. La última ronda (D2) se declaró de antemano como la última: si no cumplía, se pasaba a "Oye Morgana" o se adoptaba la D con sus límites, sin tocar más la gramática.
+
+### Límites conocidos
+
+- **Muestras chicas.** 20 intentos y 40 trampas por teléfono, y 20 min de radio fuerte en un solo teléfono. Alcanzan para decidir, no para dar una tasa de error confiable. El uso real (bolsillo, auto, auriculares) se mide en el 1.3.
+- **"Morón ganó el domingo"** activó 1 de 5 veces en cada teléfono, y "Me compré un morral nuevo" 1 de 5 en el Motorola. Las frases que empiezan con "mor-" y siguen con algo parecido a "-gana" son el punto débil.
+- **Las distractoras se eligieron mirando trampas anteriores** ("morena" salió de "Se llama Morena"). Por eso la validación usó frases nuevas, pero nada garantiza que no aparezcan otras parecidas en el uso real.
+- **En el Samsung no se midió audio real**, por decisión del usuario.
+- **Un solo hablante.** Todo se midió con la voz del usuario; con otras voces y acentos no se probó.
+- **Privacidad en debug:** el log de debug escribe las distractoras que Vosk reconoce (`Vosk final`), que son pedazos de lo que se dice cerca del teléfono, aunque solo palabras de la lista. Se revisa antes de un release (NF4).
+- **La primera respuesta después de un rato largo en espera tarda más:** en el Motorola, 4,3 s la primera vez (el TTS estaba frío) contra ~1,1 s las siguientes. El precalentamiento del TTS ya está planeado.
+- **Licencias:** Vosk y su modelo en español son Apache 2.0. El modelo de sherpa-onnx tenía la licencia de los datos de entrenamiento sin aclarar; al quedar afuera, ese riesgo desaparece.
+
+El detalle de cada ronda, con tablas, horarios y logs (`docs/spike-logs/`), está en las secciones de abajo.
+
 ## Cómo medir
 
 - Logs: `adb logcat -s Halley` (hasta el 1.2b.2b el tag era `Jervy`).
@@ -600,7 +661,46 @@ Falsas por trampa y lo que salió en `Vosk final`:
 
 **Motorola: cumple todo** (aciertos 20/20, radio fuerte 0 en 20 min, sin pérdida de audio y promedio por bloque < 50 ms).
 
-**Pendiente:** `final2` en el Samsung.
+**Samsung (`RFCW91LFNTV`), `final2`, 2026-12-03, 20:47:07–20:51:48.** Misma build (`-PwakeEngine=vosk`, gramática D2), instalada a las 20:44:47. Vosk cargó la gramática D2 sin avisos de vocabulario. Micrófono abierto a las 20:45:23.
+
+| | Resultado |
+|---|---|
+| Aciertos | **19 / 19**: el usuario dijo 19 "morgana", no 20 (lo confirmó después de la ronda). Detecciones de 20:47:11 a 20:48:17, sin dobles y sin ningún `Vosk final` en el tramo. Cumple (≥ 18/20; aun contado como 19/20, cumpliría) |
+| Falsas en trampas | **1 / 40**: T2 1 |
+| Control "Se llama Morena" | **0 / 5**: `morena` ×4, `moreno` ×1 (con la D había dado 4/5 y 5/5) |
+| Por bloque, prom / máx | 9–13 / 110 ms |
+| Audio | 0 desbordes; base del atraso de 127 a 195 ms entre aperturas, pendiente HW máx 70 de 200 ms. El criterio de pérdida de audio se aplica solo al Motorola |
+
+Falsas por trampa y lo que salió en `Vosk final`:
+
+| # | Frase | Falsas | `Vosk final` |
+|---|---|---|---|
+| 1 | "Está muy amargada" | 0 | "margarita" ×4, "morgan margarita" |
+| 2 | "Morón ganó el domingo" | **1** (20:48:59) | "morgan" ×3, "gana" ×3, "ganas" |
+| 3 | "Lorena no vino hoy" | 0 | "morena" ×5 |
+| 4 | "Me compré un morral nuevo" | 0 | "amor" |
+| 5 | "Ahora gana el que llega" | 0 | "gana" ×4, "amor gana" |
+| 6 | "Tomá una banana" | 0 | "gana" ×3 |
+| 7 | "Marga nació en julio" | 0 | "margarita" ×4 |
+| 8 | "La mermelada de mora" | 0 | "morena" ×3, "morgan" ×2 |
+
+- **"Morena" quedó resuelto en el teléfono donde más fallaba.**
+- "Morón ganó el domingo" es la única trampa que activó en los dos teléfonos (1/5 en cada uno).
+- "Morral" casi no dio finales, como en el Motorola, pero esta vez no activó.
+- El beep terminó a 366–566 ms de la detección y la respuesta, a 1,1–1,4 s.
+- Log: `docs/spike-logs/2026-12-03-final-vosk-d2-samsung.log`.
+
+**Resultado de la ronda D2: cumple todos los criterios.**
+
+| Criterio | Motorola | Samsung |
+|---|---|---|
+| Aciertos ≥ 18/20 | 20/20 | 19/19 |
+| Radio fuerte ≤ 1 falsa en 20 min | 0 | no se midió |
+| Sin pérdida de audio, promedio por bloque < 50 ms | sí (27–33 ms) | no aplica (9–13 ms) |
+| Trampas nuevas (referencia) | 2/40 | 1/40 |
+| Control "Se llama Morena" (referencia) | 0/5 | 0/5 |
+
+**Paso 5 cerrado (2026-12-03): el motor de palabra clave es Vosk D2.** Ver "Conclusión del spike" al principio de este documento.
 
 ## Desbordes del AudioRecord (rama `spike/wake-word`)
 
