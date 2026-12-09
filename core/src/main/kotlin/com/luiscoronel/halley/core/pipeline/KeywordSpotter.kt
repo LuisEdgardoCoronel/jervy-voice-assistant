@@ -1,7 +1,7 @@
 package com.luiscoronel.halley.core.pipeline
 
 /**
- * Motor de palabra clave (Vosk, sherpa-onnx, …). Recibe bloques de audio y avisa cuando reconoce la palabra.
+ * Motor de palabra clave (Vosk, …). Recibe bloques de audio y avisa cuando reconoce la palabra.
  *
  * No es thread-safe: se usa desde una sola colección a la vez.
  */

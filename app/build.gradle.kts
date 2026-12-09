@@ -31,19 +31,10 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         // Los dos teléfonos de prueba son arm64-v8a: se descartan las librerías nativas de las otras ABIs
-        // (Vosk, JNA y sherpa-onnx traen cuatro o más).
+        // (Vosk y JNA traen cuatro o más).
         ndk {
             abiFilters += "arm64-v8a"
         }
-
-        // Selector de motor de palabra clave (1.2c), temporal hasta decidir el motor: se borra junto con el que pierda.
-        // ./gradlew installDebug -PwakeEngine=vosk (por defecto sherpa).
-        val wakeEngine = providers.gradleProperty("wakeEngine").getOrElse("sherpa")
-        val wakeEngines = setOf("sherpa", "vosk")
-        if (wakeEngine !in wakeEngines) {
-            throw GradleException("wakeEngine=$wakeEngine no es válido; usar uno de $wakeEngines")
-        }
-        buildConfigField("String", "WAKE_ENGINE", "\"$wakeEngine\"")
     }
 
     buildTypes {
@@ -60,8 +51,6 @@ android {
     }
     buildFeatures {
         compose = true
-        // Solo para WAKE_ENGINE (selector temporal del 1.2c).
-        buildConfig = true
     }
     lint {
         // targetSdk 36 con compileSdk 37.1 es intencional: ver "Decisiones tomadas" en CLAUDE.md.
@@ -180,17 +169,6 @@ abstract class DownloadModelTask : DownloadVerifiedTask() {
     }
 }
 
-/** Descarga una librería (.aar) verificada, para usarla como dependencia de archivo. */
-abstract class DownloadAarTask : DownloadVerifiedTask() {
-    @get:OutputFile
-    abstract val outputFile: RegularFileProperty
-
-    @TaskAction
-    fun run() {
-        cachedFile("aar").copyTo(outputFile.get().asFile, overwrite = true)
-    }
-}
-
 // Nombre de la época de "Jervy": se mantiene para no volver a descargar el modelo de Vosk.
 val downloadCacheDir = File(gradle.gradleUserHomeDir, "jervy-models")
 
@@ -207,35 +185,10 @@ val downloadVoskModel =
         offline.set(gradle.startParameter.isOffline)
     }
 
-val downloadSherpaKwsModel =
-    tasks.register<DownloadModelTask>("downloadSherpaKwsModel") {
-        group = "halley"
-        description = "Descarga y verifica el modelo KWS de sherpa-onnx (inglés) para la palabra clave."
-        url.set(libs.versions.sherpaKwsModelUrl)
-        sha256.set(libs.versions.sherpaKwsModelSha256)
-        assetPath.set("models/sherpa-kws-en")
-        // Solo int8 y tokens (~5 MB de los 17): sin los fp32, bpe.model, keywords de ejemplo ni test_wavs.
-        includes.set(listOf("encoder-*.int8.onnx", "decoder-*.int8.onnx", "joiner-*.int8.onnx", "tokens.txt"))
-        writeVoskUuid.set(false)
-        cacheDir.set(downloadCacheDir)
-        offline.set(gradle.startParameter.isOffline)
-    }
-
-val downloadSherpaAar =
-    tasks.register<DownloadAarTask>("downloadSherpaAar") {
-        group = "halley"
-        description = "Descarga y verifica el AAR de sherpa-onnx (releases de GitHub)."
-        url.set(libs.versions.sherpaOnnxAarUrl)
-        sha256.set(libs.versions.sherpaOnnxAarSha256)
-        cacheDir.set(downloadCacheDir)
-        offline.set(gradle.startParameter.isOffline)
-        outputFile.set(layout.buildDirectory.file("libs/sherpa-onnx-${libs.versions.sherpaOnnx.get()}.aar"))
-    }
-
 tasks.register("downloadWakeWordModels") {
     group = "halley"
     description = "Descarga y verifica todos los modelos de palabra clave."
-    dependsOn(downloadVoskModel, downloadSherpaKwsModel)
+    dependsOn(downloadVoskModel)
 }
 
 dependencies {
@@ -250,7 +203,6 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.vosk.android)
-    implementation(files(downloadSherpaAar.flatMap { it.outputFile }))
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
@@ -263,6 +215,5 @@ dependencies {
 androidComponents {
     onVariants { variant ->
         variant.sources.assets?.addGeneratedSourceDirectory(downloadVoskModel, DownloadModelTask::outputDir)
-        variant.sources.assets?.addGeneratedSourceDirectory(downloadSherpaKwsModel, DownloadModelTask::outputDir)
     }
 }
