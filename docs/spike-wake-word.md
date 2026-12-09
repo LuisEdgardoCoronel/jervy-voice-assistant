@@ -793,4 +793,12 @@ Limpieza en `spike/wake-word` antes del merge `--no-ff` a `main` (2026-12-09): s
 
 - `./gradlew test` y `./gradlew lint ktlintCheck`: pasan. Lint: 13 warnings, todos ajenos al paso (7 `UnusedResources` y 1 `RedundantLabel` heredados, y 5 de versiones nuevas de Gradle, AGP, Compose BOM y Kotlin).
 - APK debug: de 122,2 MB a 84,7 MB. Ya no trae `libsherpa-onnx-*.so`, `libonnxruntime.so` ni `assets/models/sherpa-kws-en/`.
-- Prueba a mano: pendiente (Motorola y Samsung: detección de "Morgana", "Simular detección", Pausar/Reanudar).
+- Control en `main` después del merge (`98b44f0`), con `./gradlew test assembleDebug --rerun-tasks`: 41 tests, 0 fallos; el APK es igual (84,7 MB, sin sherpa). El build avisa `Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libjnidispatch.so, libvosk.so` (ver Pendientes en CLAUDE.md).
+- **Prueba a mano (2026-12-09), según el usuario: "muy bien" en los dos teléfonos** (detección de "Morgana", "Simular detección", Pausar/Reanudar). Sobre la última prueba en el Motorola, el usuario notó que "demoró un poco en empezar a escuchar".
+- **Log del Motorola, build del merge** (instalada a las 17:21:43, sesión 17:22:08–17:22:46):
+  - Arranque: del START (17:22:08.576) a "Micrófono abierto" (17:22:12.505) pasaron 3,9 s. Los tiempos son los de siempre: modelo de Vosk cargado en 2500 ms y TTS inicializado en 1936 ms, en paralelo.
+  - **Primera apertura del micrófono: desborde.** Atraso de 885–906 ms y pendiente HW de 481 de 200 ms (`DESBORDE`): se perdió audio al empezar a escuchar. Entre "Micrófono abierto" (12.505) y la línea `Micrófono: dispositivo …` (13.407) pasaron 902 ms. Esa línea la escribe `logInputInfo()`, que corre después de `startRecording()` y antes de la primera lectura: el audio se acumula mientras se consultan `routedDevice` y los `isAvailable()` de AGC, NS y AEC. El atraso inicial coincide con esa demora. **Hipótesis:** esa consulta tarda mucho la primera vez en el proceso y frena la lectura.
+  - En las aperturas siguientes, la misma consulta tardó 160–200 ms y el atraso quedó en 69–104 ms, sin desbordes. En la sesión anterior (17:05, el build de la rama) la primera apertura tardó 312 ms en esa línea y quedó con atraso de 330 ms, sin desborde.
+  - Primera respuesta: 3759 ms de la detección a la respuesta terminada (TTS frío, ya conocido; el precalentamiento está en la parte 2 del 1.2b.2b). Las siguientes, de 991 a 1108 ms.
+  - El 6.2 no tocó el código de audio, así que no parece una regresión del paso. Queda en Pendientes.
+- Samsung: sin log revisado (no estaba conectado).
