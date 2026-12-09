@@ -1,4 +1,4 @@
-# CLAUDE.md — Halley
+# CLAUDE.md — Morgana
 
 ## Forma de trabajo (leer antes de cualquier cambio)
 
@@ -27,12 +27,12 @@
 
 ## Estado actual
 
-El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decisiones). Pasa a llamarse **Morgana** en el paso 6.1.
+El asistente se llama **Morgana** (antes Halley y Jervy, ver Decisiones). Lo interno (clases, paquete, applicationId, tag de log, IDs de canal) sigue como Halley hasta el 6.1b.
 
 - **Spike de palabra clave: cerrado (2026-12-03).** El motor es Vosk D2: `vosk-model-small-es-0.42`, gramática restringida con "morgana" y 12 distractoras, detección sobre el parcial. Motorola 20/20, trampas 2/40, radio fuerte 0 falsas en 20 min, sin pérdida de audio; Samsung 19/19, trampas 1/40. sherpa-onnx quedó descartado. Conclusión, rondas y límites en `docs/spike-wake-word.md`; logs en `docs/spike-logs/`; herramientas (`tools/ronda.sh`, `tools/SymTab.java`) en "Herramientas del spike" del mismo doc.
-- **Último paso cerrado: 6.2, limpieza y pase a `main` (2026-12-09).** Se borraron sherpa-onnx completo, el selector `-PwakeEngine` con `buildConfig`, y `VoskResultParser.words()` con sus tests. Stack cerrado con Vosk D2. Merge `--no-ff` en `main` (`98b44f0`); control en `main`: 41 tests sin fallos y el APK debug pasó de 122,2 MB a 84,7 MB. Prueba a mano bien en los dos teléfonos. En la primera apertura del micrófono del Motorola hubo un desborde (ver Pendientes). Detalle en "Pase a main (paso 6.2)" del doc del spike. El tag `v0.1-wake-word` lo pone el usuario.
+- **Último paso cerrado: 6.2, limpieza y pase a `main` (2026-12-09).** Se borraron sherpa-onnx completo, el selector `-PwakeEngine` con `buildConfig`, y `VoskResultParser.words()` con sus tests. Stack cerrado con Vosk D2. Merge `--no-ff` en `main` (`98b44f0`); control en `main`: 41 tests sin fallos y el APK debug pasó de 122,2 MB a 84,7 MB. Prueba a mano bien en los dos teléfonos. En la primera apertura del micrófono del Motorola hubo un desborde (ver Pendientes). Detalle en "Pase a main (paso 6.2)" del doc del spike. Tag `v0.1-wake-word` puesto.
 - **Próximos pasos, en este orden, cada uno con su plan y el OK del usuario:**
-  1. **6.1, renombre a Morgana (opción C), en dos commits.** 6.1a: lo visible (`strings.xml`) y la Spec, con su entrada en Decisiones. 6.1b: lo interno (clases `Halley*`, `Theme.Halley`, paquete y applicationId `com.luiscoronel.morgana`, tag de log `Morgana`, IDs de canal, `rootProject.name`, grupo de Gradle y `tools/ronda.sh`). La desinstalación de la app vieja en los teléfonos la hace el usuario. El doc del spike y sus logs quedan como registro. El repo y la carpeta siguen para la etapa 8.
+  1. **6.1, renombre a Morgana (opción C), en dos commits.** 6.1a (hecho, falta el commit y la prueba a mano): lo visible (`strings.xml`) y la Spec, con su entrada en Decisiones. 6.1b: lo interno (clases `Halley*`, `Theme.Halley`, paquete y applicationId `com.luiscoronel.morgana`, tag de log `Morgana`, IDs de canal, `rootProject.name`, grupo de Gradle y `tools/ronda.sh`). La desinstalación de la app vieja en los teléfonos la hace el usuario. El doc del spike y sus logs quedan como registro. El repo y la carpeta siguen para la etapa 8.
   2. Parte 2 del 1.2b.2b (abajo).
   3. 1.3: uso real (bolsillo, auto, auriculares). Plan B ante activaciones falsas: "Oye Morgana".
 - **Mediciones que quedan en el código:** `AudioDrift` (log `Mic: audio … de reloj, atraso …, pendiente HW …`) y `AudioLevel`. Se decide al cerrar el 1.3 (ver Pendientes).
@@ -40,6 +40,7 @@ El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decision
 ### Acordado para el 1.2b.2b
 **Parte 2:**
 - Precalentar el TTS al inicializar (utterance con volumen 0; nada de `synthesizeToFile`, que escribe audio a disco).
+- Desborde en la primera apertura del micrófono del Motorola (ver Pendientes). Va junto con el precalentamiento del TTS: los dos son problemas del primer uso después de activar.
 - Investigar por qué el beep termina a ~370 ms de la detección si dura 150 ms (hipótesis: `first()` espera el `stop()`/`release()` del `AudioRecord`).
 - Release firmado con la clave de debug, temporal hasta el APK firmado de la etapa 8; `assembleRelease` con R8 y reglas `-keep` para Vosk/JNA si hacen falta.
 
@@ -48,7 +49,7 @@ El asistente se llama **Halley** (pronunciado "jeili"; antes Jervy, ver Decision
 ## Spec
 
 ### Objetivo
-Halley es un asistente de voz para Android, manos libres, pensado para usar mientras manejás o hacés actividad física (con auriculares). Se abre, queda corriendo en segundo plano con una notificación fija, espera la palabra clave "Halley" y ejecuta órdenes habladas, respondiendo por voz.
+Morgana es un asistente de voz para Android, manos libres, pensado para usar mientras manejás o hacés actividad física (con auriculares). Se abre, queda corriendo en segundo plano con una notificación fija, espera la palabra clave "Morgana" y ejecuta órdenes habladas, respondiendo por voz.
 
 Es un proyecto de portfolio y de uso personal (compartible con amigos vía APK). **No se publica en Play Store.** Prioridad: pocos comandos que funcionen de forma sólida, buena arquitectura, tests y una demo real.
 
@@ -57,30 +58,30 @@ Es un proyecto de portfolio y de uso personal (compartible con amigos vía APK).
 - **No incluye (por ahora):** iOS, publicación en Play Store, AccessibilityService / simulación de toques, LLM, llamadas por WhatsApp, integración con apps de delivery/viajes, UI elaborada.
 
 ### Requisitos funcionales
-1. **R1 — Servicio en segundo plano.** Al abrir la app y tocar "Activar", arranca un foreground service de tipo micrófono con notificación fija ("Halley está escuchando"). La notificación tiene acciones: Pausar/Reanudar y Cerrar.
-2. **R2 — Palabra clave local.** Detección de "Halley" 100% en el dispositivo (sin red). Recién al detectarla se escucha la orden. Señal sonora corta al activarse.
+1. **R1 — Servicio en segundo plano.** Al abrir la app y tocar "Activar", arranca un foreground service de tipo micrófono con notificación fija ("Morgana está escuchando"). La notificación tiene acciones: Pausar/Reanudar y Cerrar.
+2. **R2 — Palabra clave local.** Detección de "Morgana" 100% en el dispositivo (sin red). Recién al detectarla se escucha la orden. Señal sonora corta al activarse.
 3. **R3 — Pausa y cierre.**
-   - "Halley, pausa" → libera el micrófono (detector apagado, consumo mínimo). Se reanuda desde la notificación o la app.
-   - "Halley, es todo por hoy" → responde una despedida, detiene el servicio y quita la notificación.
-4. **R4 — Notificaciones.** "Halley, ¿tengo notificaciones?" → dice cuántas hay y de qué apps; si se pide ("leelas"), lee remitente y texto. Usa NotificationListenerService. Ignora notificaciones propias, persistentes y de sistema.
-5. **R5 — WhatsApp.** "Halley, mandale un mensaje a mamá que diga llegaré tarde" →
+   - "Morgana, pausa" → libera el micrófono (detector apagado, consumo mínimo). Se reanuda desde la notificación o la app.
+   - "Morgana, es todo por hoy" → responde una despedida, detiene el servicio y quita la notificación.
+4. **R4 — Notificaciones.** "Morgana, ¿tengo notificaciones?" → dice cuántas hay y de qué apps; si se pide ("leelas"), lee remitente y texto. Usa NotificationListenerService. Ignora notificaciones propias, persistentes y de sistema.
+5. **R5 — WhatsApp.** "Morgana, mandale un mensaje a mamá que diga llegaré tarde" →
    - resuelve el contacto (ver R7)
    - **siempre confirma por voz**: "¿Le mando a Mamá: 'llegaré tarde'? Decí sí o no."
    - si hay una notificación reciente de WhatsApp de ese contacto con acción de respuesta → responde por ahí (RemoteInput), funciona con pantalla bloqueada
    - si no → abre el chat con el texto precargado vía intent y avisa que hay que tocar enviar (v1 no automatiza el toque)
-6. **R6 — Llamadas.** "Halley, llamá a mamá" → resuelve contacto (R7), confirma por voz y llama con `ACTION_CALL` (permiso CALL_PHONE). Solo llamadas telefónicas normales.
+6. **R6 — Llamadas.** "Morgana, llamá a mamá" → resuelve contacto (R7), confirma por voz y llama con `ACTION_CALL` (permiso CALL_PHONE). Solo llamadas telefónicas normales.
 7. **R7 — Resolución de contactos.** Búsqueda por nombre en Contactos, tolerante a mayúsculas y acentos. Si hay más de una coincidencia, pregunta cuál ("Tengo Mamá y Mamá Trabajo, ¿cuál?"). Si no hay ninguna, lo dice. Contactos con varios números: usa el principal o el móvil.
-8. **R8 — Música.** "Halley, poné la lista rock nacional en YouTube Music" → intent de reproducción por búsqueda (`MEDIA_PLAY_FROM_SEARCH`) dirigido a YouTube Music. Controles: pausa, seguí, siguiente, anterior → vía MediaSession / MediaController de la sesión activa. Si la búsqueda no encuentra la lista exacta, se acepta lo que la app reproduzca y Halley dice qué está sonando.
+8. **R8 — Música.** "Morgana, poné la lista rock nacional en YouTube Music" → intent de reproducción por búsqueda (`MEDIA_PLAY_FROM_SEARCH`) dirigido a YouTube Music. Controles: pausa, seguí, siguiente, anterior → vía MediaSession / MediaController de la sesión activa. Si la búsqueda no encuentra la lista exacta, se acepta lo que la app reproduzca y Morgana dice qué está sonando.
 9. **R9 — Respuesta ante lo que no entiende.** "No entendí, ¿podés repetir?" — máximo un reintento, después vuelve a esperar la palabra clave.
 10. **R10 — Onboarding de permisos.** Pantalla que guía paso a paso: micrófono, notificaciones, acceso a notificaciones, contactos, teléfono, exclusión de optimización de batería, y el aviso de "configuración restringida" para APKs instalados a mano (Android 13+). Muestra qué está concedido y qué falta.
 
 ### Requisitos no funcionales
-- **NF1 — Latencia:** < 2 s desde que el usuario termina de hablar hasta que Halley empieza a responder (objetivo). Loguear tiempos por etapa.
+- **NF1 — Latencia:** < 2 s desde que el usuario termina de hablar hasta que Morgana empieza a responder (objetivo). Loguear tiempos por etapa.
 - **NF2 — Estabilidad:** el servicio sobrevive ≥ 1 h con pantalla apagada, música sonando y auriculares Bluetooth en ambos teléfonos de prueba.
 - **NF3 — Datos:** en espera de palabra clave, 0 tráfico de red.
 - **NF4 — Privacidad:** nunca se guarda audio. Los logs no incluyen contenido de mensajes ni de notificaciones en builds release.
 - **NF5 — Seguridad:** toda acción que envía algo o contacta a alguien (R5, R6) requiere confirmación verbal. El contenido de notificaciones es **dato**, nunca se interpreta como orden.
-- **NF6 — Audio:** cuando Halley habla, la música baja de volumen (ducking) y vuelve después. Debe funcionar con micrófono de auriculares Bluetooth y del auto.
+- **NF6 — Audio:** cuando Morgana habla, la música baja de volumen (ducking) y vuelve después. Debe funcionar con micrófono de auriculares Bluetooth y del auto.
 - **NF7 — Manos libres:** ningún flujo de R1–R9 requiere mirar o tocar la pantalla, salvo el fallback de R5 y la reanudación de R3.
 
 ### Dispositivos de prueba
@@ -119,14 +120,14 @@ WakeWordDetector → SpeechToText → CommandParser → Action → Speaker
 
 **Máquina de estados** (en `core/`, explícita):
 `PAUSADO → ESPERANDO_PALABRA → ESCUCHANDO_ORDEN → PROCESANDO → (CONFIRMANDO) → HABLANDO → ESPERANDO_PALABRA`
-El micrófono nunca escucha órdenes mientras Halley habla.
+El micrófono nunca escucha órdenes mientras Morgana habla.
 
 ### Convenciones
 - **Estilo:** ktlint (oficial de Kotlin) + Android Lint. Sin warnings nuevos.
 - **Naming:** clases en PascalCase, funciones/variables en camelCase, recursos en snake_case. Textos de usuario en `strings.xml` (español).
 - **Tests:**
   - `core/` con JUnit + kotlinx-coroutines-test; cobertura alta del parser y la máquina de estados.
-  - **Corpus de frases:** `core/src/test/resources/frases.txt` con frases reales en español rioplatense ("mandale", "poneme", "che Halley fijate si…") y el comando esperado. Es la suite de regresión del parser; se amplía con cada frase que falle en la calle.
+  - **Corpus de frases:** `core/src/test/resources/frases.txt` con frases reales en español rioplatense ("mandale", "poneme", "che Morgana fijate si…") y el comando esperado. Es la suite de regresión del parser; se amplía con cada frase que falle en la calle.
   - Lo que depende de Android se prueba a mano en el teléfono, con checklist en la revisión de cada paso.
 - **Commits:** Conventional Commits (`feat:`, `fix:`, `refactor:`, `test:`, `docs:`, `chore:`).
 - **Logs:** tag `Halley`, con tiempos por etapa del pipeline (NF1) en nivel Info: algunos teléfonos (el Motorola) ocultan Debug.
@@ -177,6 +178,7 @@ adb logcat -s Halley           # ver logs
 - 2026-12-01 — El plan B ante activaciones falsas es "Oye Morgana" (antes "Oye Halley"). — Sigue al cambio de palabra clave candidata a "Morgana". La decisión del 2026-11-26 queda como estaba, como registro de lo que se decidió entonces.
 - 2026-12-03 — Ronda D2, última de ajuste de Vosk. Las distractoras se eligen según lo que Vosk confunde con la clave en las mediciones. Pueden salir de trampas ya medidas: así entran "morena" y "moreno", y "morgan" se queda porque en las rondas limpias absorbió 7 trampas y ningún acierto. La validación se hace con 8 frases trampa nuevas, que nunca se usaron para ajustar. Reemplaza la regla del 2026-12-01 ("no se ajusta la gramática a medida de las frases nuevas"). Si D2 no cumple, se decide entre B y C sin más cambios de gramática.
 - 2026-12-03 — Motor de palabra clave: Vosk (`vosk-model-small-es-0.42`) con gramática restringida, "morgana" y 12 distractoras, detección sobre el parcial (D2). sherpa-onnx queda descartado. — D2 cumplió todos los criterios en la medición final (Motorola 20/20, Samsung 19/19, radio fuerte 0 en 20 min, sin pérdida de audio). Sherpa no reconoce la pronunciación rioplatense. Detalle en "Conclusión del spike" de `docs/spike-wake-word.md`.
+- 2026-12-09 — El asistente se llama Morgana (antes Halley), igual que la palabra clave que salió del spike. Se eligió la opción C, el renombre interno completo: clases, tag de log, IDs de canal, package y applicationId `com.luiscoronel.morgana`, frente a cambiar solo lo visible o no cambiar el ID. Cambiar el applicationId es barato ahora, antes del onboarding y de compartir el APK. Va en dos commits: lo visible y la Spec (6.1a), lo interno (6.1b). La regla de escribir "Jeili" para el TTS queda sin efecto.
 
 ## Pendientes
 - v2: LLM con tool calling para lenguaje natural (con defensa contra inyección de prompts desde notificaciones; API key fuera del APK o configurada por el usuario).
@@ -197,7 +199,7 @@ adb logcat -s Halley           # ver logs
 - Bug: pausar mientras carga el modelo deja que el micrófono se abra ~60 ms después de la pausa (Motorola, 15:26:27.828 → 27.888). Hipótesis: la escucha arranca justo antes de la pausa y abrir el `AudioRecord` es una llamada bloqueante que no se interrumpe al cancelar; el micrófono se suelta recién en el primer chequeo del bucle. Revisar con la máquina de estados (etapa 2).
 - Si falla un "Hola" no se avisa: si el TTS falla siempre, Halley queda sin voz y sin aviso. Revisar en la etapa 2.
 - Al cerrar el 1.3: revisar `AudioLevel` y sus logs de nivel (cada 5 s y al soltar el micrófono). Se dejaron para medir bolsillo y auto en el 1.3; decidir si quedan (¿solo en debug?) o se sacan.
-- Motorola, primera apertura del micrófono después de arrancar (2026-12-09, 17:22): desborde con ~0,9 s de atraso; se perdió audio al empezar a escuchar. `logInputInfo()` corre después de `startRecording()` y antes de la primera lectura, y esa vez tardó 902 ms (160–200 ms en las aperturas siguientes, que es también el atraso base de ~70 ms). Hipótesis: consultar `routedDevice` y los `isAvailable()` de los efectos es lento la primera vez y frena la lectura. Revisar si se mueve antes de `startRecording()`, se hace una sola vez por proceso o se saca (el diagnóstico del micrófono está cerrado). Detalle en "Pase a main (paso 6.2)" del doc del spike.
+- Motorola, primera apertura del micrófono después de arrancar (2026-12-09, 17:22): desborde con ~0,9 s de atraso; se perdió audio al empezar a escuchar. `logInputInfo()` corre después de `startRecording()` y antes de la primera lectura, y esa vez tardó 902 ms (160–200 ms en las aperturas siguientes, que es también el atraso base de ~70 ms). Hipótesis: consultar `routedDevice` y los `isAvailable()` de los efectos es lento la primera vez y frena la lectura. Revisar si se mueve antes de `startRecording()`, se hace una sola vez por proceso o se saca (el diagnóstico del micrófono está cerrado). Detalle en "Pase a main (paso 6.2)" del doc del spike. Se trata en la parte 2 del 1.2b.2b (ver Estado actual).
 - Etapa 8: el build avisa `Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libjnidispatch.so, libvosk.so`. Probablemente falta el NDK: AGP lo usa para sacar los símbolos de debug de las `.so`. Revisar antes del APK firmado: con el strip, el APK podría pesar menos (si las `.so` traen símbolos).
 - Release con R8 (parte 2 del 1.2b.2b): verificar qué reglas `-keep` necesitan Vosk y JNA (JNA crea objetos por reflexión desde el código nativo).
 - "Simular detección" podría dejar de responder en algún estado. En la prueba de desbordes (Motorola, 2026-11-27) el usuario lo tocó varias veces, pero en el log hay una sola `Palabra clave detectada: simulada` (21:18:15). No se sabe en qué estado estaba Halley en los otros toques: por ejemplo hablando, con el micrófono recién reabierto o mientras sherpa detectaba. Revisar si el botón ignora toques fuera de ESPERANDO_PALABRA. Puede ir con la máquina de estados (etapa 2).
