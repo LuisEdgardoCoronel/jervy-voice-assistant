@@ -7,16 +7,19 @@ import org.vosk.Recognizer
 import java.io.IOException
 
 /**
- * [KeywordSpotter] con Vosk y una gramática restringida a la palabra clave.
+ * [KeywordSpotter] con Vosk y una gramática restringida: la palabra clave ([KEYWORDS]), unas
+ * distractoras ([DISTRACTORS]) y `[unk]` (configuración D2 del spike, ver `docs/spike-wake-word.md`).
  *
- * "Halley" se pronuncia "jeili". El vocabulario del modelo tiene `hailey`, `haley`, `hayley` y
- * `halley`, pero no trae sus pronunciaciones (no se sabe si suenan "jeili" o "ailei"): la gramática
- * de diagnóstico ([KEYWORDS]) prueba esas cuatro y tres pares de palabras ("hey li"…), y el log dice
- * cuál detectó; después se achica a las que funcionen. `[unk]` absorbe todo lo demás. Detecta sobre
- * el resultado parcial (menos latencia) y también sobre el final, si el parcial no la mostró.
+ * Con una gramática restringida, Vosk solo puede devolver palabras de la lista. Si la lista tuviera
+ * solo "morgana", cualquier sonido parecido terminaría en "morgana". Las distractoras son palabras
+ * parecidas que no disparan nada ("morgan", "mañana", "morena"…): las frases cercanas se quedan con
+ * ellas. Se eligieron según lo que Vosk confundió con la clave en las mediciones. `[unk]` absorbe
+ * todo lo demás. Detecta sobre el resultado parcial (menos latencia) y también sobre el final, si
+ * el parcial no la mostró.
  *
- * Con esa gramática Vosk solo puede devolver esas palabras o `[unk]`: los logs no traen lo que
- * dijo el usuario (NF4).
+ * Los logs solo pueden traer palabras de la lista o `[unk]`, nunca la frase entera. Aun así, el log
+ * `Vosk final` muestra las distractoras que se oyeron cerca del teléfono: revisarlo antes de un
+ * release (NF4).
  *
  * Es dueño del [Model]: [close] cierra el reconocedor y el modelo. No es thread-safe: [accept],
  * [reset] y [close] no pueden correr a la vez.
@@ -55,7 +58,6 @@ class VoskKeywordSpotter private constructor(
     companion object {
         private const val TAG = "Halley"
 
-        // Diagnóstico: las de una palabra son las preferidas; las de dos se miden (mismo riesgo que "jer vi").
         val KEYWORDS = listOf("morgana")
         private val DISTRACTORS =
             listOf(

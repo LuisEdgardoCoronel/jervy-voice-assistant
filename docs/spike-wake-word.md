@@ -67,6 +67,7 @@ El detalle de cada ronda, con tablas, horarios y logs (`docs/spike-logs/`), est�
 ## Cómo medir
 
 - Logs: `adb logcat -s Halley` (hasta el 1.2b.2b el tag era `Jervy`).
+- Desde el paso 6.2 (2026-12-09) el selector `-PwakeEngine` ya no existe: `./gradlew installDebug` compila siempre con Vosk. Las menciones de `-PwakeEngine` de abajo son registro.
 - Audio Bluetooth: `adb shell dumpsys audio` (esperado `MODE_NORMAL`, sin SCO: la música sigue en A2DP).
 - Los logs de tiempos están en nivel Info desde el 1.2b.2b. En el 1.2b.2a estaban en Debug y el Motorola los ocultaba (`log.tag=I`).
 - Las detecciones simuladas con el botón de debug aparecen como `Palabra clave detectada: simulada`: no se cuentan en las métricas.
@@ -785,3 +786,11 @@ venv-text2token/Scripts/sherpa-onnx-cli.exe text2token \
   --tokens "$M/tokens.txt" --tokens-type bpe --bpe-model "$M/bpe.model" raw.txt out.txt
 cat out.txt   # HELLO WORLD → ▁HE LL O ▁WORLD es el control
 ```
+
+## Pase a main (paso 6.2)
+
+Limpieza en `spike/wake-word` antes del merge `--no-ff` a `main` (2026-12-09): se borraron sherpa-onnx (código, `Pcm`, `keywords.txt`, descarga del AAR y del modelo), el selector `-PwakeEngine` con `buildConfig`, y `VoskResultParser.words()` con sus tests. La gramática y la detección de Vosk no cambiaron (D2).
+
+- `./gradlew test` y `./gradlew lint ktlintCheck`: pasan. Lint: 13 warnings, todos ajenos al paso (7 `UnusedResources` y 1 `RedundantLabel` heredados, y 5 de versiones nuevas de Gradle, AGP, Compose BOM y Kotlin).
+- APK debug: de 122,2 MB a 84,7 MB. Ya no trae `libsherpa-onnx-*.so`, `libonnxruntime.so` ni `assets/models/sherpa-kws-en/`.
+- Prueba a mano: pendiente (Motorola y Samsung: detección de "Morgana", "Simular detección", Pausar/Reanudar).
