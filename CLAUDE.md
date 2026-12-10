@@ -33,14 +33,14 @@ El asistente se llama **Morgana** (antes Halley y Jervy, ver Decisiones). Lo int
 - **Último paso cerrado: 2a (parte 2 del 1.2b.2b), release con R8 firmado con la clave de debug (2026-12-09).** Primer intento, con el `packageScope` del template: crash al arrancar (ver Decisiones). Segundo intento, con R8 completo y reglas `-keep` para Vosk y JNA: APK de 51,8 MB (debug 84,7 MB), mismo certificado que el debug. 41 tests sin fallos; lint sin avisos nuevos. Prueba a mano bien en los dos teléfonos (Motorola 6/6, Samsung 5/5; pausa y cierre bien; reanudar solo se probó en el Motorola). Los tiempos de beep y de TTS frío son parecidos a los del debug. Resultados en `docs/pruebas.md`.
 - **Pasos anteriores: 6.1b (renombre interno a Morgana, 2026-12-09), 6.1a (renombre visible, 2026-12-09) y 6.2 (limpieza y pase a `main`, 2026-12-09).** 6.1b: package y applicationId `com.luiscoronel.morgana`, clases, tag de log, acciones, canales, Gradle y `tools/ronda.sh`. 6.2: se borraron sherpa-onnx, el selector `-PwakeEngine` y `VoskResultParser.words()`; merge `--no-ff` en `main` (`98b44f0`); el APK debug pasó de 122,2 MB a 84,7 MB. Detalle en "Pase a main (paso 6.2)" del doc del spike. Tag `v0.1-wake-word` puesto.
 - **Próximos pasos, en este orden, cada uno con su plan y el OK del usuario:**
-  1. Parte 2 del 1.2b.2b (abajo), en tres pasos: 2a release con R8 (cerrado); 2b precalentar el TTS y arreglar la primera apertura del micrófono; 2c retraso del beep (primero medir, después arreglar).
+  1. Parte 2 del 1.2b.2b (abajo), en tres pasos: 2a release con R8 (cerrado); 2b saludo al activar (calienta el TTS) y arreglo de la primera apertura del micrófono, a planear en una sesión nueva; 2c retraso del beep (primero medir, después arreglar).
   2. 1.3: uso real (bolsillo, auto, auriculares). Plan B ante activaciones falsas: "Oye Morgana". Medir el TTS frío después de mucho tiempo en espera y decidir si hace falta precalentarlo también ahí.
 - **Mediciones que quedan en el código:** `AudioDrift` (log `Mic: audio … de reloj, atraso …, pendiente HW …`) y `AudioLevel`. Se decide al cerrar el 1.3 (ver Pendientes).
 
 ### Acordado para el 1.2b.2b
 **Parte 2:**
-- Precalentar el TTS al inicializar (utterance con volumen 0; nada de `synthesizeToFile`, que escribe audio a disco). Solo al inicializar: el TTS frío después de mucho tiempo en espera se mide en el 1.3 antes de decidir.
-- Desborde en la primera apertura del micrófono del Motorola (ver Pendientes). Va junto con el precalentamiento del TTS: los dos son problemas del primer uso después de activar.
+- **2b, idea a planear (2026-12-09), reemplaza el precalentamiento silencioso (utterance con volumen 0):** al activar, cuando el modelo y el TTS estén listos, Morgana saluda según la hora: "Buen día / Buenas tardes / Buenas noches, te escucho". El micrófono se abre recién cuando termina de hablar. Así calienta el TTS y además avisa cuándo empieza a escuchar. Solo al activar, no al reanudar. El TTS frío después de mucho tiempo en espera se sigue midiendo en el 1.3 antes de decidir.
+- Desborde en la primera apertura del micrófono del Motorola (ver Pendientes): el arreglo sigue igual. Va en el 2b, junto con el saludo: los dos son problemas del primer uso después de activar.
 - Investigar por qué el beep termina a ~370 ms de la detección si dura 150 ms (hipótesis: `first()` espera el `stop()`/`release()` del `AudioRecord`).
 - Release firmado con la clave de debug, temporal hasta el APK firmado de la etapa 8; `assembleRelease` con R8 y reglas `-keep` para Vosk/JNA si hacen falta.
 
