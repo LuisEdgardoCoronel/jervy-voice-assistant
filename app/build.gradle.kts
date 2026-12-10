@@ -39,9 +39,13 @@ android {
 
     buildTypes {
         release {
+            // Temporal hasta el APK firmado de la etapa 8: firmar con la clave de debug permite instalar el
+            // release encima del debug (misma firma) para medir en un build no debuggable.
+            signingConfig = signingConfigs.getByName("debug")
+            // R8 sobre todo el código (sin packageScope: el alcance parcial rompía la herencia interna de
+            // kotlin.collections). Las reglas de Vosk y JNA están en src/main/keepRules/rules.keep.
             optimization {
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
         }
     }

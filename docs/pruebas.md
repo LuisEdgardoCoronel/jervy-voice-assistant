@@ -42,3 +42,33 @@ Observaciones:
 - El desborde de la primera apertura no se repitió: no pasa siempre.
 - En los dos teléfonos el micrófono había quedado concedido como "Solo esta vez" (`ONE_TIME` en `dumpsys package`). El usuario lo cambió a "Mientras la app está en uso". Queda en Pendientes para el onboarding.
 - Sync de Android Studio (cambió `rootProject.name`): sin errores.
+
+## 2a (parte 2 del 1.2b.2b), release con R8 firmado con la clave de debug (2026-12-09)
+
+Cambios: `signingConfig` de debug en `release` (temporal hasta la etapa 8); R8 completo, sin `packageScope`; reglas `-keep` de JNA (FAQ oficial, "JNA on Android", con `-dontwarn java.awt.*`) y de Vosk (`org.vosk.**`) en `app/src/main/keepRules/rules.keep`. Se instala con `adb install -r` encima del debug (mismo certificado `CN=Android Debug`).
+
+**Primer intento (Motorola, 21:41), con el `packageScope` del template** (`androidx.**`, `kotlin.**`, `kotlinx.**`): la app crasheaba al arrancar, antes de nuestro código, en `EmojiCompatInitializer`:
+`IllegalAccessError: Class kotlin.collections.f extended by class ya is inaccessible`. Según el mapping, R8 (9.5.29) movió al paquete raíz parte de la cadena de herencia interna de `CollectionsKt` (`CollectionsKt__IteratorsJVMKt` → `ya`) y dejó en `kotlin.collections` otra parte (`CollectionsKt__CollectionsKt` → `kotlin.collections.f`), que es package-private. Se reinstaló el debug antes del segundo intento.
+
+**Segundo intento, R8 completo.** APK release 51,8 MB (debug 84,7 MB; dex 1,7 MB contra más de 32 MB). En el mapping, de JNA y Vosk solo se renombraron lambdas sintéticas, `com.sun.jna.internal.Cleaner` y `ReflectionUtils`; la API que usa el código nativo quedó intacta. Paquete instalado sin `DEBUGGABLE`.
+
+| Prueba | Samsung A34 (22:28) | Motorola G22 (22:00) |
+|---|---|---|
+| Arranque de la app | sin crash | sin crash |
+| "Simular detección" (solo debug) | no aparece | no aparece |
+| Carga del modelo de Vosk (JNA) | bien: copiado/verificado en 12 ms, cargado en 875 ms | bien: copiado/verificado en 17 ms, cargado en 2145 ms |
+| Detección de "Morgana" | 5/5, sin falsas (un `Vosk final: "morgan"` a las 22:28:23, que no activó) | 6/6, sin falsas |
+| Pausar → micrófono liberado | 169 ms | 91 ms (pausa en ESPERANDO_PALABRA); pausa durante el "hola": se cortó la respuesta |
+| Reanudar → micrófono abierto | no se probó (pausa y después cierre) | 61 ms |
+| Cerrar | servicio destruido y pipeline cerrado (40 ms después) | servicio destruido y pipeline cerrado (146 ms después) |
+| Audio | 0 desbordes; atraso 136–163 ms, pendiente HW máx 22 de 200 ms | 0 desbordes; atraso 70–91 ms, pendiente HW máx 20 de 200 ms |
+| Primera apertura del micrófono | normal: 27 ms en abrir, 28 ms hasta `logInputInfo()` | normal: 24 ms en abrir, 61 ms hasta `logInputInfo()` |
+| TTS inicializado | 838 ms (en paralelo con el modelo) | 1646 ms (en paralelo con el modelo) |
+| TTS, primera respuesta | 220 ms hasta empezar a hablar; después 5–8 ms | 2650 ms hasta empezar a hablar (en frío); después 9–17 ms |
+| Respuesta terminada tras la detección | 1296 ms la primera; después 1041–1107 ms | 3655 ms la primera; después 1012–1080 ms |
+| Beep terminado tras la detección | 359–399 ms | 302–335 ms |
+
+Observaciones:
+- Los tiempos en release son parecidos a los del debug en el 6.1b (Motorola: beep 309–374 ms, TTS frío 2791 ms; Samsung: beep 366–406 ms, TTS frío 207 ms): el build debuggable no explicaba ni el beep ni el TTS frío. Son la base para el 2b y el 2c.
+- En todas las detecciones, `Micrófono liberado` se loguea antes de `Palabra clave detectada`: coincide con la hipótesis de que `first()` espera que se suelte el micrófono (se mide en el 2c).
+- En el Samsung no se probó reanudar: se pausó y se cerró. Reanudar es el mismo código que en el Motorola, donde anduvo.
