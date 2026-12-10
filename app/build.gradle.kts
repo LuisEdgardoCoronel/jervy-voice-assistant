@@ -16,13 +16,13 @@ ktlint {
 }
 
 android {
-    namespace = "com.luiscoronel.halley"
+    namespace = "com.luiscoronel.morgana"
     compileSdk {
         version = release(37) { minorApiLevel = 1 }
     }
 
     defaultConfig {
-        applicationId = "com.luiscoronel.halley"
+        applicationId = "com.luiscoronel.morgana"
         minSdk = 31
         targetSdk = 36
         versionCode = 1
@@ -174,7 +174,7 @@ val downloadCacheDir = File(gradle.gradleUserHomeDir, "jervy-models")
 
 val downloadVoskModel =
     tasks.register<DownloadModelTask>("downloadVoskModel") {
-        group = "halley"
+        group = "morgana"
         description = "Descarga y verifica el modelo de Vosk (español) para la palabra clave."
         url.set(libs.versions.voskModelUrl)
         sha256.set(libs.versions.voskModelSha256)
@@ -186,7 +186,7 @@ val downloadVoskModel =
     }
 
 tasks.register("downloadWakeWordModels") {
-    group = "halley"
+    group = "morgana"
     description = "Descarga y verifica todos los modelos de palabra clave."
     dependsOn(downloadVoskModel)
 }

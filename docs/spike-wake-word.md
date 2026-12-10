@@ -746,6 +746,8 @@ Mic: audio 5.00 s en 5.01 s de reloj, atraso mín 12 ms, máx 180 ms, pendiente 
 
 ## Herramientas del spike (desarrollo, no del build)
 
+> Desde el paso 6.1b el tag de log es `Morgana`: `ronda.sh` marca con `-t Morgana` y el log se captura con `-s Morgana`. Abajo queda `Halley`, como se usó en el spike.
+
 **`tools/ronda.sh` — marcas de una ronda en el log.** Corre en Git Bash con el teléfono conectado. Escribe `adb shell log -t Halley "<etiqueta>: INTENTOS | TRAMPA n | FIN"` cada vez que el usuario aprieta Enter, y le muestra qué decir. Solo escribe en logcat; no toca nada más del teléfono.
 ```bash
 bash tools/ronda.sh ZT3229NHLB morgana "RONDA D"            # 10 intentos + 8 trampas de Morgana

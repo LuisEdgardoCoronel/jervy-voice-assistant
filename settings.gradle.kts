@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "halley"
+rootProject.name = "morgana"
 include(":app")
 include(":core")

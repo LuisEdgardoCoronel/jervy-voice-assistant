@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Marca en el log de Halley cada tramo de una ronda de comparación de palabras clave.
+# Marca en el log de Morgana cada tramo de una ronda de comparación de palabras clave.
 # Uso: bash tools/ronda.sh <serial> <morgana|hailey|final|final2|audio|radio> <etiqueta> [intentos]
 #   Motorola: ZT3229NHLB    Samsung: RFCW91LFNTV
 #   morgana: 10 intentos + trampas de ajuste de Morgana.
@@ -18,7 +18,7 @@ ETIQUETA=${3:?etiqueta, por ejemplo "E1 MORGANA"}
 MODO=${4:-completo}
 
 marcar() {
-  adb -s "$SERIAL" shell log -t Halley "'$1'" || { echo "No se pudo escribir la marca: $1" >&2; exit 1; }
+  adb -s "$SERIAL" shell log -t Morgana "'$1'" || { echo "No se pudo escribir la marca: $1" >&2; exit 1; }
   echo "  [marca: $1]"
 }
 
@@ -102,7 +102,7 @@ case "$CONJUNTO" in
     ;;
 esac
 
-echo "$ETIQUETA en $SERIAL. Con Halley escuchando, apretá Enter para empezar."
+echo "$ETIQUETA en $SERIAL. Con Morgana escuchando, apretá Enter para empezar."
 read -r
 marcar "$ETIQUETA: INTENTOS"
 echo "Decí $INTENTOS veces \"$CLAVE\" (natural, a ~30 cm, dejando que termine el 'hola'). Enter al terminar."

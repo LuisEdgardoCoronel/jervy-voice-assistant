@@ -27,15 +27,14 @@
 
 ## Estado actual
 
-El asistente se llama **Morgana** (antes Halley y Jervy, ver Decisiones). Lo interno (clases, paquete, applicationId, tag de log, IDs de canal) sigue como Halley hasta el 6.1b.
+El asistente se llama **Morgana** (antes Halley y Jervy, ver Decisiones). Lo interno (clases, paquete y applicationId `com.luiscoronel.morgana`, tag de log, IDs de canal) pasó a Morgana en el 6.1b.
 
 - **Spike de palabra clave: cerrado (2026-12-03).** El motor es Vosk D2: `vosk-model-small-es-0.42`, gramática restringida con "morgana" y 12 distractoras, detección sobre el parcial. Motorola 20/20, trampas 2/40, radio fuerte 0 falsas en 20 min, sin pérdida de audio; Samsung 19/19, trampas 1/40. sherpa-onnx quedó descartado. Conclusión, rondas y límites en `docs/spike-wake-word.md`; logs en `docs/spike-logs/`; herramientas (`tools/ronda.sh`, `tools/SymTab.java`) en "Herramientas del spike" del mismo doc.
-- **Último paso cerrado: 6.1a, renombre visible a Morgana (2026-12-09).** Textos de `strings.xml` (estados en femenino) y Spec, con su entrada en Decisiones. 41 tests sin fallos; lint sin avisos nuevos. Prueba a mano bien en los dos teléfonos: lanzador, app, notificación y canal dicen Morgana; Samsung 5/5 detecciones. Resultados en `docs/pruebas.md`.
-- **Paso anterior: 6.2, limpieza y pase a `main` (2026-12-09).** Se borraron sherpa-onnx completo, el selector `-PwakeEngine` con `buildConfig`, y `VoskResultParser.words()` con sus tests. Stack cerrado con Vosk D2. Merge `--no-ff` en `main` (`98b44f0`); control en `main`: 41 tests sin fallos y el APK debug pasó de 122,2 MB a 84,7 MB. Prueba a mano bien en los dos teléfonos. En la primera apertura del micrófono del Motorola hubo un desborde (ver Pendientes). Detalle en "Pase a main (paso 6.2)" del doc del spike. Tag `v0.1-wake-word` puesto.
+- **Último paso cerrado: 6.1b, renombre interno a Morgana (2026-12-09).** Package y applicationId `com.luiscoronel.morgana`, clases, tag de log, acciones, canales, Gradle y `tools/ronda.sh`; tests del parser con la gramática actual. 41 tests sin fallos; lint sin avisos nuevos propios. Prueba a mano bien en los dos teléfonos (5/5 detecciones en cada uno; pausa, reanudación y cierre bien). El desborde de la primera apertura no se repitió en el Motorola. Resultados en `docs/pruebas.md`. Sync de Android Studio sin errores.
+- **Pasos anteriores: 6.1a (renombre visible, 2026-12-09) y 6.2 (limpieza y pase a `main`, 2026-12-09).** 6.2: se borraron sherpa-onnx, el selector `-PwakeEngine` y `VoskResultParser.words()`; merge `--no-ff` en `main` (`98b44f0`); el APK debug pasó de 122,2 MB a 84,7 MB. Detalle en "Pase a main (paso 6.2)" del doc del spike. Tag `v0.1-wake-word` puesto.
 - **Próximos pasos, en este orden, cada uno con su plan y el OK del usuario:**
-  1. **6.1b, renombre interno a Morgana (opción C; el 6.1a está cerrado).** Clases `Halley*`, `Theme.Halley`, paquete y applicationId `com.luiscoronel.morgana`, tag de log `Morgana`, IDs de canal, `rootProject.name`, grupo de Gradle y `tools/ronda.sh`. En la Spec: Arquitectura, Logs y Comandos; en Pendientes, las dos menciones de Halley ("¿qué está sonando?" y "queda sin voz"). La desinstalación de la app vieja en los teléfonos la hace el usuario. El doc del spike y sus logs quedan como registro. El repo y la carpeta siguen para la etapa 8.
-  2. Parte 2 del 1.2b.2b (abajo).
-  3. 1.3: uso real (bolsillo, auto, auriculares). Plan B ante activaciones falsas: "Oye Morgana".
+  1. Parte 2 del 1.2b.2b (abajo).
+  2. 1.3: uso real (bolsillo, auto, auriculares). Plan B ante activaciones falsas: "Oye Morgana".
 - **Mediciones que quedan en el código:** `AudioDrift` (log `Mic: audio … de reloj, atraso …, pendiente HW …`) y `AudioLevel`. Se decide al cerrar el 1.3 (ver Pendientes).
 
 ### Acordado para el 1.2b.2b
@@ -116,7 +115,7 @@ WakeWordDetector → SpeechToText → CommandParser → Action → Speaker
 - `:core` — **módulo Gradle Kotlin/JVM puro (sin dependencia del SDK de Android)**: interfaces de las etapas del pipeline (con `kotlinx-coroutines-core`), modelos de comando (`Command` sealed class), `CommandParser`, máquina de estados, normalización de texto. Totalmente testeable con JUnit y preparado para Kotlin Multiplatform a futuro. El resto (`audio/`, `actions/`, `system/`, `ui/`) son paquetes dentro del módulo `:app`, que depende de `:core`.
 - `audio/` — implementaciones de wake word, STT, TTS, audio focus, routing Bluetooth.
 - `actions/` — un archivo por comando (`ReadNotificationsAction`, `SendWhatsAppAction`, `CallContactAction`, `PlayMusicAction`, `MediaControlAction`, `StopAction`, `PauseAction`). Sumar un comando no toca el núcleo.
-- `system/` — `HalleyService` (foreground service), `HalleyNotificationListener`, repositorio de contactos, permisos.
+- `system/` — `MorganaService` (foreground service), `MorganaNotificationListener`, repositorio de contactos, permisos.
 - `ui/` — pantallas Compose.
 
 **Máquina de estados** (en `core/`, explícita):
@@ -131,7 +130,7 @@ El micrófono nunca escucha órdenes mientras Morgana habla.
   - **Corpus de frases:** `core/src/test/resources/frases.txt` con frases reales en español rioplatense ("mandale", "poneme", "che Morgana fijate si…") y el comando esperado. Es la suite de regresión del parser; se amplía con cada frase que falle en la calle.
   - Lo que depende de Android se prueba a mano en el teléfono, con checklist en la revisión de cada paso.
 - **Commits:** Conventional Commits (`feat:`, `fix:`, `refactor:`, `test:`, `docs:`, `chore:`).
-- **Logs:** tag `Halley`, con tiempos por etapa del pipeline (NF1) en nivel Info: algunos teléfonos (el Motorola) ocultan Debug.
+- **Logs:** tag `Morgana`, con tiempos por etapa del pipeline (NF1) en nivel Info: algunos teléfonos (el Motorola) ocultan Debug.
 
 ### Comandos
 ```bash
@@ -139,7 +138,7 @@ El micrófono nunca escucha órdenes mientras Morgana habla.
 ./gradlew installDebug         # instalar en el teléfono conectado
 ./gradlew test                 # tests unitarios
 ./gradlew lint ktlintCheck     # lint
-adb logcat -s Halley           # ver logs
+adb logcat -s Morgana          # ver logs
 ```
 
 ## Roadmap v1 (cada etapa = 1 a 3 pasos; cerrar con prueba en la calle)
@@ -186,7 +185,7 @@ adb logcat -s Halley           # ver logs
 - v2: AccessibilityService como fallback (tocar "enviar" en WhatsApp, abrir listas en YouTube Music).
 - Llamadas por WhatsApp.
 - Atender / rechazar llamadas entrantes por voz (útil manejando).
-- "Halley, ¿qué está sonando?" y control de volumen.
+- "Morgana, ¿qué está sonando?" y control de volumen.
 - Registrarse en Android developer verification antes de que llegue a Argentina (expansión global prevista para 2027) para poder seguir compartiendo el APK.
 - Explorar el caso repartidores/conductores (validar con usuarios reales; no automatizar apps de terceros por sus términos de uso).
 - iOS reducido (Siri Shortcuts / App Intents) reutilizando `:core` con Kotlin Multiplatform.
@@ -195,15 +194,16 @@ adb logcat -s Halley           # ver logs
 - `ktlintCheck` imprime `WARNING: sun.misc.Unsafe::objectFieldOffset has been called…`: viene del compilador de Kotlin que trae ktlint 1.8.0 corriendo sobre JDK 25 (daemon). No rompe nada; revisar al actualizar ktlint.
 - Si el servicio se cierra mientras se inicializan el TTS o el modelo, lo que ya se creó no se cierra (pérdida de memoria nativa hasta que muere el proceso). Revisar con la máquina de estados (etapa 2).
 - Etapa 8: renombrar el repo en GitHub (`jervy-voice-assistant`; GitHub redirige la URL vieja) y la carpeta local; actualizar el remote si hace falta y volver a abrir el proyecto en Android Studio. La memoria de Claude Code está guardada por la ruta de la carpeta: la de la ruta vieja queda huérfana.
-- Lint avisa versiones nuevas (2026-12-09): Gradle 9.9.3, Compose BOM 2026.12.00 y Kotlin 2.5.0. Evaluarlas en un paso aparte, con el mismo criterio de toolchain (ver Stack).
+- Lint avisa versiones nuevas (2026-12-09): Gradle 9.9.3, Compose BOM 2026.12.00 y Kotlin 2.5.0. Desde el 6.1b también el plugin de ktlint 15.0.0 (usamos 14.2.0). Evaluarlas en un paso aparte, con el mismo criterio de toolchain (ver Stack).
 - Lint `AndroidGradlePluginVersion`: hay AGP 9.5.3 (usamos 9.5.2). Antes de actualizar, verificar que la última versión estable de Android Studio la soporte (ver Stack) y hacer el sync del IDE.
 - Bug: pausar mientras carga el modelo deja que el micrófono se abra ~60 ms después de la pausa (Motorola, 15:26:27.828 → 27.888). Hipótesis: la escucha arranca justo antes de la pausa y abrir el `AudioRecord` es una llamada bloqueante que no se interrumpe al cancelar; el micrófono se suelta recién en el primer chequeo del bucle. Revisar con la máquina de estados (etapa 2).
-- Si falla un "Hola" no se avisa: si el TTS falla siempre, Halley queda sin voz y sin aviso. Revisar en la etapa 2.
+- Si falla un "Hola" no se avisa: si el TTS falla siempre, Morgana queda sin voz y sin aviso. Revisar en la etapa 2.
 - Al cerrar el 1.3: revisar `AudioLevel` y sus logs de nivel (cada 5 s y al soltar el micrófono). Se dejaron para medir bolsillo y auto en el 1.3; decidir si quedan (¿solo en debug?) o se sacan.
 - Motorola, primera apertura del micrófono después de arrancar (2026-12-09, 17:22): desborde con ~0,9 s de atraso; se perdió audio al empezar a escuchar. `logInputInfo()` corre después de `startRecording()` y antes de la primera lectura, y esa vez tardó 902 ms (160–200 ms en las aperturas siguientes, que es también el atraso base de ~70 ms). Hipótesis: consultar `routedDevice` y los `isAvailable()` de los efectos es lento la primera vez y frena la lectura. Revisar si se mueve antes de `startRecording()`, se hace una sola vez por proceso o se saca (el diagnóstico del micrófono está cerrado). Detalle en "Pase a main (paso 6.2)" del doc del spike. Se trata en la parte 2 del 1.2b.2b (ver Estado actual).
 - Etapa 8: el build avisa `Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libjnidispatch.so, libvosk.so`. Probablemente falta el NDK: AGP lo usa para sacar los símbolos de debug de las `.so`. Revisar antes del APK firmado: con el strip, el APK podría pesar menos (si las `.so` traen símbolos).
 - Release con R8 (parte 2 del 1.2b.2b): verificar qué reglas `-keep` necesitan Vosk y JNA (JNA crea objetos por reflexión desde el código nativo).
-- "Simular detección" podría dejar de responder en algún estado. En la prueba de desbordes (Motorola, 2026-11-27) el usuario lo tocó varias veces, pero en el log hay una sola `Palabra clave detectada: simulada` (21:18:15). No se sabe en qué estado estaba Halley en los otros toques: por ejemplo hablando, con el micrófono recién reabierto o mientras sherpa detectaba. Revisar si el botón ignora toques fuera de ESPERANDO_PALABRA. Puede ir con la máquina de estados (etapa 2).
+- "Simular detección" podría dejar de responder en algún estado. En la prueba de desbordes (Motorola, 2026-11-27) el usuario lo tocó varias veces, pero en el log hay una sola `Palabra clave detectada: simulada` (21:18:15). No se sabe en qué estado estaba Morgana en los otros toques: por ejemplo hablando, con el micrófono recién reabierto o mientras sherpa detectaba. Revisar si el botón ignora toques fuera de ESPERANDO_PALABRA. Puede ir con la máquina de estados (etapa 2).
 - `tools/ronda.sh` con el conjunto `audio`: en el tramo fuerte (Motorola, 2026-12-02) marcó `MÚSICA` (16:54:08) y `PODCAST` (16:54:10) seguidos, antes de que se abriera el micrófono, y no escribió `RADIO` ni `FIN`. El tramo se tomó de la apertura del micrófono a la pausa. Revisar si el script avanza de tramo con un solo Enter o si se cortó antes de terminar.
 - Antes de la etapa 8: verificar en la fuente (repo de Vosk y página de modelos de alphacephei) la licencia de Vosk y la de `vosk-model-small-es-0.42`. El doc del spike dice "Apache 2.0" para los dos, sin la fuente citada.
+- Etapa 3 (onboarding): detectar si el micrófono quedó concedido como "Solo esta vez" y explicar que hay que elegir "Mientras la app está en uso"; con "Solo esta vez" Android lo revoca cuando la app queda en segundo plano sin el servicio. Pasó en los dos teléfonos en la prueba del 6.1b. Verificar qué API lo permite: `checkSelfPermission()` da "concedido" igual, así que puede que solo se pueda explicar la opción, no detectarla.
 - Evaluar el pre-commit hook de ktlint (`./gradlew addKtlintCheckGitPreCommitHook`) para revisar el formato antes de cada commit.
