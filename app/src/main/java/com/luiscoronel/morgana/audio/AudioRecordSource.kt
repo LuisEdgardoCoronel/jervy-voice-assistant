@@ -7,9 +7,6 @@ import android.media.AudioFormat
 import android.media.AudioRecord
 import android.media.AudioTimestamp
 import android.media.MediaRecorder
-import android.media.audiofx.AcousticEchoCanceler
-import android.media.audiofx.AutomaticGainControl
-import android.media.audiofx.NoiseSuppressor
 import android.util.Log
 import androidx.core.content.ContextCompat
 import com.luiscoronel.morgana.core.pipeline.AudioSource
@@ -49,7 +46,6 @@ class AudioRecordSource(
                     throw MicrophoneUnavailableException("AudioRecord no empezó a grabar (¿otra app tiene el micrófono?)")
                 }
                 Log.i(TAG, "Micrófono abierto en ${openedAt.elapsedNow().inWholeMilliseconds} ms")
-                logInputInfo(record)
                 while (currentCoroutineContext().isActive) {
                     val frame = ShortArray(FRAME_SIZE)
                     val read = record.read(frame, 0, FRAME_SIZE)
@@ -95,17 +91,6 @@ class AudioRecordSource(
             throw MicrophoneUnavailableException("AudioRecord no se inicializó")
         }
         return record
-    }
-
-    /** Diagnóstico: micrófono que sirve la fuente y efectos de preprocesamiento que ofrece el teléfono. */
-    private fun logInputInfo(record: AudioRecord) {
-        val device = record.routedDevice
-        Log.i(
-            TAG,
-            "Micrófono: dispositivo ${device?.productName} (tipo ${device?.type}), " +
-                "disponibles AGC ${AutomaticGainControl.isAvailable()}, NS ${NoiseSuppressor.isAvailable()}, " +
-                "AEC ${AcousticEchoCanceler.isAvailable()}",
-        )
     }
 
     /**

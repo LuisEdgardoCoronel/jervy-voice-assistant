@@ -72,3 +72,27 @@ Observaciones:
 - Los tiempos en release son parecidos a los del debug en el 6.1b (Motorola: beep 309–374 ms, TTS frío 2791 ms; Samsung: beep 366–406 ms, TTS frío 207 ms): el build debuggable no explicaba ni el beep ni el TTS frío. Son la base para el 2b y el 2c.
 - En todas las detecciones, `Micrófono liberado` se loguea antes de `Palabra clave detectada`: coincide con la hipótesis de que `first()` espera que se suelte el micrófono (se mide en el 2c).
 - En el Samsung no se probó reanudar: se pausó y se cerró. Reanudar es el mismo código que en el Motorola, donde anduvo.
+
+## 2b-0 (parte 2 del 1.2b.2b), saludo al activar y primera apertura del micrófono (2026-12-10)
+
+Cambios: al quedar listos el TTS y el modelo, Morgana saluda según la hora (`DayPeriod` en `:core`, con test) y abre el micrófono al terminar; una sola vez por activación. Se sacó `logInputInfo()` de `AudioRecordSource`, que corría entre `startRecording()` y la primera lectura. Release (R8, firmado con la clave de debug), instalado en el Motorola a las 18:00:28. Entre prueba y prueba se mató el proceso con `am force-stop` (autorizado solo para estas tres) para que cada una fuera la primera apertura del proceso. 46 tests sin fallos; lint sin avisos nuevos.
+
+Motorola G22, desde el START:
+
+| | Prueba 1 (18:04) | Prueba 2 (18:49) | Prueba 3 (18:52) |
+|---|---|---|---|
+| TTS inicializado (en paralelo con el modelo) | 1128 ms | 869 ms | 804 ms |
+| Modelo de Vosk cargado | 2111 ms | 2105 ms | 1760 ms |
+| Primera frase del TTS (saludo), de pedirla a que suene | 4966 ms | 4693 ms | 4413 ms |
+| De Activar a que empieza el saludo | 7,2 s | 6,9 s | 6,2 s |
+| De Activar al micrófono abierto | 9,6 s | 9,2 s | 8,6 s |
+| Primera apertura: atraso / pendiente HW máx | 104–107 ms / 24 de 200 ms | 94–97 ms / 24 de 200 ms | 71–74 ms / 4 de 200 ms |
+| Desborde | no | no | no |
+| Primera respuesta a "Morgana" (TTS empieza / respuesta terminada) | 245 / 1232 ms | 215 / 1219 ms | 275 / 1307 ms |
+| Beep terminado tras la detección | 306 ms | 326 ms | 359 ms |
+
+Observaciones:
+- Primera apertura del micrófono: sin desborde en las tres (antes ~900 ms de atraso con `DESBORDE`, 2026-12-09). La hipótesis de `logInputInfo()` se confirma; el pendiente queda cerrado.
+- El saludo calienta el TTS: la primera respuesta a "Morgana" pasó de 3655 ms (2a) a ~1,2–1,3 s. Todavía no del todo caliente: 215–275 ms hasta empezar a hablar, contra 9–17 ms después.
+- **Problema:** el silencio entre Activar y el saludo es de 6–7 s, peor que antes (el primer sonido era el beep a ~2,3 s). Casi todo es la primera frase del TTS en frío (4,4–5 s; en el 2a, 2650 ms en la primera respuesta). Se ataca en el 2b-2 (preparar TTS y modelo al abrir la app).
+- No se probaron pausar o cerrar durante el saludo ni pausar durante la carga, ni nada en el Samsung: el flujo del saludo cambia en el 2b-2 y esas pruebas se hacen ahí.
