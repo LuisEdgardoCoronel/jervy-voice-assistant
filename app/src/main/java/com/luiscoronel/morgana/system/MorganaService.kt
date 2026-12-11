@@ -5,18 +5,14 @@ import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.os.IBinder
 import android.util.Log
-import androidx.annotation.StringRes
 import androidx.core.app.ServiceCompat
 import com.luiscoronel.morgana.AppContainer
 import com.luiscoronel.morgana.MorganaApplication
 import com.luiscoronel.morgana.R
 import com.luiscoronel.morgana.audio.AndroidSpeaker
 import com.luiscoronel.morgana.audio.BeepPlayer
-import com.luiscoronel.morgana.audio.MicrophoneUnavailableException
-import com.luiscoronel.morgana.audio.ModelUnavailableException
 import com.luiscoronel.morgana.audio.SpeakerUnavailableException
 import com.luiscoronel.morgana.core.greeting.DayPeriod
-import com.luiscoronel.morgana.core.pipeline.KeywordSpotter
 import com.luiscoronel.morgana.core.pipeline.SpottingWakeWordDetector
 import com.luiscoronel.morgana.core.pipeline.WakeWordDetector
 import kotlinx.coroutines.CancellationException
@@ -25,7 +21,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.TimeoutCancellationException
-import kotlinx.coroutines.async
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -38,15 +33,17 @@ import kotlin.time.TimeSource
 /**
  * Foreground service de tipo micrófono (R1, R2).
  *
- * Al quedar listo saluda según la hora y recién después abre el micrófono; el saludo se dice una sola
- * vez por activación (si se pausa antes de que empiece, se dice al reanudar). Con estado ACTIVE corre
- * el bucle: esperar la palabra clave → beep → "Hola" → volver a esperar.
+ * TTS y modelo ya vienen preparados desde la pantalla ([AppContainer.voice]): al activar saluda
+ * según la hora, suena el beep y recién entonces abre el micrófono. El saludo se dice una sola vez por
+ * activación (si se pausa antes de que empiece, se dice al reanudar, con su beep). Con estado ACTIVE
+ * corre el bucle: esperar la palabra clave → beep → "Hola" → volver a esperar.
  * El micrófono se libera al detectar (no se escucha mientras Morgana habla) y al pausar.
  *
  * Pausar no detiene el servicio: lo deja vivo y suelta el micrófono, porque Android 14+
  * restringe arrancar un servicio de micrófono desde segundo plano.
  *
- * Es el dueño de las piezas del pipeline: las cierra en [onDestroy]. Ante un error fatal avisa
+ * TTS y modelo los toma de [AppContainer.voice] y los devuelve en [onDestroy] (los cierra el contenedor
+ * si la pantalla tampoco está abierta); el resto del pipeline lo cierra él. Ante un error fatal avisa
  * con una notificación y por voz ("Error, me apago") y se detiene.
  */
 class MorganaService : Service() {
@@ -64,14 +61,12 @@ class MorganaService : Service() {
 
     private class Pipeline(
         val detector: WakeWordDetector,
-        val spotter: KeywordSpotter,
         val speaker: AndroidSpeaker,
         val beep: BeepPlayer,
     ) : AutoCloseable {
+        /** El TTS y el motor no: son del contenedor. */
         override fun close() {
-            speaker.close()
             beep.close()
-            spotter.close()
         }
     }
 
@@ -102,11 +97,13 @@ class MorganaService : Service() {
         val lastPipeline = pipeline
         pipeline = null
         scope.cancel()
-        // El motor no es thread-safe: se cierra recién cuando terminó el último bloque en proceso.
+        // El motor no es thread-safe: se devuelve recién cuando terminó el último bloque en proceso.
+        // Si el servicio todavía esperaba la preparación, acquire() lo cuenta como devuelto al cancelarse.
         if (lastPipeline != null) {
             CoroutineScope(Dispatchers.Main).launch {
                 lastListening?.join()
                 lastPipeline.close()
+                container.voice.release()
                 Log.d(TAG, "Pipeline cerrado")
             }
         }
@@ -131,42 +128,22 @@ class MorganaService : Service() {
         scope.launch { setUpPipeline() }
     }
 
-    /** TTS y modelo se inicializan en paralelo: la primera copia del modelo no se suma a lo que tarda el TTS. */
+    /** Toma el TTS y el modelo ya preparados (si no lo están, espera la preparación). */
     private suspend fun setUpPipeline() {
-        val pendingSpeaker = scope.async { container.createSpeaker() }
-        val spotter =
+        val voice =
             try {
-                container.createKeywordSpotter()
+                container.voice.acquire()
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
-                // ModelUnavailableException o algo inesperado del código nativo: fatal, avisa y se detiene.
-                val speaker =
-                    try {
-                        pendingSpeaker.await()
-                    } catch (_: SpeakerUnavailableException) {
-                        null
-                    }
-                try {
-                    fail(e, speaker)
-                } finally {
-                    speaker?.close()
-                }
-                return
-            }
-        val speaker =
-            try {
-                pendingSpeaker.await()
-            } catch (e: SpeakerUnavailableException) {
-                spotter.close()
+                // ModelUnavailableException, SpeakerUnavailableException o algo inesperado del código nativo.
                 fail(e, speaker = null)
                 return
             }
         pipeline =
             Pipeline(
-                detector = SpottingWakeWordDetector(container.createAudioSource(), spotter),
-                spotter = spotter,
-                speaker = speaker,
+                detector = SpottingWakeWordDetector(container.createAudioSource(), voice.spotter),
+                speaker = voice.speaker,
                 beep = container.createBeepPlayer(),
             )
         if (container.serviceStatus.value == ServiceStatus.ACTIVE) startListening()
@@ -186,6 +163,7 @@ class MorganaService : Service() {
                         // Se consume antes de hablar: pausar durante el saludo no lo repite al reanudar.
                         greetingPending = false
                         greet(current.speaker)
+                        current.beep.beep()
                     }
                     listenLoop(current)
                 } catch (e: CancellationException) {
@@ -245,7 +223,7 @@ class MorganaService : Service() {
         speaker: AndroidSpeaker?,
     ) {
         Log.e(TAG, "Error fatal, me apago", error)
-        MorganaNotification.showError(this, getString(messageFor(error)))
+        MorganaNotification.showError(this, getString(errorMessageFor(error)))
         if (speaker != null) {
             try {
                 withTimeout(ERROR_SPEECH_TIMEOUT_MS) { speaker.speak(getString(R.string.tts_error)) }
@@ -257,15 +235,6 @@ class MorganaService : Service() {
         }
         stop()
     }
-
-    @StringRes
-    private fun messageFor(error: Throwable): Int =
-        when (error) {
-            is MicrophoneUnavailableException -> R.string.error_microphone
-            is SpeakerUnavailableException -> R.string.error_speaker
-            is ModelUnavailableException -> R.string.error_model
-            else -> R.string.error_generic
-        }
 
     private fun setStatus(status: ServiceStatus) {
         container.updateServiceStatus(status)

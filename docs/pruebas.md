@@ -96,3 +96,27 @@ Observaciones:
 - El saludo calienta el TTS: la primera respuesta a "Morgana" pasó de 3655 ms (2a) a ~1,2–1,3 s. Todavía no del todo caliente: 215–275 ms hasta empezar a hablar, contra 9–17 ms después.
 - **Problema:** el silencio entre Activar y el saludo es de 6–7 s, peor que antes (el primer sonido era el beep a ~2,3 s). Casi todo es la primera frase del TTS en frío (4,4–5 s; en el 2a, 2650 ms en la primera respuesta). Se ataca en el 2b-2 (preparar TTS y modelo al abrir la app).
 - No se probaron pausar o cerrar durante el saludo ni pausar durante la carga, ni nada en el Samsung: el flujo del saludo cambia en el 2b-2 y esas pruebas se hacen ahí.
+
+## 2b-2 (parte 2 del 1.2b.2b), voz y modelo preparados al abrir la app (2026-12-10)
+
+Cambios: TTS (calentado con una frase a volumen 0) y modelo de Vosk se preparan en paralelo al abrir la pantalla, en el `AppContainer` (`Prepared` en `:core`, 11 tests), compartidos con el servicio; Activar deshabilitado con animación y "Preparando la voz…" hasta que están listos; si falla, error y "Reintentar". Al activar: saludo "… Hablame después del bip." → bip → micrófono. La pantalla reserva los recursos a nombre del servicio antes de arrancarlo (atrás justo después de Activar). 57 tests sin fallos; lint sin avisos nuevos. Release instalado en el Motorola a las 21:22:44 (el Samsung no estaba conectado).
+
+Motorola G22 (21:59–22:15):
+
+| | Primera apertura en frío (21:59) | Reapertura tras liberar (22:15) |
+|---|---|---|
+| TTS inicializado | 2635 ms | 987 ms |
+| Modelo de Vosk cargado | 3907 ms | 2185 ms |
+| Frase de calentamiento (volumen 0): empieza a sonar | 8525 ms | 5420 ms |
+| TTS y modelo preparados (lo que dura la animación) | 12 230 ms | 7328 ms |
+| Saludo: de START a que empieza a hablar | 292 ms | 252 ms |
+| Saludo terminado / micrófono abierto, desde START | 3297 / ~3,6 s | 3251 / ~3,5 s |
+| Primera respuesta a "Morgana" (TTS empieza / respuesta terminada) | — | 7 / 986 ms |
+
+Observaciones:
+- El silencio después de Activar desapareció: el saludo empieza a 250–300 ms (en el 2b-0, 6–7 s). La primera respuesta a "Morgana" sale con el TTS caliente del todo (7 ms, 986 ms en total). El usuario confirma que se puede hablar apenas termina el mensaje y que detecta al instante.
+- La espera pasó a la pantalla de preparación: 12,2 s en la primera apertura en frío y 7,3 s en la reapertura. En frío, TTS y modelo tardan más que por separado (TTS 2635 contra ~900 ms y modelo 3907 contra ~2100 ms en el 2b-0): compiten por la CPU con la frase de calentamiento.
+- Cerrar desde la notificación con la app abierta (22:00:03): no liberó los recursos; la activación siguiente (22:00:05) saludó a 5 ms, sin preparar.
+- Cerrar con la pantalla cerrada (22:00:15): `TTS y modelo liberados` a las 22:00:17.113, 1,47 s después de `Servicio destruido` (en el 2a, el cierre completo del pipeline tardaba 40–146 ms). Queda en Pendientes.
+- Pausa con el micrófono abierto: micrófono liberado en 68–165 ms.
+- El usuario probó la lista completa (atrás sin activar, inicio, atrás justo después de Activar, pausa y cierre durante el saludo) y anduvo bien, pero el log no alcanza para separar cada caso: no hay una pausa durante el saludo ni una liberación por atrás sin activar distinguibles. Esos casos y el Samsung se vuelven a probar en el 2b-3, que cambia la activación.

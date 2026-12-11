@@ -39,9 +39,12 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val container = (application as MorganaApplication).container
+        // TTS y modelo se preparan al abrir la pantalla; si el proceso ya los tenía listos, no hace nada.
+        container.voice.screenOpened()
         setContent {
             MorganaTheme {
                 val status by container.serviceStatus.collectAsState()
+                val voiceState by container.voice.state.collectAsState()
                 var permissionsMissing by remember { mutableStateOf(false) }
                 val permissionLauncher =
                     rememberLauncherForActivityResult(
@@ -53,6 +56,7 @@ class MainActivity : ComponentActivity() {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     MainScreen(
                         status = status,
+                        voiceState = voiceState,
                         permissionsMissing = permissionsMissing,
                         onActivate = {
                             if (hasRequiredPermissions()) {
@@ -62,6 +66,7 @@ class MainActivity : ComponentActivity() {
                                 permissionLauncher.launch(requiredPermissions)
                             }
                         },
+                        onRetry = container.voice::prepare,
                         onPause = { sendServiceAction(MorganaService.ACTION_PAUSE) },
                         onResume = { sendServiceAction(MorganaService.ACTION_RESUME) },
                         modifier = Modifier.padding(innerPadding),
@@ -72,6 +77,13 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    override fun onDestroy() {
+        // Solo si se cerró de verdad (atrás), no si se recrea (rotación): libera TTS y modelo si el
+        // servicio no los está usando.
+        if (isFinishing) (application as MorganaApplication).container.voice.screenClosed()
+        super.onDestroy()
+    }
+
     private fun hasRequiredPermissions(): Boolean =
         requiredPermissions.all {
             ContextCompat.checkSelfPermission(this, it) == PackageManager.PERMISSION_GRANTED
@@ -80,7 +92,16 @@ class MainActivity : ComponentActivity() {
     private fun isDebuggable(): Boolean = (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
 
     private fun startMorganaService() {
-        ContextCompat.startForegroundService(this, serviceIntent(MorganaService.ACTION_START))
+        // Reservados a nombre del servicio antes de arrancarlo: si se cierra la pantalla enseguida
+        // (atrás justo después de Activar), TTS y modelo no se liberan antes de que el servicio los tome.
+        val voice = (application as MorganaApplication).container.voice
+        voice.reserveForService()
+        try {
+            ContextCompat.startForegroundService(this, serviceIntent(MorganaService.ACTION_START))
+        } catch (e: RuntimeException) {
+            voice.release()
+            throw e
+        }
     }
 
     private fun sendServiceAction(action: String) {

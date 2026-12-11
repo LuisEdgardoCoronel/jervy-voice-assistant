@@ -14,11 +14,13 @@
     <string name="status_active">Morgana está activa</string>
     <string name="status_paused">Morgana está en pausa</string>
     <string name="action_simulate_detection">Simular detección</string>
+    <string name="status_preparing">Preparando la voz…</string>
+    <string name="action_retry">Reintentar</string>
 
     <string name="tts_hello">Hola</string>
-    <string name="tts_greeting_morning">Buen día, te escucho</string>
-    <string name="tts_greeting_afternoon">Buenas tardes, te escucho</string>
-    <string name="tts_greeting_night">Buenas noches, te escucho</string>
+    <string name="tts_greeting_morning">Buen día. Hablame después del bip.</string>
+    <string name="tts_greeting_afternoon">Buenas tardes. Hablame después del bip.</string>
+    <string name="tts_greeting_night">Buenas noches. Hablame después del bip.</string>
     <string name="tts_error">Error, me apago</string>
 
     <string name="notification_error_channel_name">Errores</string>

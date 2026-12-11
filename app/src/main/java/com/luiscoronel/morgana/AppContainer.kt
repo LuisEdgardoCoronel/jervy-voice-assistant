@@ -2,25 +2,50 @@ package com.luiscoronel.morgana
 
 import android.content.Context
 import android.content.pm.ApplicationInfo
+import android.util.Log
 import com.luiscoronel.morgana.audio.AndroidSpeaker
 import com.luiscoronel.morgana.audio.AudioRecordSource
 import com.luiscoronel.morgana.audio.BeepPlayer
 import com.luiscoronel.morgana.audio.VoskKeywordSpotter
 import com.luiscoronel.morgana.audio.VoskModelLoader
+import com.luiscoronel.morgana.core.lifecycle.Prepared
 import com.luiscoronel.morgana.core.pipeline.AudioSource
 import com.luiscoronel.morgana.core.pipeline.KeywordSpotter
 import com.luiscoronel.morgana.core.pipeline.TriggerableKeywordSpotter
 import com.luiscoronel.morgana.system.ServiceStatus
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.supervisorScope
 import kotlinx.coroutines.withContext
+import kotlin.time.TimeSource
+
+/** TTS (ya calentado) y motor de la palabra clave, listos para el servicio. Los cierra [AppContainer.voice]. */
+class VoiceResources(
+    val speaker: AndroidSpeaker,
+    val spotter: KeywordSpotter,
+) : AutoCloseable {
+    override fun close() {
+        speaker.close()
+        spotter.close()
+        Log.i(TAG, "TTS y modelo liberados")
+    }
+
+    private companion object {
+        const val TAG = "Morgana"
+    }
+}
 
 /**
  * Inyección de dependencias manual: un único contenedor por proceso, creado en [MorganaApplication].
  *
- * Las fábricas crean piezas cuyo dueño es quien las pide (el servicio): él las cierra.
+ * Las fábricas crean piezas cuyo dueño es quien las pide (el servicio): él las cierra. La excepción es
+ * [voice]: TTS y modelo se preparan al abrir la app y el contenedor es su dueño (ver [Prepared]).
  */
 class AppContainer(
     private val context: Context,
@@ -30,7 +55,13 @@ class AppContainer(
 
     private val debuggable = context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0
 
-    /** Motor en uso con el disparador de debug; null en release o si el servicio no arrancó. */
+    /** Vive lo que el proceso: no se cancela. */
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+
+    /** TTS y modelo, compartidos entre la pantalla y el servicio. */
+    val voice: Prepared<VoiceResources> = Prepared(scope) { createVoiceResources() }
+
+    /** Motor preparado con el disparador de debug; null en release o si todavía no se preparó. */
     @Volatile
     private var triggerable: TriggerableKeywordSpotter? = null
 
@@ -45,8 +76,51 @@ class AppContainer(
 
     fun createAudioSource(): AudioSource = AudioRecordSource(context)
 
+    /**
+     * Crea el TTS (y lo calienta) y el motor de Vosk en paralelo: la carga del modelo no se suma a lo
+     * que tarda el TTS. Si una de las dos falla, cierra la otra y falla con su error (primero el del modelo).
+     */
+    private suspend fun createVoiceResources(): VoiceResources =
+        supervisorScope {
+            val startedAt = TimeSource.Monotonic.markNow()
+            val pendingSpeaker = async { createWarmSpeaker() }
+            val pendingSpotter = async { createKeywordSpotter() }
+            val spotter = attempt { pendingSpotter.await() }
+            val speaker = attempt { pendingSpeaker.await() }
+            val readySpotter = spotter.getOrNull()
+            val readySpeaker = speaker.getOrNull()
+            if (readySpotter != null && readySpeaker != null) {
+                Log.i(TAG, "TTS y modelo preparados en ${startedAt.elapsedNow().inWholeMilliseconds} ms")
+                return@supervisorScope VoiceResources(readySpeaker, readySpotter)
+            }
+            readySpotter?.close()
+            readySpeaker?.close()
+            throw checkNotNull(spotter.exceptionOrNull() ?: speaker.exceptionOrNull())
+        }
+
+    /** Como runCatching, pero solo con Exception y sin tragarse las cancelaciones. */
+    private suspend fun <T> attempt(block: suspend () -> T): Result<T> =
+        try {
+            Result.success(block())
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Result.failure(e)
+        }
+
+    private suspend fun createWarmSpeaker(): AndroidSpeaker {
+        val speaker = AndroidSpeaker.create(context)
+        try {
+            speaker.warmUp()
+        } catch (e: Exception) {
+            speaker.close()
+            throw e
+        }
+        return speaker
+    }
+
     /** Carga el modelo y crea el motor de Vosk. En builds debuggable lo envuelve con el disparador de debug. */
-    suspend fun createKeywordSpotter(): KeywordSpotter {
+    private suspend fun createKeywordSpotter(): KeywordSpotter {
         // Cargar el modelo y crear el reconocedor es código nativo: fuera del hilo principal.
         val engine =
             withContext(Dispatchers.IO) {
@@ -56,7 +130,9 @@ class AppContainer(
         return TriggerableKeywordSpotter(engine).also { triggerable = it }
     }
 
-    suspend fun createSpeaker(): AndroidSpeaker = AndroidSpeaker.create(context)
-
     fun createBeepPlayer(): BeepPlayer = BeepPlayer()
+
+    private companion object {
+        const val TAG = "Morgana"
+    }
 }

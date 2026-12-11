@@ -2,6 +2,7 @@ package com.luiscoronel.morgana.audio
 
 import android.content.Context
 import android.media.AudioAttributes
+import android.os.Bundle
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import android.util.Log
@@ -21,6 +22,8 @@ import kotlin.time.TimeSource
 /**
  * [Speaker] con el [TextToSpeech] de Android: es-AR si está, si no es-ES, si no cualquier español,
  * si no el idioma por defecto del teléfono. Se crea con [create] (espera la inicialización).
+ *
+ * [warmUp] lo calienta en silencio: la primera frase del motor tarda varios segundos más que las siguientes.
  *
  * Sin ducking todavía (NF6, etapa 2).
  */
@@ -65,20 +68,31 @@ class AndroidSpeaker private constructor(
         )
     }
 
-    override suspend fun speak(text: String) =
-        suspendCancellableCoroutine { continuation ->
-            val id = UUID.randomUUID().toString()
-            pending[id] = Pending(continuation, TimeSource.Monotonic.markNow())
-            continuation.invokeOnCancellation {
-                pending.remove(id)
-                tts.stop()
-            }
-            val result = tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, id)
-            if (result != TextToSpeech.SUCCESS) {
-                pending.remove(id)
-                continuation.resumeWithException(SpeakerUnavailableException("TextToSpeech.speak devolvió $result"))
-            }
+    override suspend fun speak(text: String) = utter(text, params = null)
+
+    /** Dice una frase con volumen 0 para que la primera frase audible no salga en frío. */
+    suspend fun warmUp() {
+        val startedAt = TimeSource.Monotonic.markNow()
+        utter(WARM_UP_TEXT, Bundle().apply { putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, 0f) })
+        Log.i(TAG, "TTS calentado en ${startedAt.elapsedNow().inWholeMilliseconds} ms")
+    }
+
+    private suspend fun utter(
+        text: String,
+        params: Bundle?,
+    ) = suspendCancellableCoroutine { continuation ->
+        val id = UUID.randomUUID().toString()
+        pending[id] = Pending(continuation, TimeSource.Monotonic.markNow())
+        continuation.invokeOnCancellation {
+            pending.remove(id)
+            tts.stop()
         }
+        val result = tts.speak(text, TextToSpeech.QUEUE_FLUSH, params, id)
+        if (result != TextToSpeech.SUCCESS) {
+            pending.remove(id)
+            continuation.resumeWithException(SpeakerUnavailableException("TextToSpeech.speak devolvió $result"))
+        }
+    }
 
     override fun close() {
         tts.stop()
@@ -103,6 +117,7 @@ class AndroidSpeaker private constructor(
     companion object {
         private const val TAG = "Morgana"
         private const val INIT_TIMEOUT_MS = 10_000L
+        private const val WARM_UP_TEXT = "Hola"
         private val PREFERRED_LOCALES = listOf(Locale.forLanguageTag("es-AR"), Locale.forLanguageTag("es-ES"))
         private val SPANISH = Locale.forLanguageTag("es")
 
