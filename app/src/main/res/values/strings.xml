@@ -5,7 +5,8 @@
     <string name="notification_text_listening">Morgana está escuchando</string>
     <string name="notification_text_paused">Morgana está en pausa</string>
 
-    <string name="action_activate">Activar</string>
+    <string name="action_power_off">Apagar</string>
+    <string name="action_grant_permissions">Dar permisos</string>
     <string name="action_pause">Pausar</string>
     <string name="action_resume">Reanudar</string>
     <string name="action_close">Cerrar</string>
@@ -18,9 +19,9 @@
     <string name="action_retry">Reintentar</string>
 
     <string name="tts_hello">Hola</string>
-    <string name="tts_greeting_morning">Buen día. Hablame después del bip.</string>
-    <string name="tts_greeting_afternoon">Buenas tardes. Hablame después del bip.</string>
-    <string name="tts_greeting_night">Buenas noches. Hablame después del bip.</string>
+    <string name="tts_greeting_morning">Buen día. Te escucho.</string>
+    <string name="tts_greeting_afternoon">Buenas tardes. Te escucho.</string>
+    <string name="tts_greeting_night">Buenas noches. Te escucho.</string>
     <string name="tts_error">Error, me apago</string>
 
     <string name="notification_error_channel_name">Errores</string>

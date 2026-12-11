@@ -34,9 +34,9 @@ import kotlin.time.TimeSource
  * Foreground service de tipo micrófono (R1, R2).
  *
  * TTS y modelo ya vienen preparados desde la pantalla ([AppContainer.voice]): al activar saluda
- * según la hora, suena el beep y recién entonces abre el micrófono. El saludo se dice una sola vez por
- * activación (si se pausa antes de que empiece, se dice al reanudar, con su beep). Con estado ACTIVE
- * corre el bucle: esperar la palabra clave → beep → "Hola" → volver a esperar.
+ * según la hora y el micrófono se abre cuando termina de hablar. El saludo se dice una sola vez por
+ * activación (si se pausa antes de que empiece, se dice al reanudar). Con estado ACTIVE corre el
+ * bucle: esperar la palabra clave → beep → "Hola" → volver a esperar.
  * El micrófono se libera al detectar (no se escucha mientras Morgana habla) y al pausar.
  *
  * Pausar no detiene el servicio: lo deja vivo y suelta el micrófono, porque Android 14+
@@ -163,7 +163,6 @@ class MorganaService : Service() {
                         // Se consume antes de hablar: pausar durante el saludo no lo repite al reanudar.
                         greetingPending = false
                         greet(current.speaker)
-                        current.beep.beep()
                     }
                     listenLoop(current)
                 } catch (e: CancellationException) {

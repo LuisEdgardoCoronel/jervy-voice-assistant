@@ -95,9 +95,12 @@ class PreparedTest {
             runCurrent()
 
             prepared.screenClosed()
+            assertEquals(Prepared.State.Idle, prepared.state.value)
+            // El cierre corre aparte (en la app, fuera del hilo principal).
+            assertFalse(factory.created.single().closed)
+            runCurrent()
 
             assertTrue(factory.created.single().closed)
-            assertEquals(Prepared.State.Idle, prepared.state.value)
         }
 
     @Test
@@ -146,6 +149,7 @@ class PreparedTest {
             assertFalse(taken.closed)
 
             prepared.release()
+            runCurrent()
             assertTrue(taken.closed)
             assertEquals(Prepared.State.Idle, prepared.state.value)
         }
@@ -168,6 +172,7 @@ class PreparedTest {
             assertEquals(1, factory.created.size)
 
             prepared.release()
+            runCurrent()
             assertTrue(taken.closed)
         }
 

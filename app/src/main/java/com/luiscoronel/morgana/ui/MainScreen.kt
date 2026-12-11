@@ -21,15 +21,18 @@ import com.luiscoronel.morgana.system.ServiceStatus
 import com.luiscoronel.morgana.system.errorMessageFor
 import com.luiscoronel.morgana.ui.theme.MorganaTheme
 
+/**
+ * Pantalla principal (R1): Morgana se activa sola cuando la voz y el modelo están listos, así que no
+ * hay botón para activar. Pausar y reanudar están en la notificación; acá solo "Apagar".
+ */
 @Composable
 fun MainScreen(
     status: ServiceStatus,
     voiceState: Prepared.State,
     permissionsMissing: Boolean,
-    onActivate: () -> Unit,
+    onPowerOff: () -> Unit,
     onRetry: () -> Unit,
-    onPause: () -> Unit,
-    onResume: () -> Unit,
+    onGrantPermissions: () -> Unit,
     modifier: Modifier = Modifier,
     // Solo en builds de debug (1.2b.2a): null oculta el botón.
     onSimulateDetection: (() -> Unit)? = null,
@@ -50,35 +53,29 @@ fun MainScreen(
                 ),
             style = MaterialTheme.typography.titleLarge,
         )
-        when (status) {
-            ServiceStatus.STOPPED -> ActivateControls(voiceState, onActivate, onRetry)
-            ServiceStatus.ACTIVE -> Button(onClick = onPause) { Text(stringResource(R.string.action_pause)) }
-            ServiceStatus.PAUSED -> Button(onClick = onResume) { Text(stringResource(R.string.action_resume)) }
+        if (status == ServiceStatus.STOPPED) PreparationStatus(voiceState, onRetry)
+        if (permissionsMissing) {
+            Text(
+                text = stringResource(R.string.permissions_missing),
+                color = MaterialTheme.colorScheme.error,
+            )
+            OutlinedButton(onClick = onGrantPermissions) { Text(stringResource(R.string.action_grant_permissions)) }
         }
         if (onSimulateDetection != null && status == ServiceStatus.ACTIVE) {
             OutlinedButton(onClick = onSimulateDetection) {
                 Text(stringResource(R.string.action_simulate_detection))
             }
         }
-        if (permissionsMissing) {
-            Text(
-                text = stringResource(R.string.permissions_missing),
-                color = MaterialTheme.colorScheme.error,
-            )
-        }
+        Button(onClick = onPowerOff) { Text(stringResource(R.string.action_power_off)) }
     }
 }
 
-/** Activar se habilita recién con el TTS y el modelo preparados (R1). */
+/** Mientras se preparan la voz y el modelo: animación; si falla, el error y "Reintentar". */
 @Composable
-private fun ActivateControls(
+private fun PreparationStatus(
     voiceState: Prepared.State,
-    onActivate: () -> Unit,
     onRetry: () -> Unit,
 ) {
-    Button(onClick = onActivate, enabled = voiceState == Prepared.State.Ready) {
-        Text(stringResource(R.string.action_activate))
-    }
     when (voiceState) {
         Prepared.State.Idle, Prepared.State.Preparing -> {
             CircularProgressIndicator()
@@ -93,9 +90,8 @@ private fun ActivateControls(
             OutlinedButton(onClick = onRetry) { Text(stringResource(R.string.action_retry)) }
         }
 
-        Prepared.State.Ready -> {
-            Unit
-        }
+        // Listo: la pantalla activa a Morgana enseguida, no hay nada que mostrar.
+        Prepared.State.Ready -> {}
     }
 }
 
@@ -107,10 +103,9 @@ private fun MainScreenPreview() {
             status = ServiceStatus.STOPPED,
             voiceState = Prepared.State.Preparing,
             permissionsMissing = true,
-            onActivate = {},
+            onPowerOff = {},
             onRetry = {},
-            onPause = {},
-            onResume = {},
+            onGrantPermissions = {},
         )
     }
 }

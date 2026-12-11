@@ -1,0 +1,35 @@
+--------- beginning of main
+12-11 17:58:05.978 I/Morgana ( 7250): Modelo de Vosk copiado/verificado en 15 ms
+12-11 17:58:08.160 I/Morgana ( 7250): TTS inicializado en 2218 ms
+12-11 17:58:08.336 I/Morgana ( 7250): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 17:58:08.548 I/Morgana ( 7250): Modelo de Vosk cargado en 2569 ms
+12-11 17:58:16.388 I/Morgana ( 7250): TTS empezó a hablar a 8051 ms de pedirlo
+12-11 17:58:17.273 I/Morgana ( 7250): TTS calentado en 8936 ms
+12-11 17:58:17.274 I/Morgana ( 7250): TTS y modelo preparados en 11333 ms (en paralelo)
+12-11 17:58:17.651 I/Morgana ( 7250): TTS empezó a hablar a 302 ms de pedirlo
+12-11 17:58:19.944 I/Morgana ( 7250): Saludo terminado a 2631 ms del arranque
+12-11 17:58:20.060 I/Morgana ( 7250): Micrófono abierto en 47 ms
+12-11 17:58:25.164 I/Morgana ( 7250): Mic: RMS prom -58.1 dBFS, máx -44.6 dBFS, pico -20.3 dBFS
+12-11 17:58:25.165 I/Morgana ( 7250): Mic: audio 5.00 s en 5.10 s de reloj, atraso mín 101 ms, máx 106 ms, pendiente HW máx 24 de 200 ms
+12-11 17:59:03.790 I/Morgana ( 7926): Modelo de Vosk copiado/verificado en 4 ms
+12-11 17:59:04.702 I/Morgana ( 7926): TTS inicializado en 940 ms
+12-11 17:59:04.900 I/Morgana ( 7926): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 17:59:05.800 I/Morgana ( 7926): Modelo de Vosk cargado en 2009 ms
+12-11 17:59:10.218 I/Morgana ( 7926): TTS empezó a hablar a 5313 ms de pedirlo
+12-11 17:59:10.944 I/Morgana ( 7926): TTS calentado en 6043 ms
+12-11 17:59:10.945 I/Morgana ( 7926): TTS y modelo preparados en 7185 ms (en paralelo)
+12-11 17:59:11.291 I/Morgana ( 7926): TTS empezó a hablar a 272 ms de pedirlo
+12-11 17:59:13.604 I/Morgana ( 7926): Saludo terminado a 2617 ms del arranque
+12-11 17:59:13.691 I/Morgana ( 7926): Micrófono abierto en 46 ms
+12-11 18:01:01.974 I/Morgana ( 8580): Modelo de Vosk copiado/verificado en 5 ms
+12-11 18:01:02.853 I/Morgana ( 8580): TTS inicializado en 909 ms
+12-11 18:01:03.038 I/Morgana ( 8580): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:01:03.986 I/Morgana ( 8580): Modelo de Vosk cargado en 2011 ms
+12-11 18:01:08.371 I/Morgana ( 8580): TTS empezó a hablar a 5330 ms de pedirlo
+12-11 18:01:09.099 I/Morgana ( 8580): TTS calentado en 6060 ms
+12-11 18:01:09.100 I/Morgana ( 8580): TTS y modelo preparados en 7158 ms (en paralelo)
+12-11 18:01:09.443 I/Morgana ( 8580): TTS empezó a hablar a 278 ms de pedirlo
+12-11 18:01:11.734 I/Morgana ( 8580): Saludo terminado a 2599 ms del arranque
+12-11 18:01:11.839 I/Morgana ( 8580): Micrófono abierto en 33 ms
+12-11 18:01:16.923 I/Morgana ( 8580): Mic: RMS prom -67.0 dBFS, máx -58.9 dBFS, pico -38.3 dBFS
+12-11 18:01:16.924 I/Morgana ( 8580): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 80 ms, máx 86 ms, pendiente HW máx 6 de 200 ms

@@ -30,10 +30,16 @@ class VoiceResources(
     val speaker: AndroidSpeaker,
     val spotter: KeywordSpotter,
 ) : AutoCloseable {
+    /** Corre fuera del hilo principal (ver [AppContainer.voice]): cerrar Vosk y el TTS puede tardar. */
     override fun close() {
+        val startedAt = TimeSource.Monotonic.markNow()
         speaker.close()
+        val speakerMs = startedAt.elapsedNow().inWholeMilliseconds
         spotter.close()
-        Log.i(TAG, "TTS y modelo liberados")
+        Log.i(
+            TAG,
+            "TTS y modelo liberados en ${startedAt.elapsedNow().inWholeMilliseconds} ms (TTS $speakerMs ms)",
+        )
     }
 
     private companion object {
@@ -58,8 +64,8 @@ class AppContainer(
     /** Vive lo que el proceso: no se cancela. */
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
 
-    /** TTS y modelo, compartidos entre la pantalla y el servicio. */
-    val voice: Prepared<VoiceResources> = Prepared(scope) { createVoiceResources() }
+    /** TTS y modelo, compartidos entre la pantalla y el servicio. Se cierran fuera del hilo principal. */
+    val voice: Prepared<VoiceResources> = Prepared(scope, Dispatchers.IO) { createVoiceResources() }
 
     /** Motor preparado con el disparador de debug; null en release o si todavía no se preparó. */
     @Volatile
@@ -77,8 +83,9 @@ class AppContainer(
     fun createAudioSource(): AudioSource = AudioRecordSource(context)
 
     /**
-     * Crea el TTS (y lo calienta) y el motor de Vosk en paralelo: la carga del modelo no se suma a lo
-     * que tarda el TTS. Si una de las dos falla, cierra la otra y falla con su error (primero el del modelo).
+     * Crea el TTS (y lo calienta) y el motor de Vosk en paralelo. Si una de las dos falla, cierra la
+     * otra y falla con su error (primero el del modelo). En paralelo termina antes que en secuencia
+     * (medido en el 2b-3): el calentamiento del TTS tarda lo mismo y tapa la carga del modelo.
      */
     private suspend fun createVoiceResources(): VoiceResources =
         supervisorScope {

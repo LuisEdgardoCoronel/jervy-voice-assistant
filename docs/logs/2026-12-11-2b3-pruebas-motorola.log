@@ -1,0 +1,647 @@
+--------- beginning of main
+12-11 18:36:57.978 I/Morgana (13336): Modelo de Vosk copiado/verificado en 10 ms
+12-11 18:37:00.071 I/Morgana (13336): TTS inicializado en 2129 ms
+12-11 18:37:00.254 I/Morgana (13336): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:37:00.506 I/Morgana (13336): Modelo de Vosk cargado en 2527 ms
+12-11 18:37:08.453 I/Morgana (13336): TTS empezó a hablar a 8196 ms de pedirlo
+12-11 18:37:09.204 I/Morgana (13336): TTS calentado en 8949 ms
+12-11 18:37:09.205 I/Morgana (13336): TTS y modelo preparados en 11268 ms
+12-11 18:37:09.571 I/Morgana (13336): TTS empezó a hablar a 301 ms de pedirlo
+12-11 18:37:11.873 I/Morgana (13336): Saludo terminado a 2634 ms del arranque
+12-11 18:37:11.978 I/Morgana (13336): Micrófono abierto en 60 ms
+12-11 18:37:12.935 I/Morgana (13336): Mic (parcial, 8 bloques): RMS prom -36.1 dBFS, máx -31.0 dBFS, pico -18.4 dBFS
+12-11 18:37:12.936 I/Morgana (13336): Mic (parcial, 8 bloques): audio 0.80 s en 0.88 s de reloj, atraso mín 74 ms, máx 77 ms, pendiente HW máx 3 de 200 ms
+12-11 18:37:12.938 I/Morgana (13336): Palabra clave detectada: morgana
+12-11 18:37:13.131 I/Morgana (13336): Beep terminado a 318 ms de la detección
+12-11 18:37:13.146 I/Morgana (13336): TTS empezó a hablar a 13 ms de pedirlo
+12-11 18:37:13.847 I/Morgana (13336): Respuesta terminada a 1034 ms de la detección
+12-11 18:37:13.929 I/Morgana (13336): Micrófono abierto en 48 ms
+12-11 18:37:15.994 I/Morgana (13336): Mic (parcial, 19 bloques): RMS prom -25.9 dBFS, máx -16.0 dBFS, pico -1.4 dBFS
+12-11 18:37:15.995 I/Morgana (13336): Mic (parcial, 19 bloques): audio 1.90 s en 1.98 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-11 18:37:17.585 I/Morgana (13336): TTS y modelo liberados en 1079 ms (TTS 2 ms)
+12-11 18:38:34.017 I/Morgana (13336): Modelo de Vosk copiado/verificado en 4 ms
+12-11 18:38:34.966 I/Morgana (13336): TTS inicializado en 988 ms
+12-11 18:38:35.165 I/Morgana (13336): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:38:36.091 I/Morgana (13336): Modelo de Vosk cargado en 2073 ms
+12-11 18:38:40.933 I/Morgana (13336): TTS empezó a hablar a 5767 ms de pedirlo
+12-11 18:38:41.652 I/Morgana (13336): TTS calentado en 6486 ms
+12-11 18:38:41.653 I/Morgana (13336): TTS y modelo preparados en 7676 ms
+12-11 18:38:41.995 I/Morgana (13336): TTS empezó a hablar a 296 ms de pedirlo
+12-11 18:38:44.286 I/Morgana (13336): Saludo terminado a 2606 ms del arranque
+12-11 18:38:44.376 I/Morgana (13336): Micrófono abierto en 53 ms
+12-11 18:38:49.451 I/Morgana (13336): Mic: RMS prom -59.1 dBFS, máx -49.1 dBFS, pico -39.2 dBFS
+12-11 18:38:49.455 I/Morgana (13336): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:38:53.624 I/Morgana (13336): Mic (parcial, 41 bloques): RMS prom -62.8 dBFS, máx -58.7 dBFS, pico -50.1 dBFS
+12-11 18:38:53.626 I/Morgana (13336): Mic (parcial, 41 bloques): audio 9.10 s en 9.17 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:38:55.268 I/Morgana (13336): TTS y modelo liberados en 1133 ms (TTS 1 ms)
+12-11 18:39:30.398 I/Morgana (15075): Modelo de Vosk copiado/verificado en 6 ms
+12-11 18:39:31.346 I/Morgana (15075): TTS inicializado en 975 ms
+12-11 18:39:31.548 I/Morgana (15075): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:39:32.468 I/Morgana (15075): Modelo de Vosk cargado en 2069 ms
+12-11 18:39:37.033 I/Morgana (15075): TTS empezó a hablar a 5481 ms de pedirlo
+12-11 18:39:37.767 I/Morgana (15075): TTS calentado en 6218 ms
+12-11 18:39:37.768 I/Morgana (15075): TTS y modelo preparados en 7400 ms
+12-11 18:39:38.090 I/Morgana (15075): TTS empezó a hablar a 256 ms de pedirlo
+12-11 18:39:40.386 I/Morgana (15075): Saludo terminado a 2580 ms del arranque
+12-11 18:39:40.471 I/Morgana (15075): Micrófono abierto en 52 ms
+12-11 18:39:45.547 I/Morgana (15075): Mic: RMS prom -56.9 dBFS, máx -48.8 dBFS, pico -39.2 dBFS
+12-11 18:39:45.549 I/Morgana (15075): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:39:50.542 I/Morgana (15075): Mic: RMS prom -54.8 dBFS, máx -47.2 dBFS, pico -37.9 dBFS
+12-11 18:39:50.542 I/Morgana (15075): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:39:50.587 I/Morgana (15075): Vosk: bloque prom 26 ms, máx 155 ms
+12-11 18:39:55.543 I/Morgana (15075): Mic: RMS prom -45.4 dBFS, máx -29.0 dBFS, pico -13.2 dBFS
+12-11 18:39:55.544 I/Morgana (15075): Mic: audio 15.00 s en 15.07 s de reloj, atraso mín 71 ms, máx 74 ms, pendiente HW máx 3 de 200 ms
+12-11 18:40:00.543 I/Morgana (15075): Mic: RMS prom -49.9 dBFS, máx -36.4 dBFS, pico -9.9 dBFS
+12-11 18:40:00.543 I/Morgana (15075): Mic: audio 20.00 s en 20.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:40:00.618 I/Morgana (15075): Vosk: bloque prom 27 ms, máx 169 ms
+12-11 18:40:05.546 I/Morgana (15075): Mic: RMS prom -57.0 dBFS, máx -49.6 dBFS, pico -40.6 dBFS
+12-11 18:40:05.549 I/Morgana (15075): Mic: audio 25.00 s en 25.08 s de reloj, atraso mín 71 ms, máx 78 ms, pendiente HW máx 7 de 200 ms
+12-11 18:40:10.546 I/Morgana (15075): Mic: RMS prom -56.1 dBFS, máx -49.5 dBFS, pico -38.9 dBFS
+12-11 18:40:10.548 I/Morgana (15075): Mic: audio 30.00 s en 30.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:40:10.623 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 138 ms
+12-11 18:40:15.546 I/Morgana (15075): Mic: RMS prom -58.5 dBFS, máx -48.6 dBFS, pico -39.9 dBFS
+12-11 18:40:15.549 I/Morgana (15075): Mic: audio 35.00 s en 35.08 s de reloj, atraso mín 71 ms, máx 85 ms, pendiente HW máx 15 de 200 ms
+12-11 18:40:20.547 I/Morgana (15075): Mic: RMS prom -51.4 dBFS, máx -41.1 dBFS, pico -29.3 dBFS
+12-11 18:40:20.548 I/Morgana (15075): Mic: audio 40.00 s en 40.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:40:20.698 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 148 ms
+12-11 18:40:25.547 I/Morgana (15075): Mic: RMS prom -54.3 dBFS, máx -50.7 dBFS, pico -39.7 dBFS
+12-11 18:40:25.548 I/Morgana (15075): Mic: audio 45.00 s en 45.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:40:30.547 I/Morgana (15075): Mic: RMS prom -60.5 dBFS, máx -57.4 dBFS, pico -46.4 dBFS
+12-11 18:40:30.548 I/Morgana (15075): Mic: audio 50.00 s en 50.08 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:40:30.552 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 186 ms
+12-11 18:40:35.547 I/Morgana (15075): Mic: RMS prom -62.9 dBFS, máx -60.5 dBFS, pico -50.5 dBFS
+12-11 18:40:35.548 I/Morgana (15075): Mic: audio 55.00 s en 55.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:40:40.547 I/Morgana (15075): Mic: RMS prom -65.0 dBFS, máx -63.2 dBFS, pico -52.5 dBFS
+12-11 18:40:40.549 I/Morgana (15075): Mic: audio 60.00 s en 60.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:40:40.606 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 153 ms
+12-11 18:40:45.546 I/Morgana (15075): Mic: RMS prom -65.8 dBFS, máx -64.8 dBFS, pico -53.4 dBFS
+12-11 18:40:45.548 I/Morgana (15075): Mic: audio 65.00 s en 65.08 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:40:50.547 I/Morgana (15075): Mic: RMS prom -64.3 dBFS, máx -61.4 dBFS, pico -50.3 dBFS
+12-11 18:40:50.548 I/Morgana (15075): Mic: audio 70.00 s en 70.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:40:50.593 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 144 ms
+12-11 18:40:55.547 I/Morgana (15075): Mic: RMS prom -65.0 dBFS, máx -63.9 dBFS, pico -51.7 dBFS
+12-11 18:40:55.548 I/Morgana (15075): Mic: audio 75.00 s en 75.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:41:00.546 I/Morgana (15075): Mic: RMS prom -64.8 dBFS, máx -63.9 dBFS, pico -51.5 dBFS
+12-11 18:41:00.550 I/Morgana (15075): Mic: audio 80.00 s en 80.08 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:41:00.555 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 216 ms
+12-11 18:41:05.547 I/Morgana (15075): Mic: RMS prom -65.1 dBFS, máx -63.5 dBFS, pico -51.7 dBFS
+12-11 18:41:05.548 I/Morgana (15075): Mic: audio 85.00 s en 85.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:41:10.547 I/Morgana (15075): Mic: RMS prom -64.9 dBFS, máx -63.5 dBFS, pico -51.6 dBFS
+12-11 18:41:10.548 I/Morgana (15075): Mic: audio 90.00 s en 90.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:41:10.597 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 124 ms
+12-11 18:41:15.546 I/Morgana (15075): Mic: RMS prom -64.6 dBFS, máx -63.9 dBFS, pico -51.8 dBFS
+12-11 18:41:15.547 I/Morgana (15075): Mic: audio 95.00 s en 95.08 s de reloj, atraso mín 72 ms, máx 82 ms, pendiente HW máx 12 de 200 ms
+12-11 18:41:20.544 I/Morgana (15075): Mic: RMS prom -64.7 dBFS, máx -63.1 dBFS, pico -50.8 dBFS
+12-11 18:41:20.544 I/Morgana (15075): Mic: audio 100.00 s en 100.07 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:41:20.609 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 129 ms
+12-11 18:41:25.546 I/Morgana (15075): Mic: RMS prom -64.5 dBFS, máx -63.5 dBFS, pico -51.9 dBFS
+12-11 18:41:25.548 I/Morgana (15075): Mic: audio 105.00 s en 105.08 s de reloj, atraso mín 73 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:41:30.546 I/Morgana (15075): Mic: RMS prom -64.1 dBFS, máx -61.4 dBFS, pico -49.7 dBFS
+12-11 18:41:30.547 I/Morgana (15075): Mic: audio 110.00 s en 110.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:41:30.551 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 132 ms
+12-11 18:41:35.546 I/Morgana (15075): Mic: RMS prom -64.6 dBFS, máx -62.9 dBFS, pico -51.5 dBFS
+12-11 18:41:35.548 I/Morgana (15075): Mic: audio 115.00 s en 115.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:41:40.547 I/Morgana (15075): Mic: RMS prom -64.1 dBFS, máx -62.0 dBFS, pico -50.1 dBFS
+12-11 18:41:40.549 I/Morgana (15075): Mic: audio 120.00 s en 120.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:41:40.624 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 136 ms
+12-11 18:41:45.546 I/Morgana (15075): Mic: RMS prom -64.1 dBFS, máx -62.7 dBFS, pico -51.0 dBFS
+12-11 18:41:45.547 I/Morgana (15075): Mic: audio 125.00 s en 125.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:41:50.547 I/Morgana (15075): Mic: RMS prom -61.5 dBFS, máx -57.8 dBFS, pico -48.3 dBFS
+12-11 18:41:50.550 I/Morgana (15075): Mic: audio 130.00 s en 130.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:41:50.616 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 127 ms
+12-11 18:41:55.547 I/Morgana (15075): Mic: RMS prom -64.2 dBFS, máx -62.4 dBFS, pico -50.7 dBFS
+12-11 18:41:55.548 I/Morgana (15075): Mic: audio 135.00 s en 135.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:42:00.547 I/Morgana (15075): Mic: RMS prom -62.9 dBFS, máx -58.3 dBFS, pico -47.8 dBFS
+12-11 18:42:00.548 I/Morgana (15075): Mic: audio 140.00 s en 140.08 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:42:00.552 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 151 ms
+12-11 18:42:05.547 I/Morgana (15075): Mic: RMS prom -62.5 dBFS, máx -56.9 dBFS, pico -48.7 dBFS
+12-11 18:42:05.548 I/Morgana (15075): Mic: audio 145.00 s en 145.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:42:10.547 I/Morgana (15075): Mic: RMS prom -63.9 dBFS, máx -61.6 dBFS, pico -50.9 dBFS
+12-11 18:42:10.549 I/Morgana (15075): Mic: audio 150.00 s en 150.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:42:10.607 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 121 ms
+12-11 18:42:15.547 I/Morgana (15075): Mic: RMS prom -64.8 dBFS, máx -63.2 dBFS, pico -51.6 dBFS
+12-11 18:42:15.549 I/Morgana (15075): Mic: audio 155.00 s en 155.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:42:20.547 I/Morgana (15075): Mic: RMS prom -65.2 dBFS, máx -62.6 dBFS, pico -50.8 dBFS
+12-11 18:42:20.549 I/Morgana (15075): Mic: audio 160.00 s en 160.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:42:20.601 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 126 ms
+12-11 18:42:25.547 I/Morgana (15075): Mic: RMS prom -64.9 dBFS, máx -64.0 dBFS, pico -53.0 dBFS
+12-11 18:42:25.548 I/Morgana (15075): Mic: audio 165.00 s en 165.08 s de reloj, atraso mín 72 ms, máx 82 ms, pendiente HW máx 11 de 200 ms
+12-11 18:42:30.546 I/Morgana (15075): Mic: RMS prom -64.5 dBFS, máx -62.6 dBFS, pico -50.8 dBFS
+12-11 18:42:30.548 I/Morgana (15075): Mic: audio 170.00 s en 170.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:42:30.551 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 180 ms
+12-11 18:42:35.547 I/Morgana (15075): Mic: RMS prom -64.4 dBFS, máx -62.8 dBFS, pico -51.9 dBFS
+12-11 18:42:35.548 I/Morgana (15075): Mic: audio 175.00 s en 175.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:42:40.547 I/Morgana (15075): Mic: RMS prom -65.0 dBFS, máx -63.1 dBFS, pico -52.8 dBFS
+12-11 18:42:40.548 I/Morgana (15075): Mic: audio 180.00 s en 180.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:42:40.598 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 125 ms
+12-11 18:42:45.546 I/Morgana (15075): Mic: RMS prom -65.6 dBFS, máx -64.2 dBFS, pico -53.0 dBFS
+12-11 18:42:45.548 I/Morgana (15075): Mic: audio 185.00 s en 185.08 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:42:50.546 I/Morgana (15075): Mic: RMS prom -64.4 dBFS, máx -62.1 dBFS, pico -52.0 dBFS
+12-11 18:42:50.548 I/Morgana (15075): Mic: audio 190.00 s en 190.07 s de reloj, atraso mín 72 ms, máx 78 ms, pendiente HW máx 7 de 200 ms
+12-11 18:42:50.594 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 133 ms
+12-11 18:42:55.547 I/Morgana (15075): Mic: RMS prom -60.7 dBFS, máx -52.8 dBFS, pico -44.3 dBFS
+12-11 18:42:55.549 I/Morgana (15075): Mic: audio 195.00 s en 195.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:43:00.543 I/Morgana (15075): Mic: RMS prom -59.6 dBFS, máx -56.7 dBFS, pico -45.9 dBFS
+12-11 18:43:00.543 I/Morgana (15075): Mic: audio 200.00 s en 200.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:43:00.557 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 129 ms
+12-11 18:43:05.543 I/Morgana (15075): Mic: RMS prom -57.7 dBFS, máx -55.5 dBFS, pico -45.7 dBFS
+12-11 18:43:05.543 I/Morgana (15075): Mic: audio 205.00 s en 205.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:43:10.547 I/Morgana (15075): Mic: RMS prom -58.0 dBFS, máx -55.6 dBFS, pico -45.3 dBFS
+12-11 18:43:10.548 I/Morgana (15075): Mic: audio 210.00 s en 210.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:43:10.658 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 138 ms
+12-11 18:43:15.547 I/Morgana (15075): Mic: RMS prom -59.0 dBFS, máx -58.0 dBFS, pico -46.7 dBFS
+12-11 18:43:15.548 I/Morgana (15075): Mic: audio 215.00 s en 215.08 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:43:20.547 I/Morgana (15075): Mic: RMS prom -58.7 dBFS, máx -57.8 dBFS, pico -47.0 dBFS
+12-11 18:43:20.549 I/Morgana (15075): Mic: audio 220.00 s en 220.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:43:20.647 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 120 ms
+12-11 18:43:25.547 I/Morgana (15075): Mic: RMS prom -58.5 dBFS, máx -57.4 dBFS, pico -46.0 dBFS
+12-11 18:43:25.548 I/Morgana (15075): Mic: audio 225.00 s en 225.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:43:30.547 I/Morgana (15075): Mic: RMS prom -58.2 dBFS, máx -57.0 dBFS, pico -46.2 dBFS
+12-11 18:43:30.548 I/Morgana (15075): Mic: audio 230.00 s en 230.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:43:30.553 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 124 ms
+12-11 18:43:35.547 I/Morgana (15075): Mic: RMS prom -58.4 dBFS, máx -57.0 dBFS, pico -45.4 dBFS
+12-11 18:43:35.548 I/Morgana (15075): Mic: audio 235.00 s en 235.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:43:40.546 I/Morgana (15075): Mic: RMS prom -58.6 dBFS, máx -57.1 dBFS, pico -46.6 dBFS
+12-11 18:43:40.547 I/Morgana (15075): Mic: audio 240.00 s en 240.07 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:43:40.618 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 126 ms
+12-11 18:43:45.547 I/Morgana (15075): Mic: RMS prom -58.8 dBFS, máx -57.3 dBFS, pico -47.0 dBFS
+12-11 18:43:45.548 I/Morgana (15075): Mic: audio 245.00 s en 245.08 s de reloj, atraso mín 72 ms, máx 80 ms, pendiente HW máx 8 de 200 ms
+12-11 18:43:50.547 I/Morgana (15075): Mic: RMS prom -58.8 dBFS, máx -57.3 dBFS, pico -45.8 dBFS
+12-11 18:43:50.550 I/Morgana (15075): Mic: audio 250.00 s en 250.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:43:50.609 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 119 ms
+12-11 18:43:55.547 I/Morgana (15075): Mic: RMS prom -59.2 dBFS, máx -57.3 dBFS, pico -46.3 dBFS
+12-11 18:43:55.548 I/Morgana (15075): Mic: audio 255.00 s en 255.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:44:00.546 I/Morgana (15075): Mic: RMS prom -59.5 dBFS, máx -58.1 dBFS, pico -46.3 dBFS
+12-11 18:44:00.547 I/Morgana (15075): Mic: audio 260.00 s en 260.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:44:00.551 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 159 ms
+12-11 18:44:05.547 I/Morgana (15075): Mic: RMS prom -59.3 dBFS, máx -57.9 dBFS, pico -46.9 dBFS
+12-11 18:44:05.548 I/Morgana (15075): Mic: audio 265.00 s en 265.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:44:10.545 I/Morgana (15075): Mic: RMS prom -59.4 dBFS, máx -57.5 dBFS, pico -47.1 dBFS
+12-11 18:44:10.545 I/Morgana (15075): Mic: audio 270.00 s en 270.07 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:44:10.614 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 117 ms
+12-11 18:44:15.546 I/Morgana (15075): Mic: RMS prom -59.4 dBFS, máx -58.2 dBFS, pico -47.5 dBFS
+12-11 18:44:15.548 I/Morgana (15075): Mic: audio 275.00 s en 275.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:44:20.548 I/Morgana (15075): Mic: RMS prom -60.1 dBFS, máx -58.0 dBFS, pico -47.2 dBFS
+12-11 18:44:20.550 I/Morgana (15075): Mic: audio 280.00 s en 280.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:44:20.607 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 122 ms
+12-11 18:44:25.547 I/Morgana (15075): Mic: RMS prom -65.4 dBFS, máx -63.9 dBFS, pico -51.7 dBFS
+12-11 18:44:25.548 I/Morgana (15075): Mic: audio 285.00 s en 285.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:44:30.547 I/Morgana (15075): Mic: RMS prom -64.1 dBFS, máx -61.6 dBFS, pico -50.2 dBFS
+12-11 18:44:30.550 I/Morgana (15075): Mic: audio 290.00 s en 290.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:44:30.555 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 129 ms
+12-11 18:44:35.547 I/Morgana (15075): Mic: RMS prom -64.1 dBFS, máx -61.0 dBFS, pico -48.4 dBFS
+12-11 18:44:35.549 I/Morgana (15075): Mic: audio 295.00 s en 295.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:44:40.547 I/Morgana (15075): Mic: RMS prom -64.3 dBFS, máx -63.3 dBFS, pico -52.4 dBFS
+12-11 18:44:40.549 I/Morgana (15075): Mic: audio 300.00 s en 300.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:44:40.621 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 123 ms
+12-11 18:44:45.547 I/Morgana (15075): Mic: RMS prom -63.5 dBFS, máx -60.1 dBFS, pico -50.1 dBFS
+12-11 18:44:45.548 I/Morgana (15075): Mic: audio 305.00 s en 305.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:44:50.548 I/Morgana (15075): Mic: RMS prom -60.0 dBFS, máx -57.9 dBFS, pico -47.8 dBFS
+12-11 18:44:50.549 I/Morgana (15075): Mic: audio 310.00 s en 310.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:44:50.610 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 158 ms
+12-11 18:44:55.548 I/Morgana (15075): Mic: RMS prom -60.9 dBFS, máx -57.7 dBFS, pico -47.6 dBFS
+12-11 18:44:55.550 I/Morgana (15075): Mic: audio 315.00 s en 315.08 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:00.546 I/Morgana (15075): Mic: RMS prom -65.1 dBFS, máx -63.3 dBFS, pico -51.1 dBFS
+12-11 18:45:00.547 I/Morgana (15075): Mic: audio 320.00 s en 320.07 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:00.551 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 143 ms
+12-11 18:45:05.543 I/Morgana (15075): Mic: RMS prom -64.5 dBFS, máx -62.6 dBFS, pico -51.3 dBFS
+12-11 18:45:05.544 I/Morgana (15075): Mic: audio 325.00 s en 325.07 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:10.546 I/Morgana (15075): Mic: RMS prom -63.5 dBFS, máx -61.9 dBFS, pico -51.3 dBFS
+12-11 18:45:10.547 I/Morgana (15075): Mic: audio 330.00 s en 330.08 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:10.609 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 143 ms
+12-11 18:45:15.547 I/Morgana (15075): Mic: RMS prom -64.0 dBFS, máx -60.6 dBFS, pico -51.0 dBFS
+12-11 18:45:15.548 I/Morgana (15075): Mic: audio 335.00 s en 335.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:45:20.548 I/Morgana (15075): Mic: RMS prom -64.9 dBFS, máx -64.0 dBFS, pico -51.8 dBFS
+12-11 18:45:20.549 I/Morgana (15075): Mic: audio 340.00 s en 340.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:20.603 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 125 ms
+12-11 18:45:25.545 I/Morgana (15075): Mic: RMS prom -65.2 dBFS, máx -64.2 dBFS, pico -52.8 dBFS
+12-11 18:45:25.546 I/Morgana (15075): Mic: audio 345.00 s en 345.07 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:45:30.547 I/Morgana (15075): Mic: RMS prom -65.3 dBFS, máx -64.3 dBFS, pico -53.0 dBFS
+12-11 18:45:30.548 I/Morgana (15075): Mic: audio 350.00 s en 350.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:30.551 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 131 ms
+12-11 18:45:35.548 I/Morgana (15075): Mic: RMS prom -65.4 dBFS, máx -63.5 dBFS, pico -52.2 dBFS
+12-11 18:45:35.549 I/Morgana (15075): Mic: audio 355.00 s en 355.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:40.548 I/Morgana (15075): Mic: RMS prom -65.0 dBFS, máx -64.1 dBFS, pico -52.5 dBFS
+12-11 18:45:40.549 I/Morgana (15075): Mic: audio 360.00 s en 360.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:40.633 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 136 ms
+12-11 18:45:45.546 I/Morgana (15075): Mic: RMS prom -64.8 dBFS, máx -63.6 dBFS, pico -52.8 dBFS
+12-11 18:45:45.548 I/Morgana (15075): Mic: audio 365.00 s en 365.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:50.548 I/Morgana (15075): Mic: RMS prom -64.9 dBFS, máx -64.0 dBFS, pico -52.5 dBFS
+12-11 18:45:50.549 I/Morgana (15075): Mic: audio 370.00 s en 370.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:45:50.624 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 142 ms
+12-11 18:45:55.547 I/Morgana (15075): Mic: RMS prom -65.3 dBFS, máx -63.9 dBFS, pico -52.0 dBFS
+12-11 18:45:55.548 I/Morgana (15075): Mic: audio 375.00 s en 375.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:46:00.547 I/Morgana (15075): Mic: RMS prom -65.1 dBFS, máx -64.0 dBFS, pico -51.7 dBFS
+12-11 18:46:00.548 I/Morgana (15075): Mic: audio 380.00 s en 380.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:46:00.551 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 133 ms
+12-11 18:46:05.546 I/Morgana (15075): Mic: RMS prom -65.2 dBFS, máx -64.3 dBFS, pico -51.9 dBFS
+12-11 18:46:05.547 I/Morgana (15075): Mic: audio 385.00 s en 385.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:46:10.547 I/Morgana (15075): Mic: RMS prom -65.0 dBFS, máx -63.8 dBFS, pico -52.4 dBFS
+12-11 18:46:10.548 I/Morgana (15075): Mic: audio 390.00 s en 390.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:46:10.624 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 165 ms
+12-11 18:46:15.547 I/Morgana (15075): Mic: RMS prom -65.4 dBFS, máx -64.0 dBFS, pico -51.9 dBFS
+12-11 18:46:15.551 I/Morgana (15075): Mic: audio 395.00 s en 395.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:46:20.547 I/Morgana (15075): Mic: RMS prom -62.1 dBFS, máx -52.0 dBFS, pico -42.1 dBFS
+12-11 18:46:20.548 I/Morgana (15075): Mic: audio 400.00 s en 400.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:46:20.616 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 134 ms
+12-11 18:46:25.544 I/Morgana (15075): Mic: RMS prom -53.8 dBFS, máx -50.1 dBFS, pico -40.4 dBFS
+12-11 18:46:25.545 I/Morgana (15075): Mic: audio 405.00 s en 405.07 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:46:30.546 I/Morgana (15075): Mic: RMS prom -59.0 dBFS, máx -52.5 dBFS, pico -44.3 dBFS
+12-11 18:46:30.548 I/Morgana (15075): Mic: audio 410.00 s en 410.07 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:46:30.552 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 139 ms
+12-11 18:46:35.547 I/Morgana (15075): Mic: RMS prom -60.9 dBFS, máx -58.2 dBFS, pico -47.6 dBFS
+12-11 18:46:35.548 I/Morgana (15075): Mic: audio 415.00 s en 415.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:46:40.548 I/Morgana (15075): Mic: RMS prom -61.2 dBFS, máx -56.4 dBFS, pico -48.4 dBFS
+12-11 18:46:40.549 I/Morgana (15075): Mic: audio 420.00 s en 420.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:46:40.620 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 123 ms
+12-11 18:46:45.546 I/Morgana (15075): Mic: RMS prom -61.2 dBFS, máx -55.6 dBFS, pico -47.2 dBFS
+12-11 18:46:45.547 I/Morgana (15075): Mic: audio 425.00 s en 425.07 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:46:50.547 I/Morgana (15075): Mic: RMS prom -62.9 dBFS, máx -55.4 dBFS, pico -44.6 dBFS
+12-11 18:46:50.548 I/Morgana (15075): Mic: audio 430.00 s en 430.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:46:50.607 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 164 ms
+12-11 18:46:55.546 I/Morgana (15075): Mic: RMS prom -59.6 dBFS, máx -55.9 dBFS, pico -45.6 dBFS
+12-11 18:46:55.548 I/Morgana (15075): Mic: audio 435.00 s en 435.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:47:00.547 I/Morgana (15075): Mic: RMS prom -62.5 dBFS, máx -59.5 dBFS, pico -50.0 dBFS
+12-11 18:47:00.548 I/Morgana (15075): Mic: audio 440.00 s en 440.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:47:00.551 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 155 ms
+12-11 18:47:05.547 I/Morgana (15075): Mic: RMS prom -64.9 dBFS, máx -62.0 dBFS, pico -51.4 dBFS
+12-11 18:47:05.548 I/Morgana (15075): Mic: audio 445.00 s en 445.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:47:10.547 I/Morgana (15075): Mic: RMS prom -64.6 dBFS, máx -62.8 dBFS, pico -52.8 dBFS
+12-11 18:47:10.548 I/Morgana (15075): Mic: audio 450.00 s en 450.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-11 18:47:10.617 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 129 ms
+12-11 18:47:15.548 I/Morgana (15075): Mic: RMS prom -65.1 dBFS, máx -62.9 dBFS, pico -52.4 dBFS
+12-11 18:47:15.549 I/Morgana (15075): Mic: audio 455.00 s en 455.08 s de reloj, atraso mín 72 ms, máx 78 ms, pendiente HW máx 7 de 200 ms
+12-11 18:47:20.547 I/Morgana (15075): Mic: RMS prom -65.6 dBFS, máx -64.7 dBFS, pico -53.0 dBFS
+12-11 18:47:20.548 I/Morgana (15075): Mic: audio 460.00 s en 460.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:47:20.608 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 149 ms
+12-11 18:47:25.546 I/Morgana (15075): Mic: RMS prom -65.5 dBFS, máx -64.5 dBFS, pico -52.7 dBFS
+12-11 18:47:25.548 I/Morgana (15075): Mic: audio 465.00 s en 465.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:47:30.548 I/Morgana (15075): Mic: RMS prom -65.8 dBFS, máx -64.8 dBFS, pico -53.4 dBFS
+12-11 18:47:30.550 I/Morgana (15075): Mic: audio 470.00 s en 470.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:47:30.554 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 131 ms
+12-11 18:47:35.547 I/Morgana (15075): Mic: RMS prom -66.2 dBFS, máx -64.3 dBFS, pico -53.0 dBFS
+12-11 18:47:35.550 I/Morgana (15075): Mic: audio 475.00 s en 475.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:47:40.548 I/Morgana (15075): Mic: RMS prom -65.4 dBFS, máx -63.2 dBFS, pico -46.1 dBFS
+12-11 18:47:40.550 I/Morgana (15075): Mic: audio 480.00 s en 480.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:47:40.625 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 131 ms
+12-11 18:47:45.549 I/Morgana (15075): Mic: RMS prom -64.1 dBFS, máx -58.7 dBFS, pico -40.9 dBFS
+12-11 18:47:45.550 I/Morgana (15075): Mic: audio 485.00 s en 485.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:47:50.548 I/Morgana (15075): Mic: RMS prom -65.1 dBFS, máx -63.8 dBFS, pico -52.0 dBFS
+12-11 18:47:50.549 I/Morgana (15075): Mic: audio 490.00 s en 490.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:47:50.615 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 201 ms
+12-11 18:47:55.547 I/Morgana (15075): Mic: RMS prom -64.5 dBFS, máx -62.6 dBFS, pico -52.4 dBFS
+12-11 18:47:55.548 I/Morgana (15075): Mic: audio 495.00 s en 495.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:48:00.548 I/Morgana (15075): Mic: RMS prom -65.3 dBFS, máx -64.4 dBFS, pico -52.8 dBFS
+12-11 18:48:00.549 I/Morgana (15075): Mic: audio 500.00 s en 500.08 s de reloj, atraso mín 72 ms, máx 79 ms, pendiente HW máx 8 de 200 ms
+12-11 18:48:00.553 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 124 ms
+12-11 18:48:05.547 I/Morgana (15075): Mic: RMS prom -62.0 dBFS, máx -51.6 dBFS, pico -40.1 dBFS
+12-11 18:48:05.548 I/Morgana (15075): Mic: audio 505.00 s en 505.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:48:10.548 I/Morgana (15075): Mic: RMS prom -57.8 dBFS, máx -47.5 dBFS, pico -32.0 dBFS
+12-11 18:48:10.550 I/Morgana (15075): Mic: audio 510.00 s en 510.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:48:10.622 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 163 ms
+12-11 18:48:15.548 I/Morgana (15075): Mic: RMS prom -64.3 dBFS, máx -62.0 dBFS, pico -44.1 dBFS
+12-11 18:48:15.548 I/Morgana (15075): Mic: audio 515.00 s en 515.08 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:48:20.547 I/Morgana (15075): Mic: RMS prom -64.4 dBFS, máx -60.8 dBFS, pico -42.3 dBFS
+12-11 18:48:20.549 I/Morgana (15075): Mic: audio 520.00 s en 520.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:48:20.609 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 119 ms
+12-11 18:48:25.547 I/Morgana (15075): Mic: RMS prom -65.1 dBFS, máx -63.6 dBFS, pico -51.4 dBFS
+12-11 18:48:25.548 I/Morgana (15075): Mic: audio 525.00 s en 525.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:48:30.546 I/Morgana (15075): Mic: RMS prom -63.3 dBFS, máx -58.1 dBFS, pico -44.2 dBFS
+12-11 18:48:30.547 I/Morgana (15075): Mic: audio 530.00 s en 530.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:48:30.550 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 127 ms
+12-11 18:48:35.548 I/Morgana (15075): Mic: RMS prom -62.6 dBFS, máx -59.0 dBFS, pico -43.5 dBFS
+12-11 18:48:35.549 I/Morgana (15075): Mic: audio 535.00 s en 535.08 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-11 18:48:36.842 I/Morgana (15075): Mic (parcial, 12 bloques): RMS prom -64.1 dBFS, máx -63.4 dBFS, pico -51.5 dBFS
+12-11 18:48:36.843 I/Morgana (15075): Mic (parcial, 12 bloques): audio 536.20 s en 536.27 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:48:38.977 I/Morgana (15075): TTS y modelo liberados en 1702 ms (TTS 2 ms)
+12-11 18:48:54.074 I/Morgana (15075): Modelo de Vosk copiado/verificado en 4 ms
+12-11 18:48:55.044 I/Morgana (15075): TTS inicializado en 999 ms
+12-11 18:48:55.224 I/Morgana (15075): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:48:56.161 I/Morgana (15075): Modelo de Vosk cargado en 2086 ms
+12-11 18:49:00.882 I/Morgana (15075): TTS empezó a hablar a 5656 ms de pedirlo
+12-11 18:49:01.580 I/Morgana (15075): TTS calentado en 6355 ms
+12-11 18:49:01.580 I/Morgana (15075): TTS y modelo preparados en 7536 ms
+12-11 18:49:25.131 I/Morgana (15075): TTS empezó a hablar a 261 ms de pedirlo
+12-11 18:49:27.487 I/Morgana (15075): Saludo terminado a 2632 ms del arranque
+12-11 18:49:27.528 I/Morgana (15075): Micrófono abierto en 25 ms
+12-11 18:49:32.604 I/Morgana (15075): Mic: RMS prom -53.9 dBFS, máx -40.5 dBFS, pico -13.7 dBFS
+12-11 18:49:32.606 I/Morgana (15075): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:49:37.604 I/Morgana (15075): Mic: RMS prom -58.4 dBFS, máx -44.2 dBFS, pico -23.4 dBFS
+12-11 18:49:37.606 I/Morgana (15075): Mic: audio 10.00 s en 10.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:49:37.649 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 177 ms
+12-11 18:49:42.604 I/Morgana (15075): Mic: RMS prom -61.5 dBFS, máx -50.2 dBFS, pico -39.9 dBFS
+12-11 18:49:42.605 I/Morgana (15075): Mic: audio 15.00 s en 15.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:49:47.600 I/Morgana (15075): Mic: RMS prom -64.2 dBFS, máx -61.0 dBFS, pico -46.4 dBFS
+12-11 18:49:47.600 I/Morgana (15075): Mic: audio 20.00 s en 20.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:49:47.637 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 142 ms
+12-11 18:49:52.603 I/Morgana (15075): Mic: RMS prom -62.6 dBFS, máx -56.0 dBFS, pico -41.8 dBFS
+12-11 18:49:52.605 I/Morgana (15075): Mic: audio 25.00 s en 25.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:49:57.603 I/Morgana (15075): Mic: RMS prom -63.0 dBFS, máx -60.4 dBFS, pico -45.9 dBFS
+12-11 18:49:57.604 I/Morgana (15075): Mic: audio 30.00 s en 30.07 s de reloj, atraso mín 71 ms, máx 78 ms, pendiente HW máx 8 de 200 ms
+12-11 18:49:57.733 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 183 ms
+12-11 18:50:02.604 I/Morgana (15075): Mic: RMS prom -61.8 dBFS, máx -59.3 dBFS, pico -40.6 dBFS
+12-11 18:50:02.605 I/Morgana (15075): Mic: audio 35.00 s en 35.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:50:07.604 I/Morgana (15075): Mic: RMS prom -61.0 dBFS, máx -57.5 dBFS, pico -47.3 dBFS
+12-11 18:50:07.605 I/Morgana (15075): Mic: audio 40.00 s en 40.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:50:07.732 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 160 ms
+12-11 18:50:12.599 I/Morgana (15075): Mic: RMS prom -62.0 dBFS, máx -58.0 dBFS, pico -39.6 dBFS
+12-11 18:50:12.600 I/Morgana (15075): Mic: audio 45.00 s en 45.07 s de reloj, atraso mín 70 ms, máx 85 ms, pendiente HW máx 15 de 200 ms
+12-11 18:50:17.492 I/Morgana (15075): Mic (parcial, 48 bloques): RMS prom -58.9 dBFS, máx -52.3 dBFS, pico -42.4 dBFS
+12-11 18:50:17.496 I/Morgana (15075): Mic (parcial, 48 bloques): audio 49.80 s en 49.87 s de reloj, atraso mín 70 ms, máx 77 ms, pendiente HW máx 7 de 200 ms
+12-11 18:50:19.409 I/Morgana (15075): TTS y modelo liberados en 1339 ms (TTS 1 ms)
+12-11 18:52:46.125 I/Morgana (15075): Modelo de Vosk copiado/verificado en 9 ms
+12-11 18:52:47.087 I/Morgana (15075): TTS inicializado en 997 ms
+12-11 18:52:47.314 I/Morgana (15075): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:52:48.299 I/Morgana (15075): Modelo de Vosk cargado en 2172 ms
+12-11 18:52:52.920 I/Morgana (15075): TTS empezó a hablar a 5604 ms de pedirlo
+12-11 18:52:53.626 I/Morgana (15075): TTS calentado en 6311 ms
+12-11 18:52:53.627 I/Morgana (15075): TTS y modelo preparados en 7538 ms
+12-11 18:52:53.934 I/Morgana (15075): TTS empezó a hablar a 265 ms de pedirlo
+12-11 18:52:56.247 I/Morgana (15075): Saludo terminado a 2593 ms del arranque
+12-11 18:52:56.308 I/Morgana (15075): Micrófono abierto en 39 ms
+12-11 18:52:59.263 I/Morgana (15075): Mic (parcial, 28 bloques): RMS prom -57.1 dBFS, máx -51.9 dBFS, pico -41.9 dBFS
+12-11 18:52:59.264 I/Morgana (15075): Mic (parcial, 28 bloques): audio 2.80 s en 2.87 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-11 18:53:11.373 I/Morgana (15075): Micrófono abierto en 37 ms
+12-11 18:53:16.447 I/Morgana (15075): Mic: RMS prom -57.3 dBFS, máx -45.7 dBFS, pico -27.3 dBFS
+12-11 18:53:16.448 I/Morgana (15075): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-11 18:53:18.803 I/Morgana (15075): Vosk: bloque prom 26 ms, máx 156 ms
+12-11 18:53:21.448 I/Morgana (15075): Mic: RMS prom -50.0 dBFS, máx -44.4 dBFS, pico -21.4 dBFS
+12-11 18:53:21.450 I/Morgana (15075): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-11 18:53:26.447 I/Morgana (15075): Mic: RMS prom -51.6 dBFS, máx -45.6 dBFS, pico -23.3 dBFS
+12-11 18:53:26.449 I/Morgana (15075): Mic: audio 15.00 s en 15.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-11 18:53:28.749 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 163 ms
+12-11 18:53:31.446 I/Morgana (15075): Mic: RMS prom -52.4 dBFS, máx -44.7 dBFS, pico -26.2 dBFS
+12-11 18:53:31.447 I/Morgana (15075): Mic: audio 20.00 s en 20.07 s de reloj, atraso mín 70 ms, máx 76 ms, pendiente HW máx 6 de 200 ms
+12-11 18:53:36.447 I/Morgana (15075): Mic: RMS prom -52.9 dBFS, máx -45.2 dBFS, pico -24.0 dBFS
+12-11 18:53:36.448 I/Morgana (15075): Mic: audio 25.00 s en 25.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-11 18:53:38.809 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 161 ms
+12-11 18:53:41.444 I/Morgana (15075): Mic: RMS prom -51.3 dBFS, máx -43.7 dBFS, pico -20.9 dBFS
+12-11 18:53:41.445 I/Morgana (15075): Mic: audio 30.00 s en 30.07 s de reloj, atraso mín 70 ms, máx 79 ms, pendiente HW máx 9 de 200 ms
+12-11 18:53:46.448 I/Morgana (15075): Mic: RMS prom -54.4 dBFS, máx -45.8 dBFS, pico -22.8 dBFS
+12-11 18:53:46.450 I/Morgana (15075): Mic: audio 35.00 s en 35.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:53:48.795 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 170 ms
+12-11 18:53:51.448 I/Morgana (15075): Mic: RMS prom -53.9 dBFS, máx -43.9 dBFS, pico -20.4 dBFS
+12-11 18:53:51.449 I/Morgana (15075): Mic: audio 40.00 s en 40.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-11 18:53:56.448 I/Morgana (15075): Mic: RMS prom -48.2 dBFS, máx -33.3 dBFS, pico -13.0 dBFS
+12-11 18:53:56.449 I/Morgana (15075): Mic: audio 45.00 s en 45.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-11 18:53:58.750 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 151 ms
+12-11 18:54:01.449 I/Morgana (15075): Mic: RMS prom -57.0 dBFS, máx -51.4 dBFS, pico -34.6 dBFS
+12-11 18:54:01.450 I/Morgana (15075): Mic: audio 50.00 s en 50.08 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:54:06.444 I/Morgana (15075): Mic: RMS prom -61.9 dBFS, máx -55.1 dBFS, pico -43.2 dBFS
+12-11 18:54:06.445 I/Morgana (15075): Mic: audio 55.00 s en 55.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-11 18:54:08.831 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 174 ms
+12-11 18:54:11.447 I/Morgana (15075): Mic: RMS prom -62.9 dBFS, máx -54.0 dBFS, pico -37.5 dBFS
+12-11 18:54:11.449 I/Morgana (15075): Mic: audio 60.00 s en 60.07 s de reloj, atraso mín 72 ms, máx 93 ms, pendiente HW máx 23 de 200 ms
+12-11 18:54:16.445 I/Morgana (15075): Mic: RMS prom -61.2 dBFS, máx -56.3 dBFS, pico -42.9 dBFS
+12-11 18:54:16.446 I/Morgana (15075): Mic: audio 65.00 s en 65.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:54:18.820 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 160 ms
+12-11 18:54:21.449 I/Morgana (15075): Mic: RMS prom -57.2 dBFS, máx -49.0 dBFS, pico -40.2 dBFS
+12-11 18:54:21.450 I/Morgana (15075): Mic: audio 70.00 s en 70.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-11 18:54:26.449 I/Morgana (15075): Mic: RMS prom -61.4 dBFS, máx -54.6 dBFS, pico -44.7 dBFS
+12-11 18:54:26.450 I/Morgana (15075): Mic: audio 75.00 s en 75.07 s de reloj, atraso mín 71 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-11 18:54:28.751 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 229 ms
+12-11 18:54:31.448 I/Morgana (15075): Mic: RMS prom -62.0 dBFS, máx -57.7 dBFS, pico -47.0 dBFS
+12-11 18:54:31.450 I/Morgana (15075): Mic: audio 80.00 s en 80.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:54:36.448 I/Morgana (15075): Mic: RMS prom -65.5 dBFS, máx -63.6 dBFS, pico -45.1 dBFS
+12-11 18:54:36.449 I/Morgana (15075): Mic: audio 85.00 s en 85.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-11 18:54:38.823 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 126 ms
+12-11 18:54:41.445 I/Morgana (15075): Mic: RMS prom -60.5 dBFS, máx -47.7 dBFS, pico -39.5 dBFS
+12-11 18:54:41.446 I/Morgana (15075): Mic: audio 90.00 s en 90.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:54:46.448 I/Morgana (15075): Mic: RMS prom -64.5 dBFS, máx -61.1 dBFS, pico -48.9 dBFS
+12-11 18:54:46.449 I/Morgana (15075): Mic: audio 95.00 s en 95.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:54:48.814 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 209 ms
+12-11 18:54:51.449 I/Morgana (15075): Mic: RMS prom -62.9 dBFS, máx -56.5 dBFS, pico -47.3 dBFS
+12-11 18:54:51.450 I/Morgana (15075): Mic: audio 100.00 s en 100.08 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:54:56.448 I/Morgana (15075): Mic: RMS prom -58.1 dBFS, máx -49.1 dBFS, pico -39.5 dBFS
+12-11 18:54:56.450 I/Morgana (15075): Mic: audio 105.00 s en 105.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-11 18:54:58.751 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 133 ms
+12-11 18:55:01.448 I/Morgana (15075): Mic: RMS prom -62.3 dBFS, máx -56.5 dBFS, pico -46.3 dBFS
+12-11 18:55:01.450 I/Morgana (15075): Mic: audio 110.00 s en 110.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:55:06.448 I/Morgana (15075): Mic: RMS prom -62.1 dBFS, máx -58.9 dBFS, pico -46.7 dBFS
+12-11 18:55:06.449 I/Morgana (15075): Mic: audio 115.00 s en 115.07 s de reloj, atraso mín 70 ms, máx 78 ms, pendiente HW máx 8 de 200 ms
+12-11 18:55:08.816 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 171 ms
+12-11 18:55:11.446 I/Morgana (15075): Mic: RMS prom -62.4 dBFS, máx -59.0 dBFS, pico -49.8 dBFS
+12-11 18:55:11.446 I/Morgana (15075): Mic: audio 120.00 s en 120.07 s de reloj, atraso mín 70 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-11 18:55:16.448 I/Morgana (15075): Mic: RMS prom -58.9 dBFS, máx -50.4 dBFS, pico -41.6 dBFS
+12-11 18:55:16.450 I/Morgana (15075): Mic: audio 125.00 s en 125.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 6 de 200 ms
+12-11 18:55:18.806 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 157 ms
+12-11 18:55:21.448 I/Morgana (15075): Mic: RMS prom -63.9 dBFS, máx -62.2 dBFS, pico -50.3 dBFS
+12-11 18:55:21.449 I/Morgana (15075): Mic: audio 130.00 s en 130.07 s de reloj, atraso mín 70 ms, máx 76 ms, pendiente HW máx 7 de 200 ms
+12-11 18:55:26.449 I/Morgana (15075): Mic: RMS prom -58.8 dBFS, máx -51.2 dBFS, pico -40.4 dBFS
+12-11 18:55:26.450 I/Morgana (15075): Mic: audio 135.00 s en 135.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:55:28.750 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 145 ms
+12-11 18:55:31.447 I/Morgana (15075): Mic: RMS prom -62.7 dBFS, máx -54.4 dBFS, pico -43.5 dBFS
+12-11 18:55:31.448 I/Morgana (15075): Mic: audio 140.00 s en 140.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:55:36.449 I/Morgana (15075): Mic: RMS prom -61.9 dBFS, máx -54.0 dBFS, pico -44.5 dBFS
+12-11 18:55:36.450 I/Morgana (15075): Mic: audio 145.00 s en 145.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:55:38.816 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 181 ms
+12-11 18:55:41.449 I/Morgana (15075): Mic: RMS prom -61.9 dBFS, máx -54.6 dBFS, pico -44.6 dBFS
+12-11 18:55:41.450 I/Morgana (15075): Mic: audio 150.00 s en 150.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:55:46.448 I/Morgana (15075): Mic: RMS prom -56.6 dBFS, máx -48.1 dBFS, pico -38.6 dBFS
+12-11 18:55:46.448 I/Morgana (15075): Mic: audio 155.00 s en 155.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:55:48.806 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 176 ms
+12-11 18:55:51.449 I/Morgana (15075): Mic: RMS prom -56.6 dBFS, máx -46.9 dBFS, pico -30.2 dBFS
+12-11 18:55:51.450 I/Morgana (15075): Mic: audio 160.00 s en 160.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 6 de 200 ms
+12-11 18:55:56.448 I/Morgana (15075): Mic: RMS prom -58.8 dBFS, máx -52.0 dBFS, pico -42.5 dBFS
+12-11 18:55:56.450 I/Morgana (15075): Mic: audio 165.00 s en 165.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:55:58.751 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 149 ms
+12-11 18:56:01.448 I/Morgana (15075): Mic: RMS prom -63.5 dBFS, máx -61.7 dBFS, pico -49.6 dBFS
+12-11 18:56:01.448 I/Morgana (15075): Mic: audio 170.00 s en 170.07 s de reloj, atraso mín 71 ms, máx 79 ms, pendiente HW máx 10 de 200 ms
+12-11 18:56:06.448 I/Morgana (15075): Mic: RMS prom -64.7 dBFS, máx -63.4 dBFS, pico -51.3 dBFS
+12-11 18:56:06.449 I/Morgana (15075): Mic: audio 175.00 s en 175.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:08.827 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 136 ms
+12-11 18:56:11.448 I/Morgana (15075): Mic: RMS prom -63.1 dBFS, máx -57.5 dBFS, pico -45.6 dBFS
+12-11 18:56:11.449 I/Morgana (15075): Mic: audio 180.00 s en 180.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:16.448 I/Morgana (15075): Mic: RMS prom -59.9 dBFS, máx -51.2 dBFS, pico -41.6 dBFS
+12-11 18:56:16.450 I/Morgana (15075): Mic: audio 185.00 s en 185.07 s de reloj, atraso mín 71 ms, máx 78 ms, pendiente HW máx 8 de 200 ms
+12-11 18:56:18.812 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 155 ms
+12-11 18:56:21.449 I/Morgana (15075): Mic: RMS prom -59.4 dBFS, máx -52.3 dBFS, pico -43.5 dBFS
+12-11 18:56:21.450 I/Morgana (15075): Mic: audio 190.00 s en 190.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:26.449 I/Morgana (15075): Mic: RMS prom -63.8 dBFS, máx -60.2 dBFS, pico -49.9 dBFS
+12-11 18:56:26.450 I/Morgana (15075): Mic: audio 195.00 s en 195.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:28.750 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 164 ms
+12-11 18:56:31.448 I/Morgana (15075): Mic: RMS prom -63.1 dBFS, máx -58.8 dBFS, pico -47.8 dBFS
+12-11 18:56:31.449 I/Morgana (15075): Mic: audio 200.00 s en 200.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:36.448 I/Morgana (15075): Mic: RMS prom -62.7 dBFS, máx -59.2 dBFS, pico -49.8 dBFS
+12-11 18:56:36.449 I/Morgana (15075): Mic: audio 205.00 s en 205.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:38.816 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 127 ms
+12-11 18:56:41.448 I/Morgana (15075): Mic: RMS prom -63.2 dBFS, máx -61.4 dBFS, pico -50.8 dBFS
+12-11 18:56:41.449 I/Morgana (15075): Mic: audio 210.00 s en 210.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:46.448 I/Morgana (15075): Mic: RMS prom -58.2 dBFS, máx -48.2 dBFS, pico -40.7 dBFS
+12-11 18:56:46.449 I/Morgana (15075): Mic: audio 215.00 s en 215.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:48.812 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 127 ms
+12-11 18:56:51.448 I/Morgana (15075): Mic: RMS prom -58.5 dBFS, máx -53.5 dBFS, pico -40.5 dBFS
+12-11 18:56:51.449 I/Morgana (15075): Mic: audio 220.00 s en 220.07 s de reloj, atraso mín 72 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:56.444 I/Morgana (15075): Mic: RMS prom -56.4 dBFS, máx -51.2 dBFS, pico -41.4 dBFS
+12-11 18:56:56.445 I/Morgana (15075): Mic: audio 225.00 s en 225.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:56:58.751 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 173 ms
+12-11 18:57:01.465 I/Morgana (15075): Mic: RMS prom -51.9 dBFS, máx -45.7 dBFS, pico -37.0 dBFS
+12-11 18:57:01.465 I/Morgana (15075): Mic: audio 230.00 s en 230.09 s de reloj, atraso mín 70 ms, máx 93 ms, pendiente HW máx 23 de 200 ms
+12-11 18:57:06.445 I/Morgana (15075): Mic: RMS prom -55.5 dBFS, máx -50.8 dBFS, pico -39.7 dBFS
+12-11 18:57:06.445 I/Morgana (15075): Mic: audio 235.00 s en 235.07 s de reloj, atraso mín 70 ms, máx 91 ms, pendiente HW máx 21 de 200 ms
+12-11 18:57:08.814 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 174 ms
+12-11 18:57:11.445 I/Morgana (15075): Mic: RMS prom -56.1 dBFS, máx -51.7 dBFS, pico -41.8 dBFS
+12-11 18:57:11.445 I/Morgana (15075): Mic: audio 240.00 s en 240.07 s de reloj, atraso mín 70 ms, máx 77 ms, pendiente HW máx 7 de 200 ms
+12-11 18:57:16.446 I/Morgana (15075): Mic: RMS prom -56.5 dBFS, máx -52.2 dBFS, pico -43.0 dBFS
+12-11 18:57:16.447 I/Morgana (15075): Mic: audio 245.00 s en 245.07 s de reloj, atraso mín 71 ms, máx 93 ms, pendiente HW máx 23 de 200 ms
+12-11 18:57:18.808 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 151 ms
+12-11 18:57:21.448 I/Morgana (15075): Mic: RMS prom -56.1 dBFS, máx -52.4 dBFS, pico -41.3 dBFS
+12-11 18:57:21.450 I/Morgana (15075): Mic: audio 250.00 s en 250.07 s de reloj, atraso mín 70 ms, máx 94 ms, pendiente HW máx 23 de 200 ms
+12-11 18:57:26.447 I/Morgana (15075): Mic: RMS prom -57.9 dBFS, máx -51.3 dBFS, pico -40.6 dBFS
+12-11 18:57:26.448 I/Morgana (15075): Mic: audio 255.00 s en 255.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:57:28.750 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 164 ms
+12-11 18:57:31.446 I/Morgana (15075): Mic: RMS prom -55.7 dBFS, máx -50.7 dBFS, pico -41.0 dBFS
+12-11 18:57:31.448 I/Morgana (15075): Mic: audio 260.00 s en 260.07 s de reloj, atraso mín 70 ms, máx 93 ms, pendiente HW máx 24 de 200 ms
+12-11 18:57:36.449 I/Morgana (15075): Mic: RMS prom -60.2 dBFS, máx -54.9 dBFS, pico -41.8 dBFS
+12-11 18:57:36.450 I/Morgana (15075): Mic: audio 265.00 s en 265.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:57:38.802 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 159 ms
+12-11 18:57:41.444 I/Morgana (15075): Mic: RMS prom -60.4 dBFS, máx -53.4 dBFS, pico -41.2 dBFS
+12-11 18:57:41.445 I/Morgana (15075): Mic: audio 270.00 s en 270.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:57:46.448 I/Morgana (15075): Mic: RMS prom -58.2 dBFS, máx -51.3 dBFS, pico -39.6 dBFS
+12-11 18:57:46.450 I/Morgana (15075): Mic: audio 275.00 s en 275.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:57:48.801 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 136 ms
+12-11 18:57:51.448 I/Morgana (15075): Mic: RMS prom -57.5 dBFS, máx -51.2 dBFS, pico -40.8 dBFS
+12-11 18:57:51.451 I/Morgana (15075): Mic: audio 280.00 s en 280.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:57:56.448 I/Morgana (15075): Mic: RMS prom -57.4 dBFS, máx -53.1 dBFS, pico -40.7 dBFS
+12-11 18:57:56.450 I/Morgana (15075): Mic: audio 285.00 s en 285.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:57:58.752 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 163 ms
+12-11 18:58:01.448 I/Morgana (15075): Mic: RMS prom -56.1 dBFS, máx -50.9 dBFS, pico -40.6 dBFS
+12-11 18:58:01.450 I/Morgana (15075): Mic: audio 290.00 s en 290.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:06.449 I/Morgana (15075): Mic: RMS prom -53.9 dBFS, máx -46.3 dBFS, pico -39.9 dBFS
+12-11 18:58:06.450 I/Morgana (15075): Mic: audio 295.00 s en 295.08 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:08.857 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 148 ms
+12-11 18:58:11.448 I/Morgana (15075): Mic: RMS prom -60.4 dBFS, máx -54.3 dBFS, pico -44.8 dBFS
+12-11 18:58:11.451 I/Morgana (15075): Mic: audio 300.00 s en 300.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:16.448 I/Morgana (15075): Mic: RMS prom -59.3 dBFS, máx -54.1 dBFS, pico -41.7 dBFS
+12-11 18:58:16.449 I/Morgana (15075): Mic: audio 305.00 s en 305.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:18.799 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 151 ms
+12-11 18:58:21.448 I/Morgana (15075): Mic: RMS prom -59.6 dBFS, máx -53.8 dBFS, pico -42.3 dBFS
+12-11 18:58:21.449 I/Morgana (15075): Mic: audio 310.00 s en 310.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:26.448 I/Morgana (15075): Mic: RMS prom -57.5 dBFS, máx -52.4 dBFS, pico -43.3 dBFS
+12-11 18:58:26.449 I/Morgana (15075): Mic: audio 315.00 s en 315.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:28.752 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 156 ms
+12-11 18:58:31.449 I/Morgana (15075): Mic: RMS prom -56.5 dBFS, máx -45.9 dBFS, pico -34.5 dBFS
+12-11 18:58:31.450 I/Morgana (15075): Mic: audio 320.00 s en 320.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:36.448 I/Morgana (15075): Mic: RMS prom -61.8 dBFS, máx -56.0 dBFS, pico -45.5 dBFS
+12-11 18:58:36.449 I/Morgana (15075): Mic: audio 325.00 s en 325.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:38.792 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 168 ms
+12-11 18:58:41.449 I/Morgana (15075): Mic: RMS prom -65.5 dBFS, máx -59.6 dBFS, pico -46.4 dBFS
+12-11 18:58:41.450 I/Morgana (15075): Mic: audio 330.00 s en 330.08 s de reloj, atraso mín 71 ms, máx 92 ms, pendiente HW máx 22 de 200 ms
+12-11 18:58:46.450 I/Morgana (15075): Mic: RMS prom -64.0 dBFS, máx -59.3 dBFS, pico -48.4 dBFS
+12-11 18:58:46.451 I/Morgana (15075): Mic: audio 335.00 s en 335.08 s de reloj, atraso mín 70 ms, máx 78 ms, pendiente HW máx 8 de 200 ms
+12-11 18:58:48.791 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 140 ms
+12-11 18:58:51.448 I/Morgana (15075): Mic: RMS prom -57.6 dBFS, máx -50.4 dBFS, pico -41.4 dBFS
+12-11 18:58:51.449 I/Morgana (15075): Mic: audio 340.00 s en 340.07 s de reloj, atraso mín 71 ms, máx 76 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:56.448 I/Morgana (15075): Mic: RMS prom -57.7 dBFS, máx -50.8 dBFS, pico -40.9 dBFS
+12-11 18:58:56.449 I/Morgana (15075): Mic: audio 345.00 s en 345.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-11 18:58:58.793 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 150 ms
+12-11 18:59:00.621 I/Morgana (15075): Mic (parcial, 41 bloques): RMS prom -57.4 dBFS, máx -51.5 dBFS, pico -39.6 dBFS
+12-11 18:59:00.621 I/Morgana (15075): Mic (parcial, 41 bloques): audio 349.10 s en 349.17 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-11 18:59:02.937 I/Morgana (15075): TTS y modelo liberados en 1699 ms (TTS 1 ms)
+12-11 18:59:03.750 I/Morgana (15075): Modelo de Vosk copiado/verificado en 4 ms
+12-11 18:59:04.876 I/Morgana (15075): TTS inicializado en 1158 ms
+12-11 18:59:05.110 I/Morgana (15075): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:59:05.926 I/Morgana (15075): Modelo de Vosk cargado en 2176 ms
+12-11 18:59:10.603 I/Morgana (15075): TTS empezó a hablar a 5492 ms de pedirlo
+12-11 18:59:11.332 I/Morgana (15075): TTS calentado en 6221 ms
+12-11 18:59:11.332 I/Morgana (15075): TTS y modelo preparados en 7614 ms
+12-11 18:59:11.662 I/Morgana (15075): TTS empezó a hablar a 279 ms de pedirlo
+12-11 18:59:19.355 I/Morgana (15075): Micrófono abierto en 53 ms
+12-11 18:59:24.432 I/Morgana (15075): Mic: RMS prom -54.6 dBFS, máx -45.0 dBFS, pico -23.8 dBFS
+12-11 18:59:24.433 I/Morgana (15075): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 74 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-11 18:59:29.435 I/Morgana (15075): Mic: RMS prom -52.7 dBFS, máx -44.4 dBFS, pico -22.1 dBFS
+12-11 18:59:29.437 I/Morgana (15075): Mic: audio 10.00 s en 10.08 s de reloj, atraso mín 75 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-11 18:59:29.492 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 191 ms
+12-11 18:59:34.435 I/Morgana (15075): Mic: RMS prom -62.6 dBFS, máx -52.3 dBFS, pico -32.1 dBFS
+12-11 18:59:34.436 I/Morgana (15075): Mic: audio 15.00 s en 15.08 s de reloj, atraso mín 75 ms, máx 79 ms, pendiente HW máx 5 de 200 ms
+12-11 18:59:39.435 I/Morgana (15075): Mic: RMS prom -59.5 dBFS, máx -53.7 dBFS, pico -42.4 dBFS
+12-11 18:59:39.436 I/Morgana (15075): Mic: audio 20.00 s en 20.08 s de reloj, atraso mín 75 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-11 18:59:39.440 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 191 ms
+12-11 18:59:44.431 I/Morgana (15075): Mic: RMS prom -58.3 dBFS, máx -50.6 dBFS, pico -42.5 dBFS
+12-11 18:59:44.432 I/Morgana (15075): Mic: audio 25.00 s en 25.08 s de reloj, atraso mín 75 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-11 18:59:49.435 I/Morgana (15075): Mic: RMS prom -60.0 dBFS, máx -53.0 dBFS, pico -42.5 dBFS
+12-11 18:59:49.436 I/Morgana (15075): Mic: audio 30.00 s en 30.08 s de reloj, atraso mín 75 ms, máx 80 ms, pendiente HW máx 6 de 200 ms
+12-11 18:59:49.575 I/Morgana (15075): Vosk: bloque prom 30 ms, máx 179 ms
+12-11 18:59:54.436 I/Morgana (15075): Mic: RMS prom -61.8 dBFS, máx -53.7 dBFS, pico -44.2 dBFS
+12-11 18:59:54.437 I/Morgana (15075): Mic: audio 35.00 s en 35.08 s de reloj, atraso mín 75 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-11 18:59:59.435 I/Morgana (15075): Mic: RMS prom -60.4 dBFS, máx -49.6 dBFS, pico -39.6 dBFS
+12-11 18:59:59.437 I/Morgana (15075): Mic: audio 40.00 s en 40.08 s de reloj, atraso mín 75 ms, máx 83 ms, pendiente HW máx 10 de 200 ms
+12-11 18:59:59.501 I/Morgana (15075): Vosk: bloque prom 29 ms, máx 135 ms
+12-11 19:00:04.435 I/Morgana (15075): Mic: RMS prom -58.7 dBFS, máx -53.3 dBFS, pico -41.9 dBFS
+12-11 19:00:04.437 I/Morgana (15075): Mic: audio 45.00 s en 45.08 s de reloj, atraso mín 75 ms, máx 79 ms, pendiente HW máx 5 de 200 ms
+12-11 19:00:09.435 I/Morgana (15075): Mic: RMS prom -59.4 dBFS, máx -50.9 dBFS, pico -41.8 dBFS
+12-11 19:00:09.436 I/Morgana (15075): Mic: audio 50.00 s en 50.08 s de reloj, atraso mín 75 ms, máx 96 ms, pendiente HW máx 22 de 200 ms
+12-11 19:00:09.440 I/Morgana (15075): Vosk: bloque prom 28 ms, máx 164 ms
+12-11 19:00:14.434 I/Morgana (15075): Mic: RMS prom -58.5 dBFS, máx -52.0 dBFS, pico -41.2 dBFS
+12-11 19:00:14.436 I/Morgana (15075): Mic: audio 55.00 s en 55.08 s de reloj, atraso mín 75 ms, máx 80 ms, pendiente HW máx 6 de 200 ms
+12-11 19:00:15.203 I/Morgana (15075): Mic (parcial, 7 bloques): RMS prom -56.2 dBFS, máx -54.6 dBFS, pico -44.9 dBFS
+12-11 19:00:15.204 I/Morgana (15075): Mic (parcial, 7 bloques): audio 55.70 s en 55.78 s de reloj, atraso mín 74 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-11 19:00:17.105 I/Morgana (15075): TTS y modelo liberados en 1407 ms (TTS 1 ms)
+12-11 19:00:24.378 I/Morgana (15075): Modelo de Vosk copiado/verificado en 4 ms
+12-11 19:00:25.374 I/Morgana (15075): TTS inicializado en 1026 ms
+12-11 19:00:25.554 I/Morgana (15075): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 19:00:26.489 I/Morgana (15075): Modelo de Vosk cargado en 2111 ms
+12-11 19:00:31.117 I/Morgana (15075): TTS empezó a hablar a 5562 ms de pedirlo
+12-11 19:00:31.880 I/Morgana (15075): TTS calentado en 6326 ms
+12-11 19:00:31.881 I/Morgana (15075): TTS y modelo preparados en 7534 ms
+12-11 19:00:47.919 I/Morgana (15075): TTS empezó a hablar a 267 ms de pedirlo
+12-11 19:00:50.274 I/Morgana (15075): Saludo terminado a 2637 ms del arranque
+12-11 19:00:50.314 I/Morgana (15075): Micrófono abierto en 25 ms
+12-11 19:00:55.163 I/Morgana (15075): Mic (parcial, 47 bloques): RMS prom -64.0 dBFS, máx -60.6 dBFS, pico -49.1 dBFS
+12-11 19:00:55.164 I/Morgana (15075): Mic (parcial, 47 bloques): audio 4.70 s en 4.77 s de reloj, atraso mín 73 ms, máx 80 ms, pendiente HW máx 7 de 200 ms
+12-11 19:00:56.827 I/Morgana (15075): TTS y modelo liberados en 1221 ms (TTS 1 ms)
+12-11 19:22:43.813 I/Morgana (15075): Modelo de Vosk copiado/verificado en 5 ms
+12-11 19:22:44.795 I/Morgana (15075): TTS inicializado en 1018 ms
+12-11 19:22:44.979 I/Morgana (15075): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 19:22:45.943 I/Morgana (15075): Modelo de Vosk cargado en 2130 ms
+12-11 19:22:50.431 I/Morgana (15075): TTS empezó a hablar a 5451 ms de pedirlo
+12-11 19:22:51.187 I/Morgana (15075): TTS calentado en 6208 ms
+12-11 19:22:51.188 I/Morgana (15075): TTS y modelo preparados en 7412 ms
+12-11 19:23:02.344 I/Morgana (15075): TTS empezó a hablar a 297 ms de pedirlo
+12-11 19:23:05.145 I/Morgana (15075): TTS y modelo liberados en 1187 ms (TTS 2 ms)
+12-11 19:58:14.487 I/Morgana (20996): Modelo de Vosk copiado/verificado en 6 ms
+12-11 19:58:15.501 I/Morgana (20996): TTS inicializado en 1040 ms
+12-11 19:58:15.699 I/Morgana (20996): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 19:58:16.543 I/Morgana (20996): Modelo de Vosk cargado en 2056 ms
+12-11 19:58:21.152 I/Morgana (20996): TTS empezó a hablar a 5450 ms de pedirlo
+12-11 19:58:21.883 I/Morgana (20996): TTS calentado en 6183 ms
+12-11 19:58:21.884 I/Morgana (20996): TTS y modelo preparados en 7425 ms
+12-11 19:58:22.192 I/Morgana (20996): TTS y modelo liberados en 305 ms (TTS 3 ms)
+12-11 20:31:04.908 I/Morgana (23693): Modelo de Vosk copiado/verificado en 11 ms
+12-11 20:31:07.008 I/Morgana (23693): TTS inicializado en 2145 ms
+12-11 20:31:07.186 I/Morgana (23693): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 20:31:07.456 I/Morgana (23693): Modelo de Vosk cargado en 2547 ms
+12-11 20:31:15.029 I/Morgana (23693): TTS empezó a hablar a 7840 ms de pedirlo
+12-11 20:31:15.812 I/Morgana (23693): TTS calentado en 8626 ms
+12-11 20:31:15.813 I/Morgana (23693): TTS y modelo preparados en 10955 ms
+12-11 20:31:16.189 I/Morgana (23693): TTS empezó a hablar a 307 ms de pedirlo
+12-11 20:31:18.499 I/Morgana (23693): Saludo terminado a 2648 ms del arranque
+12-11 20:31:18.605 I/Morgana (23693): Micrófono abierto en 32 ms
+12-11 20:31:23.688 I/Morgana (23693): Mic: RMS prom -60.6 dBFS, máx -53.3 dBFS, pico -40.1 dBFS
+12-11 20:31:23.691 I/Morgana (23693): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 78 ms, máx 84 ms, pendiente HW máx 5 de 200 ms
+12-11 20:31:28.689 I/Morgana (23693): Mic: RMS prom -65.3 dBFS, máx -64.1 dBFS, pico -52.7 dBFS
+12-11 20:31:28.690 I/Morgana (23693): Mic: audio 10.00 s en 10.08 s de reloj, atraso mín 78 ms, máx 83 ms, pendiente HW máx 5 de 200 ms
+12-11 20:31:28.739 I/Morgana (23693): Vosk: bloque prom 32 ms, máx 313 ms
+12-11 20:31:33.688 I/Morgana (23693): Mic: RMS prom -65.2 dBFS, máx -63.3 dBFS, pico -48.7 dBFS
+12-11 20:31:33.690 I/Morgana (23693): Mic: audio 15.00 s en 15.08 s de reloj, atraso mín 79 ms, máx 84 ms, pendiente HW máx 6 de 200 ms
+12-11 20:31:38.685 I/Morgana (23693): Mic: RMS prom -61.9 dBFS, máx -50.2 dBFS, pico -39.6 dBFS
+12-11 20:31:38.686 I/Morgana (23693): Mic: audio 20.00 s en 20.08 s de reloj, atraso mín 79 ms, máx 83 ms, pendiente HW máx 5 de 200 ms
+12-11 20:31:38.737 I/Morgana (23693): Vosk: bloque prom 28 ms, máx 147 ms
+12-11 20:31:42.683 I/Morgana (23693): Mic (parcial, 39 bloques): RMS prom -62.8 dBFS, máx -57.4 dBFS, pico -40.2 dBFS
+12-11 20:31:42.683 I/Morgana (23693): Mic (parcial, 39 bloques): audio 23.90 s en 23.98 s de reloj, atraso mín 78 ms, máx 83 ms, pendiente HW máx 5 de 200 ms
+12-11 20:31:44.254 I/Morgana (23693): TTS y modelo liberados en 1091 ms (TTS 13 ms)
+12-11 20:32:24.642 I/Morgana (24443): Modelo de Vosk copiado/verificado en 4 ms
+12-11 20:32:25.544 I/Morgana (24443): TTS inicializado en 928 ms
+12-11 20:32:25.725 I/Morgana (24443): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 20:32:26.671 I/Morgana (24443): Modelo de Vosk cargado en 2028 ms
+12-11 20:32:31.130 I/Morgana (24443): TTS empezó a hablar a 5402 ms de pedirlo
+12-11 20:32:31.863 I/Morgana (24443): TTS calentado en 6137 ms
+12-11 20:32:31.865 I/Morgana (24443): TTS y modelo preparados en 7251 ms
+12-11 20:32:47.362 I/Morgana (24443): TTS empezó a hablar a 228 ms de pedirlo
+12-11 20:32:49.705 I/Morgana (24443): Saludo terminado a 2591 ms del arranque
+12-11 20:32:49.744 I/Morgana (24443): Micrófono abierto en 19 ms
+12-11 20:32:54.817 I/Morgana (24443): Mic: RMS prom -56.3 dBFS, máx -46.9 dBFS, pico -25.0 dBFS
+12-11 20:32:54.819 I/Morgana (24443): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 67 ms, máx 72 ms, pendiente HW máx 4 de 200 ms
+12-11 20:32:59.815 I/Morgana (24443): Mic: RMS prom -66.5 dBFS, máx -62.7 dBFS, pico -39.7 dBFS
+12-11 20:32:59.816 I/Morgana (24443): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 68 ms, máx 73 ms, pendiente HW máx 5 de 200 ms
+12-11 20:32:59.858 I/Morgana (24443): Vosk: bloque prom 30 ms, máx 252 ms

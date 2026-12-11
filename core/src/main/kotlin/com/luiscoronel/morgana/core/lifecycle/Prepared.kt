@@ -7,6 +7,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlin.coroutines.CoroutineContext
+import kotlin.coroutines.EmptyCoroutineContext
 
 /**
  * Recurso caro de crear (p. ej. TTS y modelo de la palabra clave) que se prepara por adelantado y lo
@@ -17,13 +19,15 @@ import kotlinx.coroutines.launch
  *   servicio con [reserveForService] antes de arrancarlo, así nunca queda sin dueño en el medio.
  *
  * La creación no se cancela: si al terminar ya nadie lo usa, se cierra ahí (así no queda memoria
- * nativa sin cerrar si se cierra la pantalla en medio de la preparación).
+ * nativa sin cerrar si se cierra la pantalla en medio de la preparación). El cierre corre aparte, en
+ * [closeContext] (p. ej. fuera del hilo principal): el estado pasa a [State.Idle] enseguida.
  *
  * No es thread-safe: todas las llamadas tienen que venir del mismo hilo (el principal), igual que
  * la coroutine de [scope].
  */
 class Prepared<T : AutoCloseable>(
     private val scope: CoroutineScope,
+    private val closeContext: CoroutineContext = EmptyCoroutineContext,
     private val create: suspend () -> T,
 ) {
     sealed interface State {
@@ -75,8 +79,8 @@ class Prepared<T : AutoCloseable>(
                 value = created
                 mutableState.value = State.Ready
             } else {
-                created.close()
                 mutableState.value = State.Idle
+                closeLater(created)
             }
         }
     }
@@ -120,8 +124,13 @@ class Prepared<T : AutoCloseable>(
     private fun releaseIfUnused() {
         // Si se está preparando, se decide al terminar la creación.
         if (inUse() || mutableState.value != State.Ready) return
-        value?.close()
+        val resource = value ?: return
         value = null
         mutableState.value = State.Idle
+        closeLater(resource)
+    }
+
+    private fun closeLater(resource: T) {
+        scope.launch(closeContext) { resource.close() }
     }
 }

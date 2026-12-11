@@ -120,3 +120,94 @@ Observaciones:
 - Cerrar con la pantalla cerrada (22:00:15): `TTS y modelo liberados` a las 22:00:17.113, 1,47 s después de `Servicio destruido` (en el 2a, el cierre completo del pipeline tardaba 40–146 ms). Queda en Pendientes.
 - Pausa con el micrófono abierto: micrófono liberado en 68–165 ms.
 - El usuario probó la lista completa (atrás sin activar, inicio, atrás justo después de Activar, pausa y cierre durante el saludo) y anduvo bien, pero el log no alcanza para separar cada caso: no hay una pausa durante el saludo ni una liberación por atrás sin activar distinguibles. Esos casos y el Samsung se vuelven a probar en el 2b-3, que cambia la activación.
+
+## 2b-3 (parte 2 del 1.2b.2b), activación automática y botón "Apagar" (2026-12-11)
+
+Cambios: al terminar la preparación, con los permisos concedidos y la pantalla visible, Morgana se activa sola (`shouldAutoActivate` en `:core`, 5 tests); sin botón Activar, con "Apagar" (detiene, libera y cierra la pantalla); Cerrar en la notificación también cierra la pantalla. Saludo "… Te escucho." sin bip después; el micrófono se abre al terminar de hablar. La liberación de la voz y el modelo corre fuera del hilo principal. Preparación en paralelo, medida contra en secuencia. 62 tests sin fallos; lint sin avisos nuevos.
+
+Qué se probó en cada teléfono:
+
+| Prueba | Motorola G22 (Android 12) | Samsung A34 (Android 16) |
+|---|---|---|
+| Paralelo contra secuencia | sí | no |
+| Apertura en frío | sí | sí |
+| Reabrir con Morgana activa | sí | no |
+| Inicio durante la preparación | sí | sí |
+| Atrás durante la preparación | sí (igual que inicio) | no |
+| Apagar con Morgana activa | sí | sí |
+| Apagar durante el saludo | sí | no |
+| Apagar durante la preparación | sí | no |
+| Cerrar desde la notificación con la app abierta | sí | sí |
+| Pausar después del saludo | sí | no |
+| Pausar durante el saludo | sí | sí |
+| Primera vez sin permisos | sí (micrófono) | sí (micrófono y notificaciones) |
+| Permisos denegados | sí | no |
+
+Todas las pruebas hechas dieron bien.
+
+### Preparación en paralelo contra en secuencia (2026-12-11)
+
+Release (R8, firmado con la clave de debug) en el Motorola G22, con dos APK que solo difieren en la forma de preparar: en paralelo (TTS con su calentamiento y modelo a la vez, como en el 2b-2) y en secuencia (primero el modelo, después el TTS y su calentamiento). Tres aperturas en frío con cada uno, con `am force-stop` entre apertura y apertura (autorizado para esta prueba); en cada una el usuario solo abrió la app y esperó el saludo. Logs: `docs/logs/2026-12-11-2b3-preparacion-paralelo-motorola.log` y `docs/logs/2026-12-11-2b3-preparacion-secuencia-motorola.log`.
+
+| | Paralelo 1 (17:58) | Paralelo 2 (17:59) | Paralelo 3 (18:01) | Secuencia 1 (18:02) | Secuencia 2 (18:03) | Secuencia 3 (18:04) |
+|---|---|---|---|---|---|---|
+| Modelo de Vosk cargado | 2569 ms | 2009 ms | 2011 ms | 1962 ms | 1927 ms | 1938 ms |
+| TTS inicializado | 2218 ms | 940 ms | 909 ms | 824 ms | 795 ms | 795 ms |
+| Frase de calentamiento: empieza a sonar | 8051 ms | 5313 ms | 5330 ms | 5354 ms | 5283 ms | 5257 ms |
+| TTS calentado | 8936 ms | 6043 ms | 6060 ms | 6071 ms | 6013 ms | 5986 ms |
+| **TTS y modelo preparados** | **11 333 ms** | **7185 ms** | **7158 ms** | **9052 ms** | **8926 ms** | **8909 ms** |
+| Saludo: de START a que empieza a hablar | 302 ms | 272 ms | 278 ms | 277 ms | 281 ms | 266 ms |
+| Saludo terminado, desde START | 2631 ms | 2617 ms | 2599 ms | 2596 ms | 2630 ms | 2603 ms |
+| Micrófono abierto, después del saludo | 116 ms | 87 ms | 105 ms | 64 ms | 69 ms | 81 ms |
+
+En secuencia, el TTS y el calentamiento se miden desde que termina el modelo.
+
+Observaciones:
+- **En paralelo termina antes:** ~7,2 s contra ~8,9 s. Queda en paralelo y se saca el camino en secuencia.
+- La frase de calentamiento tarda ~5,3 s en empezar a sonar aunque no compita con nada (en secuencia corre sola). La competencia por la CPU no explica la espera: la explica la primera frase del TTS. En paralelo la carga del modelo (~2 s) queda tapada; en secuencia se suma.
+- La apertura Paralelo 1 (11,3 s, TTS inicializado en 2218 ms) es la única lenta, y fue la primera del día. Secuencia 1, también recién instalado, no tuvo ese salto. Probablemente el motor de TTS de Google estaba frío; no se comprobó.
+- Lo que pasa después es igual en las seis: sin bip después del saludo, micrófono abierto en 27–47 ms y sin desbordes (Paralelo 1: atraso 101–106 ms, pendiente HW máx 24 de 200 ms).
+
+### Pruebas a mano en el Motorola (2026-12-11)
+
+Release con la preparación en paralelo, instalado a las 18:16. Log de Morgana (nivel Info): `docs/logs/2026-12-11-2b3-pruebas-motorola.log`. Los eventos del servicio (`onStartCommand`, `Servicio destruido`, en Debug) y del sistema (cambios de foco, `moveTaskToBack`, diálogo de permisos, procesos terminados) se leyeron del logcat completo durante las pruebas; no quedaron guardados porque el Motorola se desconectó antes de copiarlos.
+
+| Prueba | Hora | Resultado |
+|---|---|---|
+| Apertura en frío | 18:36:57 | Bien. Preparación 11 268 ms; se activó sola; saludo a 301 ms del START, terminado a 2634 ms, sin bip; micrófono abierto ~105 ms después. "Morgana": bip a 318 ms, TTS a 13 ms, respuesta terminada a 1034 ms. |
+| Reabrir con Morgana activa | 18:39:30–18:39:50 | Bien. Inicio a las 18:39:41 (el servicio siguió); al volver, la misma pantalla sin "Preparando la voz…" ni saludo. |
+| Apagar con Morgana activa | 18:37:15, 18:38:53, 18:48:36, 19:00:15, 19:00:54 | Bien. Servicio detenido, notificación y pantalla cerradas; micrófono liberado en ~0,1–0,2 s. |
+| Inicio durante la preparación | 18:48:54–18:49:24 | Bien. La preparación terminó en segundo plano (18:49:01) sin arrancar el servicio; al volver se activó enseguida (saludo a 261 ms). |
+| Cerrar desde la notificación con la app abierta | 18:50:17 | Bien. Servicio detenido y pantalla cerrada (al subir la notificación apareció el inicio); la apertura siguiente volvió a preparar. |
+| Pausar después del saludo | 18:52:59 | Bien. Al reanudar (18:53:11) no saludó y el micrófono se abrió en 37 ms. |
+| Pausar durante el saludo | 18:59:13 | Bien. Pausa a 1,8 s de empezar el saludo (sin `Saludo terminado`); al reanudar (18:59:19) no saludó y el micrófono se abrió en 53 ms. |
+| Atrás durante la preparación | 19:00:27, 19:22:45 | Igual que inicio: `moveTaskToBack`, la pantalla no se cierra y la voz y el modelo no se liberan; no se activa en segundo plano y al volver se activa enseguida. Comportamiento de Android 12+, aceptado (ver Decisiones, 2026-12-11). |
+| Apagar durante el saludo | 19:23:03 | Bien. Cortó el saludo, detuvo el servicio, cerró la pantalla y liberó en 1187 ms. |
+| Apagar durante la preparación | 19:58:16 | Bien. Pantalla cerrada sin arrancar el servicio; al terminar la preparación (19:58:21) se liberaron la voz y el modelo (305 ms). Sin notificación ni saludo. |
+| Primera vez sin permisos | 20:31:04 | Bien. El pedido del micrófono apareció mientras preparaba; concedido "Mientras la app está en uso" (20:31:08); se activó al terminar la preparación (20:31:15, 10 955 ms). |
+| Permisos denegados | 20:32:24 | Bien. Con "No permitir" (20:32:42) no se activó aunque la preparación había terminado; "Dar permisos" volvió a mostrar el diálogo y al conceder (20:32:47) se activó al instante (saludo a 228 ms). |
+
+Observaciones:
+- Liberación de la voz y el modelo, ya fuera del hilo principal: 1079–1702 ms con Morgana activa (TTS 1–13 ms: casi todo es cerrar Vosk); 305 ms cuando el modelo no llegó a usarse.
+- La preparación tardó ~11 s (TTS inicializado en ~2,1 s) en las tres aperturas que siguieron a un rato largo sin usar el TTS (17:58, 18:36 y 20:31) y ~7,2–7,6 s en las demás. Queda para el 1.3 (ver Pendientes).
+- Después de Apagar, a veces Android termina el proceso a los pocos segundos (18:38:56, "remove task"); la apertura siguiente arranca de cero. Es lo esperado.
+- El Samsung se probó después (sección siguiente).
+
+### Pruebas a mano en el Samsung (2026-12-11)
+
+Mismo release que en el Motorola, instalado a las 20:41. Log filtrado (Morgana en Info y Debug, inicios de la app, foco de ventanas, permisos y procesos): `docs/logs/2026-12-11-2b3-pruebas-samsung.log`.
+
+| Prueba | Hora | Resultado |
+|---|---|---|
+| Apertura en frío | 20:42:21 | Bien. Preparación 4022 ms (TTS 1199 ms, modelo 1026 ms, frase de calentamiento empieza a sonar a 1766 ms); se activó sola; saludo a 71 ms del START, terminado a 2477 ms, sin bip; micrófono abierto ~105 ms después. "Morgana": bip terminado a 435 ms, TTS a 7 ms, respuesta terminada a 1131 ms. Sin desbordes (atraso 132–155 ms, pendiente HW máx 22 de 200 ms). |
+| Apagar con Morgana activa | 20:43:06 | Bien. Servicio detenido, notificación y pantalla cerradas; liberación en 115 ms. |
+| Inicio durante la preparación | 20:43:21–20:43:43 | Bien. Salió al inicio a 1,2 s de abrir; la preparación terminó en segundo plano (3064 ms) sin arrancar el servicio; al volver se activó al instante (saludo a 229 ms). |
+| Cerrar desde la notificación con la app abierta | 20:44:24 | Bien. Servicio detenido, liberación en 122 ms; al subir la notificación apareció el inicio. |
+| Pausar durante el saludo | 20:45:05 | Bien. Pausa a 1,8 s de empezar el saludo (sin `Saludo terminado`); al reanudar (20:45:11) no saludó y el micrófono se abrió en 17 ms. |
+| Primera vez sin permisos | 20:47:29 | Bien. Pedido de micrófono y notificaciones mientras preparaba; la preparación terminó (4007 ms) antes de conceder las notificaciones y esperó; al concederlas (20:47:34.9) se activó al instante (saludo a 79 ms). |
+
+Observaciones:
+- En el Samsung la preparación tarda 3,1–4,0 s (Motorola ~7,2 s) y la liberación 115–122 ms (Motorola 1,1–1,7 s).
+- Sin `ForegroundServiceStartNotAllowedException` ni errores de permisos en Android 16.
+- Hoy Morgana exige micrófono y notificaciones para activarse. Si se rechazan las notificaciones (Android 13+), no se activa. No se probó: se decide en el onboarding (R10, ver Pendientes).
+- Beep terminado a 435 ms de la detección (Motorola 2a: 302–399 ms): queda para el 2c.

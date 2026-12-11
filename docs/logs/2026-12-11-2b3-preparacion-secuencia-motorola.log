@@ -1,0 +1,33 @@
+--------- beginning of main
+12-11 18:02:06.320 I/Morgana ( 9315): Modelo de Vosk copiado/verificado en 5 ms
+12-11 18:02:08.283 I/Morgana ( 9315): Modelo de Vosk cargado en 1962 ms
+12-11 18:02:09.112 I/Morgana ( 9315): TTS inicializado en 824 ms
+12-11 18:02:09.289 I/Morgana ( 9315): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:02:14.645 I/Morgana ( 9315): TTS empezó a hablar a 5354 ms de pedirlo
+12-11 18:02:15.361 I/Morgana ( 9315): TTS calentado en 6071 ms
+12-11 18:02:15.361 I/Morgana ( 9315): TTS y modelo preparados en 9052 ms (en secuencia; modelo 1977 ms)
+12-11 18:02:15.695 I/Morgana ( 9315): TTS empezó a hablar a 277 ms de pedirlo
+12-11 18:02:17.986 I/Morgana ( 9315): Saludo terminado a 2596 ms del arranque
+12-11 18:02:18.050 I/Morgana ( 9315): Micrófono abierto en 27 ms
+12-11 18:03:29.364 I/Morgana ( 9990): Modelo de Vosk copiado/verificado en 6 ms
+12-11 18:03:31.292 I/Morgana ( 9990): Modelo de Vosk cargado en 1927 ms
+12-11 18:03:32.092 I/Morgana ( 9990): TTS inicializado en 795 ms
+12-11 18:03:32.265 I/Morgana ( 9990): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:03:37.550 I/Morgana ( 9990): TTS empezó a hablar a 5283 ms de pedirlo
+12-11 18:03:38.279 I/Morgana ( 9990): TTS calentado en 6013 ms
+12-11 18:03:38.279 I/Morgana ( 9990): TTS y modelo preparados en 8926 ms (en secuencia; modelo 1943 ms)
+12-11 18:03:38.628 I/Morgana ( 9990): TTS empezó a hablar a 281 ms de pedirlo
+12-11 18:03:40.949 I/Morgana ( 9990): Saludo terminado a 2630 ms del arranque
+12-11 18:03:41.018 I/Morgana ( 9990): Micrófono abierto en 27 ms
+12-11 18:04:45.566 I/Morgana (10777): Modelo de Vosk copiado/verificado en 4 ms
+12-11 18:04:47.505 I/Morgana (10777): Modelo de Vosk cargado en 1938 ms
+12-11 18:04:48.304 I/Morgana (10777): TTS inicializado en 795 ms
+12-11 18:04:48.477 I/Morgana (10777): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 18:04:53.736 I/Morgana (10777): TTS empezó a hablar a 5257 ms de pedirlo
+12-11 18:04:54.464 I/Morgana (10777): TTS calentado en 5986 ms
+12-11 18:04:54.464 I/Morgana (10777): TTS y modelo preparados en 8909 ms (en secuencia; modelo 1953 ms)
+12-11 18:04:54.800 I/Morgana (10777): TTS empezó a hablar a 266 ms de pedirlo
+12-11 18:04:57.105 I/Morgana (10777): Saludo terminado a 2603 ms del arranque
+12-11 18:04:57.186 I/Morgana (10777): Micrófono abierto en 41 ms
+12-11 18:05:02.259 I/Morgana (10777): Mic: RMS prom -60.7 dBFS, máx -54.4 dBFS, pico -32.0 dBFS
+12-11 18:05:02.260 I/Morgana (10777): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms

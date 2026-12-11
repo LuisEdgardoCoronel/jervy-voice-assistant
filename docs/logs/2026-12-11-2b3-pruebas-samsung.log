@@ -1,0 +1,165 @@
+12-11 20:42:05.548 D/WindowManager( 2006): Changing focus from Window{c279217 u0 NotificationShade} to Window{fb477db u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity} displayId=0
+12-11 20:42:21.268 I/ActivityTaskManager( 2006): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=com.luiscoronel.morgana/.MainActivity bnds=[839,1509][1039,1778]}
+12-11 20:42:21.540 I/Morgana (14857): Modelo de Vosk copiado/verificado en 7 ms
+12-11 20:42:21.690 D/WindowManager( 2006): Changing focus from null to Window{dd96d17 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} displayId=0
+12-11 20:42:22.523 I/Morgana (14857): TTS inicializado en 1199 ms
+12-11 20:42:22.567 I/Morgana (14857): Modelo de Vosk cargado en 1026 ms
+12-11 20:42:22.673 I/Morgana (14857): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 20:42:24.441 I/Morgana (14857): TTS empezó a hablar a 1766 ms de pedirlo
+12-11 20:42:25.345 I/Morgana (14857): TTS calentado en 2671 ms
+12-11 20:42:25.345 I/Morgana (14857): TTS y modelo preparados en 4022 ms
+12-11 20:42:25.352 D/Morgana (14857): onStartCommand action=com.luiscoronel.morgana.action.START
+12-11 20:42:25.362 D/Morgana (14857): Servicio en primer plano
+12-11 20:42:25.455 I/Morgana (14857): TTS empezó a hablar a 71 ms de pedirlo
+12-11 20:42:27.839 I/Morgana (14857): Saludo terminado a 2477 ms del arranque
+12-11 20:42:27.945 I/Morgana (14857): Micrófono abierto en 19 ms
+12-11 20:42:32.592 I/Morgana (14857): Mic (parcial, 44 bloques): RMS prom -43.7 dBFS, máx -34.5 dBFS, pico -11.4 dBFS
+12-11 20:42:32.592 I/Morgana (14857): Mic (parcial, 44 bloques): audio 4.40 s en 4.54 s de reloj, atraso mín 135 ms, máx 140 ms, pendiente HW máx 4 de 200 ms
+12-11 20:42:32.592 D/Morgana (14857): Micrófono liberado
+12-11 20:42:32.594 I/Morgana (14857): Palabra clave detectada: morgana
+12-11 20:42:32.841 I/Morgana (14857): Beep terminado a 435 ms de la detección
+12-11 20:42:32.850 I/Morgana (14857): TTS empezó a hablar a 7 ms de pedirlo
+12-11 20:42:33.537 I/Morgana (14857): Respuesta terminada a 1131 ms de la detección
+12-11 20:42:33.594 I/Morgana (14857): Micrófono abierto en 17 ms
+12-11 20:42:38.729 I/Morgana (14857): Mic: RMS prom -50.4 dBFS, máx -38.9 dBFS, pico -16.2 dBFS
+12-11 20:42:38.730 I/Morgana (14857): Mic: audio 5.00 s en 5.14 s de reloj, atraso mín 132 ms, máx 155 ms, pendiente HW máx 22 de 200 ms
+12-11 20:42:39.452 I/Morgana (14857): Vosk: bloque prom 10 ms, máx 64 ms
+12-11 20:42:43.730 I/Morgana (14857): Mic: RMS prom -54.9 dBFS, máx -49.2 dBFS, pico -31.6 dBFS
+12-11 20:42:43.730 I/Morgana (14857): Mic: audio 10.00 s en 10.14 s de reloj, atraso mín 132 ms, máx 138 ms, pendiente HW máx 4 de 200 ms
+12-11 20:42:48.730 I/Morgana (14857): Mic: RMS prom -56.7 dBFS, máx -47.0 dBFS, pico -26.8 dBFS
+12-11 20:42:48.730 I/Morgana (14857): Mic: audio 15.00 s en 15.14 s de reloj, atraso mín 134 ms, máx 157 ms, pendiente HW máx 23 de 200 ms
+12-11 20:42:49.430 I/Morgana (14857): Vosk: bloque prom 11 ms, máx 66 ms
+12-11 20:42:53.727 I/Morgana (14857): Mic: RMS prom -58.4 dBFS, máx -53.1 dBFS, pico -35.6 dBFS
+12-11 20:42:53.727 I/Morgana (14857): Mic: audio 20.00 s en 20.13 s de reloj, atraso mín 132 ms, máx 157 ms, pendiente HW máx 23 de 200 ms
+12-11 20:42:58.729 I/Morgana (14857): Mic: RMS prom -58.3 dBFS, máx -52.3 dBFS, pico -36.1 dBFS
+12-11 20:42:58.729 I/Morgana (14857): Mic: audio 25.00 s en 25.13 s de reloj, atraso mín 132 ms, máx 152 ms, pendiente HW máx 20 de 200 ms
+12-11 20:42:59.461 I/Morgana (14857): Vosk: bloque prom 9 ms, máx 78 ms
+12-11 20:43:01.525 D/WindowManager( 2006): Changing focus from Window{dd96d17 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} to null displayId=0
+12-11 20:43:02.148 D/WindowManager( 2006): Changing focus from null to Window{dd96d17 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} displayId=0
+12-11 20:43:02.266 D/WindowManager( 2006): Changing focus from Window{dd96d17 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} to Window{c279217 u0 NotificationShade} displayId=0
+12-11 20:43:02.317 D/WindowManager( 2006): Changing focus from Window{c279217 u0 NotificationShade} to Window{dd96d17 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} displayId=0
+12-11 20:43:03.728 I/Morgana (14857): Mic: RMS prom -57.3 dBFS, máx -51.1 dBFS, pico -33.3 dBFS
+12-11 20:43:03.728 I/Morgana (14857): Mic: audio 30.00 s en 30.13 s de reloj, atraso mín 132 ms, máx 219 ms, pendiente HW máx 85 de 200 ms
+12-11 20:43:06.630 D/Morgana (14857): onStartCommand action=com.luiscoronel.morgana.action.STOP
+12-11 20:43:06.640 D/WindowManager( 2006): Changing focus from Window{dd96d17 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} to null displayId=0
+12-11 20:43:06.652 W/ActivityTaskManager( 2006): Duplicate finish request for r=ActivityRecord{263310697 u0 com.luiscoronel.morgana/.MainActivity t2987 f}}
+12-11 20:43:06.655 D/Morgana (14857): Servicio destruido
+12-11 20:43:06.851 I/Morgana (14857): Mic (parcial, 30 bloques): RMS prom -56.0 dBFS, máx -49.1 dBFS, pico -29.4 dBFS
+12-11 20:43:06.851 I/Morgana (14857): Mic (parcial, 30 bloques): audio 33.00 s en 33.14 s de reloj, atraso mín 132 ms, máx 152 ms, pendiente HW máx 20 de 200 ms
+12-11 20:43:06.851 D/Morgana (14857): Micrófono liberado
+12-11 20:43:06.860 D/Morgana (14857): Pipeline cerrado
+12-11 20:43:07.242 I/Morgana (14857): TTS y modelo liberados en 115 ms (TTS 4 ms)
+12-11 20:43:11.991 D/WindowManager( 2006): Changing focus from Window{c279217 u0 NotificationShade} to Window{fb477db u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity} displayId=0
+12-11 20:43:21.738 I/ActivityTaskManager( 2006): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=com.luiscoronel.morgana/.MainActivity bnds=[839,891][1039,1160]}
+12-11 20:43:21.820 I/Morgana (14857): Modelo de Vosk copiado/verificado en 2 ms
+12-11 20:43:21.851 D/WindowManager( 2006): Changing focus from null to Window{677202a u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} displayId=0
+12-11 20:43:22.312 I/Morgana (14857): TTS inicializado en 552 ms
+12-11 20:43:22.349 I/Morgana (14857): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 20:43:22.876 D/WindowManager( 2006): Changing focus from Window{677202a u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} to null displayId=0
+12-11 20:43:23.028 I/Morgana (14857): Modelo de Vosk cargado en 1207 ms
+12-11 20:43:24.096 I/Morgana (14857): TTS empezó a hablar a 1746 ms de pedirlo
+12-11 20:43:24.823 I/Morgana (14857): TTS calentado en 2473 ms
+12-11 20:43:24.824 I/Morgana (14857): TTS y modelo preparados en 3064 ms
+12-11 20:43:43.329 I/ActivityTaskManager( 2006): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=com.luiscoronel.morgana/.MainActivity bnds=[839,891][1039,1160]}
+12-11 20:43:43.354 D/WindowManager( 2006): Changing focus from null to Window{677202a u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} displayId=0
+12-11 20:43:43.377 D/Morgana (14857): onStartCommand action=com.luiscoronel.morgana.action.START
+12-11 20:43:43.382 D/Morgana (14857): Servicio en primer plano
+12-11 20:43:43.617 I/Morgana (14857): TTS empezó a hablar a 229 ms de pedirlo
+12-11 20:43:45.980 I/Morgana (14857): Saludo terminado a 2597 ms del arranque
+12-11 20:43:46.042 I/Morgana (14857): Micrófono abierto en 24 ms
+12-11 20:43:51.181 I/Morgana (14857): Mic: RMS prom -56.4 dBFS, máx -50.9 dBFS, pico -33.9 dBFS
+12-11 20:43:51.181 I/Morgana (14857): Mic: audio 5.00 s en 5.14 s de reloj, atraso mín 136 ms, máx 141 ms, pendiente HW máx 4 de 200 ms
+12-11 20:43:56.183 I/Morgana (14857): Mic: RMS prom -51.4 dBFS, máx -39.6 dBFS, pico -13.8 dBFS
+12-11 20:43:56.184 I/Morgana (14857): Mic: audio 10.00 s en 10.14 s de reloj, atraso mín 136 ms, máx 141 ms, pendiente HW máx 4 de 200 ms
+12-11 20:43:56.197 I/Morgana (14857): Vosk: bloque prom 11 ms, máx 85 ms
+12-11 20:44:01.181 I/Morgana (14857): Mic: RMS prom -58.6 dBFS, máx -52.8 dBFS, pico -38.5 dBFS
+12-11 20:44:01.181 I/Morgana (14857): Mic: audio 15.00 s en 15.14 s de reloj, atraso mín 136 ms, máx 142 ms, pendiente HW máx 5 de 200 ms
+12-11 20:44:06.183 I/Morgana (14857): Mic: RMS prom -60.4 dBFS, máx -53.8 dBFS, pico -44.5 dBFS
+12-11 20:44:06.183 I/Morgana (14857): Mic: audio 20.00 s en 20.14 s de reloj, atraso mín 137 ms, máx 142 ms, pendiente HW máx 4 de 200 ms
+12-11 20:44:06.185 I/Morgana (14857): Vosk: bloque prom 11 ms, máx 67 ms
+12-11 20:44:11.181 I/Morgana (14857): Mic: RMS prom -60.1 dBFS, máx -55.9 dBFS, pico -43.8 dBFS
+12-11 20:44:11.181 I/Morgana (14857): Mic: audio 25.00 s en 25.14 s de reloj, atraso mín 137 ms, máx 141 ms, pendiente HW máx 4 de 200 ms
+12-11 20:44:13.655 D/WindowManager( 2006): Changing focus from Window{677202a u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} to null displayId=0
+12-11 20:44:15.010 D/WindowManager( 2006): Changing focus from Window{c279217 u0 NotificationShade} to Window{677202a u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} displayId=0
+12-11 20:44:16.181 I/Morgana (14857): Mic: RMS prom -55.6 dBFS, máx -45.9 dBFS, pico -32.6 dBFS
+12-11 20:44:16.182 I/Morgana (14857): Mic: audio 30.00 s en 30.14 s de reloj, atraso mín 135 ms, máx 183 ms, pendiente HW máx 46 de 200 ms
+12-11 20:44:16.209 I/Morgana (14857): Vosk: bloque prom 10 ms, máx 64 ms
+12-11 20:44:21.180 I/Morgana (14857): Mic: RMS prom -56.2 dBFS, máx -51.7 dBFS, pico -37.4 dBFS
+12-11 20:44:21.181 I/Morgana (14857): Mic: audio 35.00 s en 35.14 s de reloj, atraso mín 136 ms, máx 142 ms, pendiente HW máx 4 de 200 ms
+12-11 20:44:21.719 D/WindowManager( 2006): Changing focus from Window{677202a u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} to Window{c279217 u0 NotificationShade} displayId=0
+12-11 20:44:24.064 D/Morgana (14857): onStartCommand action=com.luiscoronel.morgana.action.STOP
+12-11 20:44:24.079 D/Morgana (14857): Servicio destruido
+12-11 20:44:24.168 I/Morgana (14857): Mic (parcial, 29 bloques): RMS prom -53.1 dBFS, máx -50.0 dBFS, pico -41.0 dBFS
+12-11 20:44:24.168 I/Morgana (14857): Mic (parcial, 29 bloques): audio 37.90 s en 38.04 s de reloj, atraso mín 135 ms, máx 138 ms, pendiente HW máx 3 de 200 ms
+12-11 20:44:24.169 D/Morgana (14857): Micrófono liberado
+12-11 20:44:24.181 D/Morgana (14857): Pipeline cerrado
+12-11 20:44:24.666 I/Morgana (14857): TTS y modelo liberados en 122 ms (TTS 2 ms)
+12-11 20:44:25.480 D/WindowManager( 2006): Changing focus from Window{c279217 u0 NotificationShade} to Window{fb477db u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity} displayId=0
+12-11 20:44:57.189 D/WindowManager( 2006): Changing focus from Window{c279217 u0 NotificationShade} to Window{fb477db u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity} displayId=0
+12-11 20:44:59.635 I/ActivityTaskManager( 2006): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=com.luiscoronel.morgana/.MainActivity bnds=[839,891][1039,1160]}
+12-11 20:44:59.869 I/Morgana (14857): Modelo de Vosk copiado/verificado en 1 ms
+12-11 20:44:59.918 D/WindowManager( 2006): Changing focus from null to Window{4fce1d0 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} displayId=0
+12-11 20:45:00.278 I/Morgana (14857): TTS inicializado en 608 ms
+12-11 20:45:00.316 I/Morgana (14857): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 20:45:00.634 I/Morgana (14857): Modelo de Vosk cargado en 764 ms
+12-11 20:45:00.823 D/WindowManager( 2006): Changing focus from Window{4fce1d0 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} to Window{c279217 u0 NotificationShade} displayId=0
+12-11 20:45:02.719 I/Morgana (14857): TTS empezó a hablar a 2402 ms de pedirlo
+12-11 20:45:03.409 I/Morgana (14857): TTS calentado en 3093 ms
+12-11 20:45:03.410 I/Morgana (14857): TTS y modelo preparados en 3740 ms
+12-11 20:45:03.430 D/Morgana (14857): onStartCommand action=com.luiscoronel.morgana.action.START
+12-11 20:45:03.442 D/Morgana (14857): Servicio en primer plano
+12-11 20:45:03.529 I/Morgana (14857): TTS empezó a hablar a 74 ms de pedirlo
+12-11 20:45:05.322 D/Morgana (14857): onStartCommand action=com.luiscoronel.morgana.action.PAUSE
+12-11 20:45:05.333 D/Morgana (14857): Estado: PAUSED
+12-11 20:45:11.253 D/Morgana (14857): onStartCommand action=com.luiscoronel.morgana.action.RESUME
+12-11 20:45:11.259 D/Morgana (14857): Estado: ACTIVE
+12-11 20:45:11.303 I/Morgana (14857): Micrófono abierto en 17 ms
+12-11 20:45:16.446 I/Morgana (14857): Mic: RMS prom -48.6 dBFS, máx -34.6 dBFS, pico -10.9 dBFS
+12-11 20:45:16.450 I/Morgana (14857): Mic: audio 5.00 s en 5.14 s de reloj, atraso mín 140 ms, máx 160 ms, pendiente HW máx 20 de 200 ms
+12-11 20:45:21.466 I/Morgana (14857): Mic: RMS prom -56.1 dBFS, máx -50.0 dBFS, pico -36.2 dBFS
+12-11 20:45:21.466 I/Morgana (14857): Mic: audio 10.00 s en 10.16 s de reloj, atraso mín 141 ms, máx 163 ms, pendiente HW máx 23 de 200 ms
+12-11 20:45:21.476 I/Morgana (14857): Vosk: bloque prom 9 ms, máx 53 ms
+12-11 20:45:21.931 D/WindowManager( 2006): Changing focus from Window{c279217 u0 NotificationShade} to Window{4fce1d0 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} displayId=0
+12-11 20:45:26.446 I/Morgana (14857): Mic: RMS prom -55.9 dBFS, máx -50.6 dBFS, pico -34.3 dBFS
+12-11 20:45:26.447 I/Morgana (14857): Mic: audio 15.00 s en 15.14 s de reloj, atraso mín 140 ms, máx 162 ms, pendiente HW máx 22 de 200 ms
+12-11 20:45:31.445 I/Morgana (14857): Mic: RMS prom -57.8 dBFS, máx -56.0 dBFS, pico -38.1 dBFS
+12-11 20:45:31.445 I/Morgana (14857): Mic: audio 20.00 s en 20.14 s de reloj, atraso mín 141 ms, máx 165 ms, pendiente HW máx 22 de 200 ms
+12-11 20:45:31.447 I/Morgana (14857): Vosk: bloque prom 10 ms, máx 73 ms
+12-11 20:45:35.494 D/Morgana (14857): onStartCommand action=com.luiscoronel.morgana.action.STOP
+12-11 20:45:35.506 D/WindowManager( 2006): Changing focus from Window{4fce1d0 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} to null displayId=0
+12-11 20:45:35.519 W/ActivityTaskManager( 2006): Duplicate finish request for r=ActivityRecord{105739731 u0 com.luiscoronel.morgana/.MainActivity t2989 f}}
+12-11 20:45:35.520 D/Morgana (14857): Servicio destruido
+12-11 20:45:35.678 I/Morgana (14857): Mic (parcial, 41 bloques): RMS prom -52.9 dBFS, máx -46.7 dBFS, pico -34.0 dBFS
+12-11 20:45:35.678 I/Morgana (14857): Mic (parcial, 41 bloques): audio 24.10 s en 24.24 s de reloj, atraso mín 141 ms, máx 164 ms, pendiente HW máx 23 de 200 ms
+12-11 20:45:35.678 D/Morgana (14857): Micrófono liberado
+12-11 20:45:35.685 D/Morgana (14857): Pipeline cerrado
+12-11 20:45:36.071 I/Morgana (14857): TTS y modelo liberados en 122 ms (TTS 1 ms)
+12-11 20:46:17.695 I/ActivityManager( 2006): Killing 14857:com.luiscoronel.morgana/u0a130 (adj 910): permissions revoked
+12-11 20:47:29.671 I/ActivityTaskManager( 2006): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=com.luiscoronel.morgana/.MainActivity bnds=[839,812][1039,1081]}
+12-11 20:47:29.945 I/Morgana (19397): Modelo de Vosk copiado/verificado en 10 ms
+12-11 20:47:29.953 I/ActivityTaskManager( 2006): START u0 {act=android.content.pm.action.REQUEST_PERMISSIONS xflg=0x4 pkg=com.google.android.permissioncontroller cmp=com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (has extras)}
+12-11 20:47:30.898 I/Morgana (19397): TTS inicializado en 1189 ms
+12-11 20:47:30.975 I/Morgana (19397): Modelo de Vosk cargado en 1029 ms
+12-11 20:47:31.094 I/Morgana (19397): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-11 20:47:32.905 I/Morgana (19397): TTS empezó a hablar a 1810 ms de pedirlo
+12-11 20:47:33.460 I/GrantPermissionsViewModel(24605): Logged buttons presented and clicked permissionGroupName=android.permission-group.MICROPHONE uid=10130 package=com.luiscoronel.morgana presentedButtons=44 clickedButton=4 isPermissionRationaleShown=false sessionId=-975391017909731526 targetSdk=36 prompt=ONE_TIME_FG initialLocationPrecision=0 selectedLocationPrecision=0 locationAccuracyButtonClicked= false
+12-11 20:47:33.715 I/Morgana (19397): TTS calentado en 2621 ms
+12-11 20:47:33.715 I/Morgana (19397): TTS y modelo preparados en 4007 ms
+12-11 20:47:34.895 I/GrantPermissionsViewModel(24605): Logged buttons presented and clicked permissionGroupName=android.permission-group.NOTIFICATIONS uid=10130 package=com.luiscoronel.morgana presentedButtons=17 clickedButton=1 isPermissionRationaleShown=false sessionId=-975391017909731526 targetSdk=36 prompt=BASIC initialLocationPrecision=0 selectedLocationPrecision=0 locationAccuracyButtonClicked= false
+12-11 20:47:34.902 I/GrantPermissionsViewModel(24605): Permission grant result callingUid=10130 callingPackage=com.luiscoronel.morgana permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=4 isPermissionRationaleShown=falseisPackageRestrictedByEnhancedConfirmation=false
+12-11 20:47:34.916 D/WindowManager( 2006): Changing focus from Window{de48154 u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} to Window{7d69ab6 u0 com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity} displayId=0
+12-11 20:47:34.939 D/Morgana (19397): onStartCommand action=com.luiscoronel.morgana.action.START
+12-11 20:47:34.955 D/Morgana (19397): Servicio en primer plano
+12-11 20:47:35.057 I/Morgana (19397): TTS empezó a hablar a 79 ms de pedirlo
+12-11 20:47:37.398 I/Morgana (19397): Saludo terminado a 2442 ms del arranque
+12-11 20:47:37.526 I/Morgana (19397): Micrófono abierto en 16 ms
+12-11 20:47:42.669 I/Morgana (19397): Mic: RMS prom -58.6 dBFS, máx -53.7 dBFS, pico -43.7 dBFS
+12-11 20:47:42.670 I/Morgana (19397): Mic: audio 5.00 s en 5.14 s de reloj, atraso mín 141 ms, máx 147 ms, pendiente HW máx 7 de 200 ms
+12-11 20:47:47.669 I/Morgana (19397): Mic: RMS prom -54.7 dBFS, máx -42.3 dBFS, pico -22.7 dBFS
+12-11 20:47:47.670 I/Morgana (19397): Mic: audio 10.00 s en 10.14 s de reloj, atraso mín 141 ms, máx 146 ms, pendiente HW máx 3 de 200 ms
+12-11 20:47:47.691 I/Morgana (19397): Vosk: bloque prom 11 ms, máx 87 ms
+12-11 20:47:52.670 I/Morgana (19397): Mic: RMS prom -53.5 dBFS, máx -42.5 dBFS, pico -15.5 dBFS
+12-11 20:47:52.670 I/Morgana (19397): Mic: audio 15.00 s en 15.14 s de reloj, atraso mín 142 ms, máx 146 ms, pendiente HW máx 4 de 200 ms
+12-11 20:47:57.671 I/Morgana (19397): Mic: RMS prom -49.1 dBFS, máx -33.1 dBFS, pico -13.6 dBFS
+12-11 20:47:57.671 I/Morgana (19397): Mic: audio 20.00 s en 20.14 s de reloj, atraso mín 140 ms, máx 148 ms, pendiente HW máx 7 de 200 ms
+12-11 20:47:57.673 I/Morgana (19397): Vosk: bloque prom 11 ms, máx 69 ms
