@@ -1,0 +1,136 @@
+12-15 18:51:10.021 I/PowerManagerService( 2006): Going to sleep due to power_button (uid 1000, screenOffTimeout=600000, activityTimeoutWM=-1, maxDimRatio=0.333, maxDimDur=20000)...
+12-15 18:51:11.344 I/wm_set_keyguard_shown( 2006): [0,0,1,0,0,setKeyguardShown]
+12-15 18:51:11.525 I/screen_toggled( 2006): 0
+12-15 18:51:11.573 I/wm_set_keyguard_shown( 2006): [0,1,1,0,0,setKeyguardShown]
+12-15 18:51:54.801 I/PowerManagerService( 2006): Waking up from Dozing (uid=10050, reason=wake_motion, details=LiftToWake)...
+12-15 18:51:54.809 I/screen_toggled( 2006): 1
+12-15 18:51:54.819 I/wm_set_keyguard_shown( 2006): [0,1,0,0,0,setKeyguardShown]
+12-15 18:52:00.745 I/wm_set_keyguard_shown( 2006): [0,1,0,1,0,keyguardGoingAway]
+12-15 18:52:01.171 I/wm_set_keyguard_shown( 2006): [0,0,0,1,0,setKeyguardShown]
+12-15 18:53:18.801 I/Morgana (23653): Modelo de Vosk copiado/verificado en 35 ms
+12-15 18:53:20.136 I/Morgana (23653): TTS inicializado en 1813 ms
+12-15 18:53:20.648 I/Morgana (23653): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 18:53:20.741 I/Morgana (23653): Modelo de Vosk cargado en 1939 ms
+12-15 18:53:22.388 I/Morgana (23653): TTS empezó a hablar a 1737 ms de pedirlo
+12-15 18:53:23.349 I/Morgana (23653): TTS calentado en 2700 ms
+12-15 18:53:23.349 I/Morgana (23653): TTS y modelo preparados en 5028 ms
+12-15 18:53:23.367 D/Morgana (23653): onStartCommand action=com.luiscoronel.morgana.action.START
+12-15 18:53:23.381 I/am_foreground_service_start( 2006): [0,com.luiscoronel.morgana/.system.MorganaService,1,PROC_STATE_TOP,36,36,0,0,0,1,UNKNOWN,128]
+12-15 18:53:23.382 D/Morgana (23653): Servicio en primer plano
+12-15 18:53:23.511 I/Morgana (23653): TTS empezó a hablar a 102 ms de pedirlo
+12-15 18:53:25.861 I/Morgana (23653): Saludo terminado a 2479 ms del arranque
+12-15 18:53:26.031 I/Morgana (23653): Micrófono abierto en 28 ms
+12-15 18:53:27.387 I/Morgana (23653): Palabra clave detectada: morgana
+12-15 18:53:27.553 I/Morgana (23653): Micrófono liberado: stop 75 ms, release 1 ms
+12-15 18:53:27.582 I/Morgana (23653): Beep terminado a 196 ms de la detección
+12-15 18:53:27.584 I/Morgana (23653): Escucha de la orden: empieza a 197 ms de la detección
+12-15 18:53:27.588 I/Morgana (23653): STT: reconocimiento en el teléfono disponible=true
+12-15 18:53:27.634 I/RecognitionServiceImpl(23762): RecognitionService#onStartListening
+12-15 18:53:27.636 I/RecognitionServiceImpl(23762): Create an attribution context to skip platform permission check
+12-15 18:53:27.637 I/RecognitionServiceImpl(23762): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 18:53:27.664 I/MediaFocusControl( 2006): requestAudioFocus() from uid/pid 10243/23762 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@8fc82b8jio@5a7e891 callingPack=com.google.android.tts req=4 flags=0x0 sdk=36
+12-15 18:53:27.743 I/RecognitionServiceImpl(23762): RecognitionService#onMicrophoneOpened
+12-15 18:53:27.744 I/Morgana (23653): STT: listo para escuchar a 155 ms
+12-15 18:53:29.087 I/RecognitionServiceImpl(23762): RecognitionService#onStartOfSpeech
+12-15 18:53:29.088 I/Morgana (23653): STT: empezó a hablar a 1499 ms
+12-15 18:53:30.900 I/RecognitionServiceImpl(23762): RecognitionService#onEndOfSpeech
+12-15 18:53:30.902 I/RecognitionServiceImpl(23762): RecognitionService#onMicrophoneCloseRequested
+12-15 18:53:30.903 I/Morgana (23653): STT: terminó de hablar a 3314 ms
+12-15 18:53:30.908 I/MediaFocusControl( 2006): abandonAudioFocus() from uid/pid 10243/23762 clientId=android.media.AudioManager@8fc82b8jio@5a7e891 callingPack=com.google.android.tts
+12-15 18:53:30.972 I/Morgana (23653): STT: resultado a 3383 ms (68 ms después de terminar de hablar): "Llama a mi mamá"
+12-15 18:53:30.983 I/RecognitionServiceImpl(23762): RecognitionService#onEndRecognitionSession
+12-15 18:53:30.991 I/RecognitionServiceImpl(23762): RecognitionService#onDestroy
+12-15 18:53:31.092 I/Morgana (23653): TTS empezó a hablar a 118 ms de pedirlo
+12-15 18:53:33.307 I/Morgana (23653): Respuesta terminada a 5921 ms de la detección
+12-15 18:53:33.345 I/Morgana (23653): Micrófono abierto en 16 ms
+12-15 18:53:36.695 I/PowerManagerService( 2006): Going to sleep due to power_button (uid 1000, screenOffTimeout=600000, activityTimeoutWM=-1, maxDimRatio=0.333, maxDimDur=20000)...
+12-15 18:53:37.991 I/wm_set_keyguard_shown( 2006): [0,0,1,0,0,setKeyguardShown]
+12-15 18:53:38.147 I/screen_toggled( 2006): 0
+12-15 18:53:38.236 I/wm_set_keyguard_shown( 2006): [0,1,1,0,0,setKeyguardShown]
+12-15 18:53:39.944 I/Morgana (23653): Palabra clave detectada: morgana
+12-15 18:53:40.138 I/Morgana (23653): Beep terminado a 196 ms de la detección
+12-15 18:53:40.168 I/Morgana (23653): Micrófono liberado: stop 128 ms, release 7 ms
+12-15 18:53:40.169 I/Morgana (23653): Escucha de la orden: empieza a 227 ms de la detección
+12-15 18:53:40.195 I/RecognitionServiceImpl(23762): RecognitionService#onStartListening
+12-15 18:53:40.197 I/RecognitionServiceImpl(23762): Create an attribution context to skip platform permission check
+12-15 18:53:40.198 I/RecognitionServiceImpl(23762): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 18:53:40.205 I/MediaFocusControl( 2006): requestAudioFocus() from uid/pid 10243/23762 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@8fc82b8jio@c55eb83 callingPack=com.google.android.tts req=4 flags=0x0 sdk=36
+12-15 18:53:40.272 I/RecognitionServiceImpl(23762): RecognitionService#onMicrophoneOpened
+12-15 18:53:40.275 I/Morgana (23653): STT: listo para escuchar a 105 ms
+12-15 18:53:41.468 I/RecognitionServiceImpl(23762): RecognitionService#onStartOfSpeech
+12-15 18:53:41.469 I/Morgana (23653): STT: empezó a hablar a 1298 ms
+12-15 18:53:43.299 I/RecognitionServiceImpl(23762): RecognitionService#onEndOfSpeech
+12-15 18:53:43.300 I/RecognitionServiceImpl(23762): RecognitionService#onMicrophoneCloseRequested
+12-15 18:53:43.300 I/Morgana (23653): STT: terminó de hablar a 3130 ms
+12-15 18:53:43.303 I/MediaFocusControl( 2006): abandonAudioFocus() from uid/pid 10243/23762 clientId=android.media.AudioManager@8fc82b8jio@c55eb83 callingPack=com.google.android.tts
+12-15 18:53:43.399 I/RecognitionServiceImpl(23762): RecognitionService#onEndRecognitionSession
+12-15 18:53:43.400 I/Morgana (23653): STT: resultado a 3229 ms (99 ms después de terminar de hablar): "Llama a mi mamá"
+12-15 18:53:43.405 I/RecognitionServiceImpl(23762): RecognitionService#onDestroy
+12-15 18:53:43.407 I/Morgana (23653): TTS empezó a hablar a 5 ms de pedirlo
+12-15 18:53:45.681 I/Morgana (23653): Respuesta terminada a 5739 ms de la detección
+12-15 18:53:45.741 I/Morgana (23653): Micrófono abierto en 18 ms
+12-15 18:53:47.527 I/PowerManagerService( 2006): Waking up from Dozing (uid=10050, reason=gesture, details=com.android.systemui:UNLOCK_DREAMING)...
+12-15 18:53:47.531 I/wm_set_keyguard_shown( 2006): [0,1,1,1,0,keyguardGoingAway]
+12-15 18:53:47.532 I/screen_toggled( 2006): 1
+12-15 18:53:47.620 I/wm_set_keyguard_shown( 2006): [0,1,0,1,0,setKeyguardShown]
+12-15 18:53:47.821 I/wm_set_keyguard_shown( 2006): [0,0,0,1,0,setKeyguardShown]
+12-15 18:53:51.908 I/Morgana (23653): Palabra clave detectada: morgana
+12-15 18:53:52.104 I/Morgana (23653): Micrófono liberado: stop 104 ms, release 11 ms
+12-15 18:53:52.139 I/Morgana (23653): Beep terminado a 233 ms de la detección
+12-15 18:53:52.140 I/Morgana (23653): Escucha de la orden: empieza a 234 ms de la detección
+12-15 18:53:52.159 I/RecognitionServiceImpl(23762): RecognitionService#onStartListening
+12-15 18:53:52.160 I/RecognitionServiceImpl(23762): Create an attribution context to skip platform permission check
+12-15 18:53:52.161 I/RecognitionServiceImpl(23762): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 18:53:52.173 I/MediaFocusControl( 2006): requestAudioFocus() from uid/pid 10243/23762 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@8fc82b8jio@a39f7a1 callingPack=com.google.android.tts req=4 flags=0x0 sdk=36
+12-15 18:53:52.229 I/RecognitionServiceImpl(23762): RecognitionService#onMicrophoneOpened
+12-15 18:53:52.231 I/Morgana (23653): STT: listo para escuchar a 88 ms
+12-15 18:53:54.354 I/RecognitionServiceImpl(23762): RecognitionService#onStartOfSpeech
+12-15 18:53:54.357 I/Morgana (23653): STT: empezó a hablar a 2214 ms
+12-15 18:53:55.883 I/RecognitionServiceImpl(23762): RecognitionService#onEndOfSpeech
+12-15 18:53:55.884 I/RecognitionServiceImpl(23762): RecognitionService#onMicrophoneCloseRequested
+12-15 18:53:55.886 I/Morgana (23653): STT: terminó de hablar a 3743 ms
+12-15 18:53:55.891 I/MediaFocusControl( 2006): abandonAudioFocus() from uid/pid 10243/23762 clientId=android.media.AudioManager@8fc82b8jio@a39f7a1 callingPack=com.google.android.tts
+12-15 18:53:56.071 W/RecognitionServiceImpl(23762): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 18:53:56.077 I/Morgana (23653): STT: error NO_MATCH a 3934 ms
+12-15 18:53:56.092 I/RecognitionServiceImpl(23762): RecognitionService#onDestroy
+12-15 18:53:56.177 I/Morgana (23653): TTS empezó a hablar a 98 ms de pedirlo
+12-15 18:53:57.362 I/Morgana (23653): Respuesta terminada a 5456 ms de la detección
+12-15 18:53:57.409 I/Morgana (23653): Micrófono abierto en 11 ms
+12-15 18:54:11.081 I/Morgana (23653): Palabra clave detectada: morgana
+12-15 18:54:11.287 I/Morgana (23653): Beep terminado a 209 ms de la detección
+12-15 18:54:11.302 I/Morgana (23653): Micrófono liberado: stop 126 ms, release 9 ms
+12-15 18:54:11.307 I/Morgana (23653): Escucha de la orden: empieza a 229 ms de la detección
+12-15 18:54:11.323 I/RecognitionServiceImpl(23762): RecognitionService#onStartListening
+12-15 18:54:11.324 I/RecognitionServiceImpl(23762): Create an attribution context to skip platform permission check
+12-15 18:54:11.324 I/RecognitionServiceImpl(23762): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 18:54:11.332 I/MediaFocusControl( 2006): requestAudioFocus() from uid/pid 10243/23762 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@8fc82b8jio@ad61 callingPack=com.google.android.tts req=4 flags=0x0 sdk=36
+12-15 18:54:11.388 I/RecognitionServiceImpl(23762): RecognitionService#onMicrophoneOpened
+12-15 18:54:11.390 I/Morgana (23653): STT: listo para escuchar a 80 ms
+12-15 18:54:11.631 I/notification_action_clicked( 2006): [0|com.luiscoronel.morgana|1|null|10130,PendingIntentRecord{674c86 com.luiscoronel.morgana startService (allowlist: 27042b3:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)},Intent { act=com.luiscoronel.morgana.action.PAUSE xflg=0x4 cmp=com.luiscoronel.morgana/.system.MorganaService },0,48246,48246,2620,0,8]
+12-15 18:54:11.633 D/Morgana (23653): onStartCommand action=com.luiscoronel.morgana.action.PAUSE
+12-15 18:54:11.656 D/Morgana (23653): Estado: PAUSED
+12-15 18:54:11.683 I/RecognitionServiceImpl(23762): RecognitionService#onCancel
+12-15 18:54:11.683 I/RecognitionServiceImpl(23762): RecognitionService#onMicrophoneCloseRequested
+12-15 18:54:11.685 W/RecognitionServiceImpl(23762): Speech recognition error type CANCELLED with error code -1
+12-15 18:54:11.686 I/RecognitionServiceImpl(23762): RecognitionService#onDestroy
+12-15 18:54:11.688 I/MediaFocusControl( 2006): abandonAudioFocus() from uid/pid 10243/23762 clientId=android.media.AudioManager@8fc82b8jio@ad61 callingPack=com.google.android.tts
+12-15 18:54:20.840 I/notification_action_clicked( 2006): [0|com.luiscoronel.morgana|1|null|10130,PendingIntentRecord{8d0f4e2 com.luiscoronel.morgana startService (allowlist: 27042b3:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)},Intent { act=com.luiscoronel.morgana.action.RESUME xflg=0x4 cmp=com.luiscoronel.morgana/.system.MorganaService },0,57456,9186,11830,0,8]
+12-15 18:54:20.844 D/Morgana (23653): onStartCommand action=com.luiscoronel.morgana.action.RESUME
+12-15 18:54:20.858 D/Morgana (23653): Estado: ACTIVE
+12-15 18:54:20.910 I/Morgana (23653): Micrófono abierto en 23 ms
+12-15 18:54:25.087 D/Morgana (23653): onStartCommand action=com.luiscoronel.morgana.action.STOP
+12-15 18:54:25.088 I/am_foreground_service_stop( 2006): [0,com.luiscoronel.morgana/.system.MorganaService,1,PROC_STATE_TOP,36,36,0,0,61708,1,STOP_FOREGROUND,128]
+12-15 18:54:25.107 D/Morgana (23653): Servicio destruido
+12-15 18:54:25.258 I/Morgana (23653): Micrófono liberado: stop 96 ms, release 1 ms
+12-15 18:54:25.269 D/Morgana (23653): Pipeline cerrado
+12-15 18:54:25.856 I/Morgana (23653): TTS y modelo liberados en 121 ms (TTS 2 ms)
+12-15 18:54:55.881 I/PowerManagerService( 2006): Going to sleep due to power_button (uid 1000, screenOffTimeout=600000, activityTimeoutWM=-1, maxDimRatio=0.333, maxDimDur=20000)...
+12-15 18:54:56.557 I/wm_set_keyguard_shown( 2006): [0,0,1,0,0,setKeyguardShown]
+12-15 18:54:56.623 I/screen_toggled( 2006): 0
+12-15 18:54:56.656 I/wm_set_keyguard_shown( 2006): [0,1,1,0,0,setKeyguardShown]
+12-15 18:56:37.806 I/PowerManagerService( 2006): Waking up from Dozing (uid=10050, reason=gesture, details=com.android.systemui:UNLOCK_DREAMING)...
+12-15 18:56:37.814 I/screen_toggled( 2006): 1
+12-15 18:56:37.814 I/wm_set_keyguard_shown( 2006): [0,1,1,1,0,keyguardGoingAway]
+12-15 18:56:37.908 I/wm_set_keyguard_shown( 2006): [0,1,0,1,0,setKeyguardShown]
+12-15 18:56:38.512 I/wm_set_keyguard_shown( 2006): [0,0,0,1,0,setKeyguardShown]
+12-15 18:56:47.444 I/am_kill ( 2006): [0,23653,com.luiscoronel.morgana,905,remove task,77716]

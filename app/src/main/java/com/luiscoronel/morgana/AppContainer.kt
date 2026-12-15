@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.util.Log
 import com.luiscoronel.morgana.audio.AndroidSpeaker
+import com.luiscoronel.morgana.audio.AndroidSpeechToText
 import com.luiscoronel.morgana.audio.AudioRecordSource
 import com.luiscoronel.morgana.audio.BeepPlayer
 import com.luiscoronel.morgana.audio.VoskKeywordSpotter
@@ -11,6 +12,7 @@ import com.luiscoronel.morgana.audio.VoskModelLoader
 import com.luiscoronel.morgana.core.lifecycle.Prepared
 import com.luiscoronel.morgana.core.pipeline.AudioSource
 import com.luiscoronel.morgana.core.pipeline.KeywordSpotter
+import com.luiscoronel.morgana.core.pipeline.SpeechToText
 import com.luiscoronel.morgana.core.pipeline.TriggerableKeywordSpotter
 import com.luiscoronel.morgana.system.ServiceStatus
 import kotlinx.coroutines.CancellationException
@@ -138,6 +140,9 @@ class AppContainer(
     }
 
     fun createBeepPlayer(): BeepPlayer = BeepPlayer()
+
+    /** El texto de la orden se loguea solo en builds debuggable (NF4). */
+    fun createSpeechToText(): SpeechToText = AndroidSpeechToText(context, logText = debuggable)
 
     private companion object {
         const val TAG = "Morgana"

@@ -18,7 +18,9 @@
     <string name="status_preparing">Preparando la voz…</string>
     <string name="action_retry">Reintentar</string>
 
-    <string name="tts_hello">Hola</string>
+    <!-- Respuestas temporales del paso 2.1 (sin parser): se reemplazan en el 2.4. -->
+    <string name="tts_heard">Entendí: %1$s</string>
+    <string name="tts_not_heard">No te escuché</string>
     <string name="tts_greeting_morning">Buen día. Te escucho.</string>
     <string name="tts_greeting_afternoon">Buenas tardes. Te escucho.</string>
     <string name="tts_greeting_night">Buenas noches. Te escucho.</string>

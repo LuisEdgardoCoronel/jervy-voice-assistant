@@ -360,3 +360,66 @@ Release (R8, firmado con la clave de debug), sin cambios desde el 2c-2: instalad
 - `cortes.sh` marcó un `PROCESO NUEVO` en el Samsung (16:59:37) que no es un corte: después del Apagar de las 16:38 el sistema congeló el proceso (`am_freeze` 16:39:42) y lo descartó (`am_proc_died` 16:50:50) ya sin servicio. Arreglo propuesto: no contarlo como problema si antes hubo un Apagar.
 
 Logs: `docs/logs/2026-12-15-1.3-1-mesa-motorola.log` (30 cm), `docs/logs/2026-12-15-1.3-1-mesa-2m-motorola.log` (2 m, con la tanda interrumpida) y `docs/logs/2026-12-15-1.3-1-mesa-samsung.log` (las dos tandas), cada uno con su `-estado.txt`.
+
+## 2.1, voz a texto después de la palabra clave (2026-12-15)
+
+Cambios: interfaz `SpeechToText` en `:core` (`listen()` devuelve `Heard`, `NoSpeech` o `Failed`); `AndroidSpeechToText` con el `SpeechRecognizer` por defecto del teléfono (es-AR, es-ES si el idioma no está), un reconocedor por escucha, destruido al terminar o al pausar, y un tope de 15 s; `<queries>` para `RecognitionService` en el manifest. En el servicio, el "Hola" pasa a ser escuchar la orden y responder "Entendí: …" o "No te escuché" (temporal, hasta el 2.4; un fallo del reconocedor también dice "No te escuché"). El texto de la orden solo se loguea en builds debuggable; en release, su largo. 66 tests sin fallos; lint sin avisos nuevos.
+
+### Motorola (debug, 2026-12-15, 18:14–18:20)
+
+Reconocedor por defecto: `com.google.android.tts/…GoogleTTSRecognitionService` (Servicios de voz de Google). Sin reconocimiento en el teléfono (`isOnDeviceRecognitionAvailable=false`). Log: `docs/logs/2026-12-15-2.1-stt-motorola.log` (Morgana, el reconocedor, pantalla, red y foco de audio).
+
+| Prueba | Hora | Resultado |
+|---|---|---|
+| Pantalla encendida | 18:17:57 | Bien: "Llama a mi mamá". |
+| Pantalla apagada y bloqueada (apagada a las 18:18:23) | 18:18:25 | Bien: "Llama a mi mamá". El reconocedor de Google usa un contexto de atribución y no lo frena el bloqueo. |
+| Silencio después del beep (pantalla apagada) | 18:18:41 | `NO_MATCH` a 5,3 s de abrir el micrófono → "No te escuché". |
+| Sin datos ni wifi (red perdida a las 18:19:09) | 18:19:14 | `NETWORK` a 5,0 s (`ONLINE_NO_PROGRESS` en el log de Google) → "No te escuché". **Sin red no reconoce.** |
+| Pausar justo después del beep | 18:19:48 | Bien: reconocedor cancelado a 0,44 s de abrir el micrófono, sin errores; reanudado a las 18:19:52, la escucha volvió a abrirse. |
+| Sonidos propios del reconocedor | — | Ninguno (lo informó el usuario). |
+
+Tiempos, en ms:
+
+| | 18:17:57 | 18:18:25 | 18:18:41 | 18:19:14 | 18:19:48 |
+|---|---|---|---|---|---|
+| Detección → empieza la escucha | 197 | 229 | 185 | 165 | 178 |
+| Empieza la escucha → listo para escuchar | 348 | 208 | 192 | 93 | 109 |
+| Terminó de hablar → resultado | 132 | 142 | — | — | — |
+| Resultado → TTS empieza a hablar | 368 | 14 | 389 | 11 | — |
+
+Observaciones:
+- **NF1:** de terminar de hablar a que Morgana empieza a responder, ~0,16–0,5 s.
+- **Hueco del beep:** lo que se dice entre la detección y "listo para escuchar" (258–545 ms) se pierde. Por eso primero el beep y después la orden; decirla de corrido queda en Pendientes.
+- **Foco de audio:** el reconocedor de Google pide `AUDIOFOCUS_GAIN_TRANSIENT_EXCLUSIVE` mientras escucha (visto a las 18:19:14 y 18:19:48): la música se pausa durante la orden. Dato para el ducking (NF6, paso 2.5).
+- Las liberaciones del micrófono sin detección (18:14:52, 18:18:12, 18:20:25) fueron pausas del usuario.
+- La preparación al abrir la app tardó 11,2 s (18:14, en frío): el pendiente del 1.3, sin cambios.
+
+### Samsung (debug, 2026-12-15, 18:53–18:54)
+
+Reconocedor por defecto: el mismo que en el Motorola (`com.google.android.tts/…GoogleTTSRecognitionService`). Instalados además `AiAiSpeechRecognitionService` (`com.google.android.as`) y el de la app de Claude. **Con reconocimiento en el teléfono** (`isOnDeviceRecognitionAvailable=true`), que Morgana todavía no usa. Sin la prueba sin red (no hacía falta repetirla). Log: `docs/logs/2026-12-15-2.1-stt-samsung.log` (sin los logs de nivel del micrófono).
+
+| Prueba | Hora | Resultado |
+|---|---|---|
+| Pantalla encendida | 18:53:27 | Bien: "Llama a mi mamá". |
+| Pantalla apagada y bloqueada (apagada a las 18:53:38) | 18:53:39 | Bien: "Llama a mi mamá". |
+| Silencio después del beep | 18:53:51 | El reconocedor tomó un ruido como voz (`empezó a hablar` a 2,2 s) y terminó en `NO_MATCH` a 3,9 s → "No te escuché". |
+| Pausar justo después del beep | 18:54:11 | Bien: pausa a 0,24 s de abrir el micrófono; reconocedor cancelado y foco de audio devuelto en ~50 ms. Reanudar (18:54:20) abrió el micrófono en 23 ms; Apagar (18:54:25) liberó todo. |
+
+Tiempos, en ms:
+
+| | 18:53:27 | 18:53:39 | 18:53:51 | 18:54:11 |
+|---|---|---|---|---|
+| Detección → empieza la escucha | 197 | 227 | 234 | 229 |
+| Empieza la escucha → listo para escuchar | 155 | 105 | 88 | 80 |
+| Terminó de hablar → resultado | 68 | 99 | — | — |
+| Resultado → TTS empieza a hablar | 118 | 5 | 98 | — |
+
+Observaciones:
+- **NF1:** de terminar de hablar a que Morgana empieza a responder, ~0,1–0,2 s.
+- Hueco del beep: 310–352 ms desde la detección.
+- El reconocedor pide el foco de audio igual que en el Motorola (`req=4`, transitorio exclusivo) y lo devuelve al terminar de escuchar.
+- La preparación al abrir la app tardó 5,0 s (TTS calentado en 2,7 s).
+
+### Conclusión del 2.1
+
+`SpeechRecognizer` con el reconocedor por defecto (Google) funciona desde el servicio en los dos teléfonos, también con la pantalla apagada y bloqueada, y cancela bien al pausar. La respuesta sale a 0,1–0,5 s de terminar de hablar (NF1, objetivo < 2 s). Sin red, el Motorola no reconoce (no tiene reconocimiento en el teléfono); el Samsung sí lo ofrece. Queda en Pendientes.

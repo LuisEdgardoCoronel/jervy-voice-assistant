@@ -13,6 +13,8 @@ import com.luiscoronel.morgana.audio.AndroidSpeaker
 import com.luiscoronel.morgana.audio.BeepPlayer
 import com.luiscoronel.morgana.audio.SpeakerUnavailableException
 import com.luiscoronel.morgana.core.greeting.DayPeriod
+import com.luiscoronel.morgana.core.pipeline.SpeechResult
+import com.luiscoronel.morgana.core.pipeline.SpeechToText
 import com.luiscoronel.morgana.core.pipeline.SpottingWakeWordDetector
 import com.luiscoronel.morgana.core.pipeline.WakeWordDetection
 import com.luiscoronel.morgana.core.pipeline.WakeWordDetector
@@ -39,8 +41,10 @@ import kotlin.time.TimeSource
  * TTS y modelo ya vienen preparados desde la pantalla ([AppContainer.voice]): al activar saluda
  * según la hora y el micrófono se abre cuando termina de hablar. El saludo se dice una sola vez por
  * activación (si se pausa antes de que empiece, se dice al reanudar). Con estado ACTIVE corre el
- * bucle: esperar la palabra clave → beep → "Hola" → volver a esperar.
- * El micrófono se libera al detectar (no se escucha mientras Morgana habla) y al pausar.
+ * bucle: esperar la palabra clave → beep → escuchar la orden → responder → volver a esperar.
+ * Por ahora (paso 2.1, sin parser) la respuesta repite lo que entendió.
+ * El micrófono de la palabra clave se libera al detectar, antes de escuchar la orden; ninguno de los
+ * dos escucha mientras Morgana habla. Al pausar se sueltan los dos.
  *
  * Pausar no detiene el servicio: lo deja vivo y suelta el micrófono, porque Android 14+
  * restringe arrancar un servicio de micrófono desde segundo plano.
@@ -64,6 +68,7 @@ class MorganaService : Service() {
 
     private class Pipeline(
         val detector: WakeWordDetector,
+        val speechToText: SpeechToText,
         val speaker: AndroidSpeaker,
         val beep: BeepPlayer,
     ) : AutoCloseable {
@@ -146,6 +151,7 @@ class MorganaService : Service() {
         pipeline =
             Pipeline(
                 detector = SpottingWakeWordDetector(container.createAudioSource(), voice.spotter),
+                speechToText = container.createSpeechToText(),
                 speaker = voice.speaker,
                 beep = container.createBeepPlayer(),
             )
@@ -195,8 +201,17 @@ class MorganaService : Service() {
     private suspend fun listenLoop(pipeline: Pipeline) {
         while (true) {
             val detection = awaitDetectionWithBeep(pipeline)
+            Log.i(TAG, "Escucha de la orden: empieza a ${detection.detectedAt.elapsedNow().inWholeMilliseconds} ms de la detección")
+            val result = pipeline.speechToText.listen()
+            if (result is SpeechResult.Failed) Log.w(TAG, "STT falló: ${result.reason}")
+            // Temporal (2.1): un fallo del reconocedor también responde "No te escuché".
+            val reply =
+                when (result) {
+                    is SpeechResult.Heard -> getString(R.string.tts_heard, result.text)
+                    SpeechResult.NoSpeech, is SpeechResult.Failed -> getString(R.string.tts_not_heard)
+                }
             try {
-                pipeline.speaker.speak(getString(R.string.tts_hello))
+                pipeline.speaker.speak(reply)
                 Log.i(TAG, "Respuesta terminada a ${detection.detectedAt.elapsedNow().inWholeMilliseconds} ms de la detección")
             } catch (e: SpeakerUnavailableException) {
                 // Una respuesta que falla no es fatal: se vuelve a escuchar.

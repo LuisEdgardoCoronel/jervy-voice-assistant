@@ -1,0 +1,199 @@
+12-15 18:14:27.404 I/Morgana (20621): Modelo de Vosk copiado/verificado en 19 ms
+12-15 18:14:29.163 I/Morgana (20621): TTS inicializado en 1825 ms
+12-15 18:14:29.657 I/Morgana (20621): Modelo de Vosk cargado en 2252 ms
+12-15 18:14:30.862 I/Morgana (20621): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 18:14:37.756 I/Morgana (20621): TTS empezó a hablar a 6891 ms de pedirlo
+12-15 18:14:38.524 I/Morgana (20621): TTS calentado en 7661 ms
+12-15 18:14:38.524 I/Morgana (20621): TTS y modelo preparados en 11231 ms
+12-15 18:14:38.931 I/Morgana (20621): TTS empezó a hablar a 264 ms de pedirlo
+12-15 18:14:41.247 I/Morgana (20621): Saludo terminado a 2636 ms del arranque
+12-15 18:14:41.373 I/Morgana (20621): Micrófono abierto en 74 ms
+12-15 18:14:46.452 I/Morgana (20621): Mic: RMS prom -60.7 dBFS, máx -55.9 dBFS, pico -38.0 dBFS
+12-15 18:14:46.458 I/Morgana (20621): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-15 18:14:51.450 I/Morgana (20621): Mic: RMS prom -56.8 dBFS, máx -51.6 dBFS, pico -39.2 dBFS
+12-15 18:14:51.453 I/Morgana (20621): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-15 18:14:51.499 I/Morgana (20621): Vosk: bloque prom 28 ms, máx 233 ms
+12-15 18:14:52.424 I/Morgana (20621): Mic (parcial, 9 bloques): RMS prom -54.5 dBFS, máx -53.6 dBFS, pico -45.0 dBFS
+12-15 18:14:52.427 I/Morgana (20621): Mic (parcial, 9 bloques): audio 10.90 s en 10.97 s de reloj, atraso mín 74 ms, máx 76 ms, pendiente HW máx 2 de 200 ms
+12-15 18:14:52.427 I/Morgana (20621): Micrófono liberado: stop 70 ms, release 1 ms
+12-15 18:17:53.083 I/Morgana (20621): Micrófono abierto en 47 ms
+12-15 18:17:57.765 I/Morgana (20621): Palabra clave detectada: morgana
+12-15 18:17:57.930 I/Morgana (20621): Beep terminado a 167 ms de la detección
+12-15 18:17:57.948 I/Morgana (20621): Mic (parcial, 47 bloques): RMS prom -48.5 dBFS, máx -36.7 dBFS, pico -24.1 dBFS
+12-15 18:17:57.953 I/Morgana (20621): Mic (parcial, 47 bloques): audio 4.70 s en 4.77 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-15 18:17:57.953 I/Morgana (20621): Micrófono liberado: stop 78 ms, release 7 ms
+12-15 18:17:57.960 I/Morgana (20621): Escucha de la orden: empieza a 197 ms de la detección
+12-15 18:17:57.970 I/Morgana (20621): STT: reconocimiento en el teléfono disponible=false
+12-15 18:17:58.058 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 18:17:58.067 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 18:17:58.072 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 18:17:58.169 I/MediaFocusControl( 1335): requestAudioFocus() from uid/pid 10129/20648 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@a7478fbjmt@d962d18 callingPack=com.google.android.tts req=4 flags=0x0 sdk=36
+12-15 18:17:58.318 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 18:17:58.323 I/Morgana (20621): STT: listo para escuchar a 348 ms
+12-15 18:17:59.167 I/RecognitionServiceImpl(20648): RecognitionService#onStartOfSpeech
+12-15 18:17:59.169 I/Morgana (20621): STT: empezó a hablar a 1195 ms
+12-15 18:18:01.271 I/RecognitionServiceImpl(20648): RecognitionService#onEndOfSpeech
+12-15 18:18:01.272 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 18:18:01.274 I/Morgana (20621): STT: terminó de hablar a 3300 ms
+12-15 18:18:01.296 I/MediaFocusControl( 1335): abandonAudioFocus() from uid/pid 10129/20648 clientId=android.media.AudioManager@a7478fbjmt@d962d18
+12-15 18:18:01.404 I/RecognitionServiceImpl(20648): RecognitionService#onEndRecognitionSession
+12-15 18:18:01.407 I/Morgana (20621): STT: resultado a 3432 ms (132 ms después de terminar de hablar): "Llama a mi mamá"
+12-15 18:18:01.781 I/Morgana (20621): TTS empezó a hablar a 368 ms de pedirlo
+12-15 18:18:04.039 I/Morgana (20621): Respuesta terminada a 6276 ms de la detección
+12-15 18:18:04.174 I/Morgana (20621): Micrófono abierto en 84 ms
+12-15 18:18:09.146 I/Morgana (20621): Vosk: bloque prom 29 ms, máx 293 ms
+12-15 18:18:09.252 I/Morgana (20621): Mic: RMS prom -61.6 dBFS, máx -58.3 dBFS, pico -38.8 dBFS
+12-15 18:18:09.255 I/Morgana (20621): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-15 18:18:12.228 I/Morgana (20621): Mic (parcial, 29 bloques): RMS prom -60.5 dBFS, máx -56.1 dBFS, pico -45.5 dBFS
+12-15 18:18:12.232 I/Morgana (20621): Mic (parcial, 29 bloques): audio 7.90 s en 7.97 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-15 18:18:12.232 I/Morgana (20621): Micrófono liberado: stop 72 ms, release 2 ms
+12-15 18:18:14.939 I/PowerManagerService( 1335): Going to sleep due to power_button (uid 1000)...
+12-15 18:18:15.807 I/wm_set_keyguard_shown( 1335): [0,1,0,setKeyguardShown]
+12-15 18:18:15.862 I/screen_toggled( 1335): 0
+12-15 18:18:15.976 I/wm_set_keyguard_shown( 1335): [1,1,0,setKeyguardShown]
+12-15 18:18:16.011 I/PowerManagerService( 1335): Waking up from Dozing (uid=1000, reason=WAKE_REASON_POWER_BUTTON, details=android.policy:POWER)...
+12-15 18:18:16.019 I/screen_toggled( 1335): 1
+12-15 18:18:16.191 I/wm_set_keyguard_shown( 1335): [1,0,0,setKeyguardShown]
+12-15 18:18:21.210 I/Morgana (20621): Micrófono abierto en 47 ms
+12-15 18:18:23.456 I/PowerManagerService( 1335): Going to sleep due to power_button (uid 1000)...
+12-15 18:18:23.879 I/wm_set_keyguard_shown( 1335): [1,1,0,setKeyguardShown]
+12-15 18:18:23.920 I/screen_toggled( 1335): 0
+12-15 18:18:25.083 I/Morgana (20621): Palabra clave detectada: morgana
+12-15 18:18:25.258 I/Morgana (20621): Beep terminado a 176 ms de la detección
+12-15 18:18:25.293 I/Morgana (20621): Mic (parcial, 39 bloques): RMS prom -49.1 dBFS, máx -39.8 dBFS, pico -26.6 dBFS
+12-15 18:18:25.299 I/Morgana (20621): Mic (parcial, 39 bloques): audio 3.90 s en 4.00 s de reloj, atraso mín 68 ms, máx 112 ms, pendiente HW máx 43 de 200 ms
+12-15 18:18:25.300 I/Morgana (20621): Micrófono liberado: stop 75 ms, release 3 ms
+12-15 18:18:25.309 I/Morgana (20621): Escucha de la orden: empieza a 229 ms de la detección
+12-15 18:18:25.349 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 18:18:25.357 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 18:18:25.361 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 18:18:25.387 I/MediaFocusControl( 1335): requestAudioFocus() from uid/pid 10129/20648 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@a7478fbjmt@d59d3d0 callingPack=com.google.android.tts req=4 flags=0x0 sdk=36
+12-15 18:18:25.522 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 18:18:25.524 I/Morgana (20621): STT: listo para escuchar a 208 ms
+12-15 18:18:26.568 I/RecognitionServiceImpl(20648): RecognitionService#onStartOfSpeech
+12-15 18:18:26.572 I/Morgana (20621): STT: empezó a hablar a 1256 ms
+12-15 18:18:28.602 I/RecognitionServiceImpl(20648): RecognitionService#onEndOfSpeech
+12-15 18:18:28.604 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 18:18:28.605 I/Morgana (20621): STT: terminó de hablar a 3289 ms
+12-15 18:18:28.625 I/MediaFocusControl( 1335): abandonAudioFocus() from uid/pid 10129/20648 clientId=android.media.AudioManager@a7478fbjmt@d59d3d0
+12-15 18:18:28.746 I/RecognitionServiceImpl(20648): RecognitionService#onEndRecognitionSession
+12-15 18:18:28.748 I/Morgana (20621): STT: resultado a 3432 ms (142 ms después de terminar de hablar): "Llama a mi mamá"
+12-15 18:18:28.770 I/Morgana (20621): TTS empezó a hablar a 14 ms de pedirlo
+12-15 18:18:31.072 I/Morgana (20621): Respuesta terminada a 5991 ms de la detección
+12-15 18:18:31.180 I/Morgana (20621): Micrófono abierto en 60 ms
+12-15 18:18:34.568 I/Morgana (20621): Vosk: bloque prom 26 ms, máx 110 ms
+12-15 18:18:36.264 I/Morgana (20621): Mic: RMS prom -63.5 dBFS, máx -60.0 dBFS, pico -49.5 dBFS
+12-15 18:18:36.274 I/Morgana (20621): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-15 18:18:41.224 I/Morgana (20621): Palabra clave detectada: morgana
+12-15 18:18:41.259 I/Morgana (20621): Mic: RMS prom -52.6 dBFS, máx -40.9 dBFS, pico -28.7 dBFS
+12-15 18:18:41.267 I/Morgana (20621): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-15 18:18:41.339 I/Morgana (20621): Micrófono liberado: stop 65 ms, release 3 ms
+12-15 18:18:41.399 I/Morgana (20621): Beep terminado a 180 ms de la detección
+12-15 18:18:41.405 I/Morgana (20621): Escucha de la orden: empieza a 185 ms de la detección
+12-15 18:18:41.442 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 18:18:41.447 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 18:18:41.451 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 18:18:41.470 I/MediaFocusControl( 1335): requestAudioFocus() from uid/pid 10129/20648 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@a7478fbjmt@59f7624 callingPack=com.google.android.tts req=4 flags=0x0 sdk=36
+12-15 18:18:41.610 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 18:18:41.614 I/Morgana (20621): STT: listo para escuchar a 192 ms
+12-15 18:18:46.613 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 18:18:46.632 I/MediaFocusControl( 1335): abandonAudioFocus() from uid/pid 10129/20648 clientId=android.media.AudioManager@a7478fbjmt@59f7624
+12-15 18:18:46.726 W/RecognitionServiceImpl(20648): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 18:18:46.731 I/Morgana (20621): STT: error NO_MATCH a 5310 ms
+12-15 18:18:47.127 I/Morgana (20621): TTS empezó a hablar a 389 ms de pedirlo
+12-15 18:18:48.359 I/Morgana (20621): Respuesta terminada a 7139 ms de la detección
+12-15 18:18:48.481 I/Morgana (20621): Micrófono abierto en 73 ms
+12-15 18:18:51.903 I/Morgana (20621): Vosk: bloque prom 29 ms, máx 177 ms
+12-15 18:18:53.566 I/Morgana (20621): Mic: RMS prom -59.2 dBFS, máx -54.0 dBFS, pico -45.6 dBFS
+12-15 18:18:53.581 I/Morgana (20621): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-15 18:18:57.697 I/PowerManagerService( 1335): Waking up from Dozing (uid=1000, reason=WAKE_REASON_POWER_BUTTON, details=android.policy:POWER)...
+12-15 18:18:57.703 I/screen_toggled( 1335): 1
+12-15 18:18:57.749 I/wm_set_keyguard_shown( 1335): [1,0,0,setKeyguardShown]
+12-15 18:18:58.556 I/Morgana (20621): Mic: RMS prom -57.8 dBFS, máx -51.1 dBFS, pico -29.3 dBFS
+12-15 18:18:58.559 I/Morgana (20621): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 73 ms, máx 79 ms, pendiente HW máx 7 de 200 ms
+12-15 18:19:01.928 I/Morgana (20621): Vosk: bloque prom 29 ms, máx 204 ms
+12-15 18:19:03.559 I/Morgana (20621): Mic: RMS prom -60.4 dBFS, máx -51.9 dBFS, pico -40.1 dBFS
+12-15 18:19:03.567 I/Morgana (20621): Mic: audio 15.00 s en 15.07 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-15 18:19:03.760 I/wm_set_keyguard_shown( 1335): [1,0,1,keyguardGoingAway]
+12-15 18:19:03.872 I/wm_set_keyguard_shown( 1335): [0,0,1,setKeyguardShown]
+12-15 18:19:08.562 I/Morgana (20621): Mic: RMS prom -60.0 dBFS, máx -57.4 dBFS, pico -45.5 dBFS
+12-15 18:19:08.565 I/Morgana (20621): Mic: audio 20.00 s en 20.07 s de reloj, atraso mín 73 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-15 18:19:09.968 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():112 onNetworkLost: networkState = NO_CONNECTION, isAirplaneModeOn = false
+12-15 18:19:09.968 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():112 onNetworkLost: networkState = NO_CONNECTION, isAirplaneModeOn = false
+12-15 18:19:09.969 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():112 onNetworkLost: networkState = NO_CONNECTION, isAirplaneModeOn = false
+12-15 18:19:11.948 I/Morgana (20621): Vosk: bloque prom 26 ms, máx 207 ms
+12-15 18:19:13.557 I/Morgana (20621): Mic: RMS prom -50.9 dBFS, máx -37.3 dBFS, pico -26.5 dBFS
+12-15 18:19:13.559 I/Morgana (20621): Mic: audio 25.00 s en 25.07 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 2 de 200 ms
+12-15 18:19:14.498 I/Morgana (20621): Palabra clave detectada: morgana
+12-15 18:19:14.623 I/Morgana (20621): Mic (parcial, 10 bloques): RMS prom -45.0 dBFS, máx -40.4 dBFS, pico -27.1 dBFS
+12-15 18:19:14.626 I/Morgana (20621): Mic (parcial, 10 bloques): audio 26.00 s en 26.07 s de reloj, atraso mín 73 ms, máx 74 ms, pendiente HW máx 2 de 200 ms
+12-15 18:19:14.626 I/Morgana (20621): Micrófono liberado: stop 65 ms, release 0 ms
+12-15 18:19:14.658 I/Morgana (20621): Beep terminado a 164 ms de la detección
+12-15 18:19:14.660 I/Morgana (20621): Escucha de la orden: empieza a 165 ms de la detección
+12-15 18:19:14.674 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 18:19:14.676 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 18:19:14.678 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 18:19:14.685 I/MediaFocusControl( 1335): requestAudioFocus() from uid/pid 10129/20648 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@a7478fbjmt@88b668 callingPack=com.google.android.tts req=4 flags=0x0 sdk=36
+12-15 18:19:14.755 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 18:19:14.757 I/Morgana (20621): STT: listo para escuchar a 93 ms
+12-15 18:19:19.703 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 18:19:19.713 W/RecognitionServiceImpl(20648): Speech recognition error type ONLINE_NO_PROGRESS with error code -1
+12-15 18:19:19.714 I/MediaFocusControl( 1335): abandonAudioFocus() from uid/pid 10129/20648 clientId=android.media.AudioManager@a7478fbjmt@88b668
+12-15 18:19:19.719 I/Morgana (20621): STT: error NETWORK a 5054 ms
+12-15 18:19:19.724 W/Morgana (20621): STT falló: NETWORK
+12-15 18:19:19.738 I/Morgana (20621): TTS empezó a hablar a 11 ms de pedirlo
+12-15 18:19:21.036 I/Morgana (20621): Respuesta terminada a 6541 ms de la detección
+12-15 18:19:21.129 I/Morgana (20621): Micrófono abierto en 49 ms
+12-15 18:19:26.205 I/Morgana (20621): Mic: RMS prom -60.4 dBFS, máx -55.4 dBFS, pico -44.0 dBFS
+12-15 18:19:26.207 I/Morgana (20621): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 73 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-15 18:19:28.644 I/Morgana (20621): Vosk: bloque prom 23 ms, máx 136 ms
+12-15 18:19:31.206 I/Morgana (20621): Mic: RMS prom -55.2 dBFS, máx -47.6 dBFS, pico -38.1 dBFS
+12-15 18:19:31.210 I/Morgana (20621): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-15 18:19:31.676 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-15 18:19:31.699 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-15 18:19:31.774 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-15 18:19:36.214 I/Morgana (20621): Mic: RMS prom -59.4 dBFS, máx -54.9 dBFS, pico -40.9 dBFS
+12-15 18:19:36.224 I/Morgana (20621): Mic: audio 15.00 s en 15.08 s de reloj, atraso mín 73 ms, máx 83 ms, pendiente HW máx 10 de 200 ms
+12-15 18:19:38.611 I/Morgana (20621): Vosk: bloque prom 28 ms, máx 216 ms
+12-15 18:19:41.215 I/Morgana (20621): Mic: RMS prom -60.9 dBFS, máx -58.7 dBFS, pico -48.0 dBFS
+12-15 18:19:41.225 I/Morgana (20621): Mic: audio 20.00 s en 20.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-15 18:19:46.204 I/Morgana (20621): Mic: RMS prom -60.2 dBFS, máx -54.5 dBFS, pico -43.2 dBFS
+12-15 18:19:46.207 I/Morgana (20621): Mic: audio 25.00 s en 25.07 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-15 18:19:48.188 I/Morgana (20621): Palabra clave detectada: morgana
+12-15 18:19:48.293 I/Morgana (20621): Mic (parcial, 20 bloques): RMS prom -46.6 dBFS, máx -40.1 dBFS, pico -28.2 dBFS
+12-15 18:19:48.301 I/Morgana (20621): Mic (parcial, 20 bloques): audio 27.00 s en 27.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-15 18:19:48.301 I/Morgana (20621): Micrófono liberado: stop 75 ms, release 2 ms
+12-15 18:19:48.362 I/Morgana (20621): Beep terminado a 176 ms de la detección
+12-15 18:19:48.364 I/Morgana (20621): Escucha de la orden: empieza a 178 ms de la detección
+12-15 18:19:48.386 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 18:19:48.388 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 18:19:48.390 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 18:19:48.402 I/MediaFocusControl( 1335): requestAudioFocus() from uid/pid 10129/20648 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@a7478fbjmt@57d7cc5 callingPack=com.google.android.tts req=4 flags=0x0 sdk=36
+12-15 18:19:48.479 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 18:19:48.480 I/Morgana (20621): STT: listo para escuchar a 109 ms
+12-15 18:19:48.821 I/RecognitionServiceImpl(20648): RecognitionService#onCancel
+12-15 18:19:48.822 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 18:19:48.831 W/RecognitionServiceImpl(20648): Speech recognition error type CANCELLED with error code -1
+12-15 18:19:48.832 I/MediaFocusControl( 1335): abandonAudioFocus() from uid/pid 10129/20648 clientId=android.media.AudioManager@a7478fbjmt@57d7cc5
+12-15 18:19:52.178 I/Morgana (20621): Micrófono abierto en 19 ms
+12-15 18:19:52.828 I/Morgana (20621): Vosk: bloque prom 29 ms, máx 172 ms
+12-15 18:19:57.271 I/Morgana (20621): Mic: RMS prom -60.4 dBFS, máx -57.9 dBFS, pico -48.4 dBFS
+12-15 18:19:57.283 I/Morgana (20621): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 80 ms, máx 85 ms, pendiente HW máx 5 de 200 ms
+12-15 18:20:02.271 I/Morgana (20621): Mic: RMS prom -59.5 dBFS, máx -51.3 dBFS, pico -33.7 dBFS
+12-15 18:20:02.284 I/Morgana (20621): Mic: audio 10.00 s en 10.08 s de reloj, atraso mín 80 ms, máx 84 ms, pendiente HW máx 5 de 200 ms
+12-15 18:20:02.820 I/Morgana (20621): Vosk: bloque prom 29 ms, máx 161 ms
+12-15 18:20:07.271 I/Morgana (20621): Mic: RMS prom -58.0 dBFS, máx -50.1 dBFS, pico -30.9 dBFS
+12-15 18:20:07.282 I/Morgana (20621): Mic: audio 15.00 s en 15.08 s de reloj, atraso mín 80 ms, máx 86 ms, pendiente HW máx 6 de 200 ms
+12-15 18:20:12.270 I/Morgana (20621): Mic: RMS prom -57.5 dBFS, máx -55.1 dBFS, pico -39.2 dBFS
+12-15 18:20:12.285 I/Morgana (20621): Mic: audio 20.00 s en 20.08 s de reloj, atraso mín 81 ms, máx 85 ms, pendiente HW máx 5 de 200 ms
+12-15 18:20:12.774 I/Morgana (20621): Vosk: bloque prom 29 ms, máx 201 ms
+12-15 18:20:17.265 I/Morgana (20621): Mic: RMS prom -48.0 dBFS, máx -36.6 dBFS, pico -26.3 dBFS
+12-15 18:20:17.272 I/Morgana (20621): Mic: audio 25.00 s en 25.08 s de reloj, atraso mín 80 ms, máx 85 ms, pendiente HW máx 5 de 200 ms
+12-15 18:20:22.261 I/Morgana (20621): Mic: RMS prom -57.3 dBFS, máx -48.7 dBFS, pico -30.2 dBFS
+12-15 18:20:22.264 I/Morgana (20621): Mic: audio 30.00 s en 30.08 s de reloj, atraso mín 80 ms, máx 85 ms, pendiente HW máx 4 de 200 ms
+12-15 18:20:22.820 I/Morgana (20621): Vosk: bloque prom 30 ms, máx 184 ms
+12-15 18:20:25.558 I/Morgana (20621): Mic (parcial, 32 bloques): RMS prom -55.1 dBFS, máx -41.8 dBFS, pico -25.1 dBFS
+12-15 18:20:25.567 I/Morgana (20621): Mic (parcial, 32 bloques): audio 33.20 s en 33.28 s de reloj, atraso mín 80 ms, máx 85 ms, pendiente HW máx 4 de 200 ms
+12-15 18:20:25.567 I/Morgana (20621): Micrófono liberado: stop 87 ms, release 1 ms
+12-15 18:20:25.845 I/adbd    (  842): adbd service requested 'shell,v2,TERM=xterm-256color:export ANDROID_LOG_TAGS="''"; exec logcat '-d' '-v' 'time' '-s' 'Morgana:V''
+12-15 18:20:27.478 I/Morgana (20621): TTS y modelo liberados en 1306 ms (TTS 3 ms)
