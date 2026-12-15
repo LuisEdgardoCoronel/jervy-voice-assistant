@@ -432,3 +432,9 @@ Solo `:core`, sin pruebas en el teléfono (el servicio todavía no usa el parser
 
 Corpus `core/src/test/resources/frases.txt`, revisado por el usuario: 58 frases (16 `Pause`, 17 `Stop`, 25 `Unknown`), todas bien. `CommandCorpusTest` informa juntas todas las frases que fallan: comprobado cambiando dos esperados a mano ("2 de 58 frases fallaron", con la línea de cada una) y restaurando el archivo. 78 tests sin fallos (12 nuevos en `:core`: 5 del normalizador, 6 del parser y el del corpus); lint sin avisos nuevos.
 
+## 2.2a, máquina de estados en `:core` (2026-12-15)
+
+Solo `:core`, sin pruebas en el teléfono (nadie la usa todavía: 2.2b y 2.2c). `AssistantStateMachine.next(estado, evento)` devuelve `Transition.Accepted` o `Transition.Rejected` (el evento no corresponde a la fase; el estado no cambia).
+
+`AssistantStateMachineTest`, 18 tests, todos bien: camino normal (preparar → saludar → palabra clave → orden → hablar → esperar); R9 (no entendió → habla → reintento; falla de nuevo → espera la palabra clave; entiende en el reintento; cada palabra clave nueva tiene su reintento); pausa desde cada una de las seis fases, con la orden en curso descartada; Reanudar a PREPARING, GREETING o WAITING_FOR_WAKE_WORD; saludo una sola vez (pausa antes del saludo lo deja pendiente, pausa durante el saludo no lo repite); eventos rechazados (palabra clave en pausa, mientras habla o mientras escucha la orden; pausar en pausa; reanudar sin pausa; preparar dos veces; eventos del pipeline fuera de su fase). 96 tests sin fallos en total; lint sin avisos nuevos.
+
