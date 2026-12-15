@@ -337,3 +337,26 @@ Sin cambios en la app. Scripts nuevos: `tools/sesion.sh` y `tools/cortes.sh`. So
 | `cortes.sh` sobre un log armado a mano | Detecta un hueco de 300 s, un silencio digital, un proceso nuevo y el fin con el micrófono abierto. |
 
 Pendiente: probar `sesion.sh` en el Samsung (no estaba conectado), en el 1.3-1.
+
+### 1.3-1, línea de base en la mesa (2026-12-15)
+
+Release (R8, firmado con la clave de debug), sin cambios desde el 2c-2: instalado a las 16:23 en el Motorola y a las 16:32 en el Samsung. Teléfonos enchufados por USB, en la mesa, sin música ni Bluetooth, en un ambiente callado. Tandas de 20 "Morgana" con `ronda.sh final2 … intentos`, a ~30 cm y a ~2 m. El Samsung, con el ahorro de energía desactivado durante las tandas.
+
+| | Motorola 30 cm | Motorola 2 m | Samsung 30 cm | Samsung 2 m |
+|---|---|---|---|---|
+| **Aciertos al primer intento** | **19/20** | **18/20** | **19/20** | **16/20** |
+| Los que no detectó (final de Vosk) | "órgano" | "morgan" ×2 (repetidos, y ahí detectó) | "gana", "morena" | "morgan" ×2, "órgano", "organizamos" |
+| Beep terminado (mín / mediana / máx, ms) | 163 / 169 / 179 | 159 / 168 / 180 | 196 / 231 / 255 | 196 / 209 / 263 |
+| Respuesta terminada (ms) | 873 / 944 / 968 | 882 / 932 / 988 | 877 / 949 / 970 | 868 / 900 / 984 |
+| Voz al detectar (mediana del máx, dBFS) | −49 | −49 | −45 | −49 |
+| Ruido de fondo (mediana del RMS prom, dBFS) | −62 | −58 | −56 | −56 |
+
+- Sin desbordes, cortes ni detecciones fuera de las tandas.
+- **El "morgan" del Motorola:** a 30 cm no apareció (19/20, el 8/10 del 2c-1 no se repitió), pero a 2 m dio los dos fallos. En el Samsung también aparece a 2 m. Todos los fallos son palabras de la gramática (distractoras) que le ganaron a la clave, no silencios: con la voz más débil, Vosk se queda con la distractora más parecida.
+- **Distancia:** el Motorola tiene control automático de ganancia y el Samsung no (visto en el spike). La voz llega al Motorola a −49 dBFS a 30 cm y a 2 m; al Samsung le llega ~5 dB más baja a 2 m y baja la tasa (16/20). Dato para el auto (1.3-4), donde el teléfono queda a ~50 cm–1 m.
+- **Preparación lenta en el Motorola:** 11,6 s a las 16:38 (TTS calentado en 9,2 s) y 10,7 s a las 17:28 (8,3 s), después de ~15–25 min sin abrir la app; 7,4 s a las 17:02, con la app abierta 20 min antes. Va al pendiente del TTS frío (1.3-2).
+- **Tanda interrumpida:** la primera de 2 m del Motorola (17:02–17:03, 4 detecciones, "morgan" y "gana") se cortó por una llamada y se descartó. Morgana estaba apagada durante la llamada (Apagar a las 17:03:25).
+- **Buffer de logcat del Samsung:** 5 MiB que cubren ~20 min (el sistema escribe mucho). Al `fin` ya no tenía la tanda de 30 cm; el log de la sesión se armó con una copia en vivo (`adb logcat -s Morgana` a un archivo) más lo que quedaba en el buffer. Para las pruebas de batería del 1.3-2 (desenchufado) el usuario autorizó `adb logcat -G 16M` en el Samsung.
+- `cortes.sh` marcó un `PROCESO NUEVO` en el Samsung (16:59:37) que no es un corte: después del Apagar de las 16:38 el sistema congeló el proceso (`am_freeze` 16:39:42) y lo descartó (`am_proc_died` 16:50:50) ya sin servicio. Arreglo propuesto: no contarlo como problema si antes hubo un Apagar.
+
+Logs: `docs/logs/2026-12-15-1.3-1-mesa-motorola.log` (30 cm), `docs/logs/2026-12-15-1.3-1-mesa-2m-motorola.log` (2 m, con la tanda interrumpida) y `docs/logs/2026-12-15-1.3-1-mesa-samsung.log` (las dos tandas), cada uno con su `-estado.txt`.

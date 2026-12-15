@@ -1,0 +1,75 @@
+Sesión: 1.3-1 mesa 2m (motorola, ZT3229NHLB)
+
+== INICIO — teléfono: 2026-12-15 16:58:53
+-- Batería
+  AC powered: false
+  USB powered: true
+  level: 94
+  temperature: 301
+  ahorro de energía (low_power): 0
+-- Restricciones de la app
+  standby bucket: 10  (10 activa, 20 de trabajo, 30 frecuente, 40 rara, 45 restringida)
+  exceptuada de la optimización de batería: no
+  mScreenOn=true
+  mCharging=true
+  mState=ACTIVE mLightState=ACTIVE
+  Uid mode: RECORD_AUDIO: foreground
+  RECORD_AUDIO: allow; time=+18m10s272ms ago; duration=+85ms
+-- Servicio y proceso
+  PID: 15001
+  (sin servicio)
+-- Audio
+  Actual mode = MODE_NORMAL
+  mBluetoothName=null
+  mBtScoOnByApp=false
+  Active communication device: AudioDeviceAttributes: role:output type:bt_a2dp 
+  últimas grabaciones de la app:
+    12-15 16:40:41:183 rec update riid:5335 uid:10355 session:8617 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 16:40:42:551 rec stop riid:5335 uid:10355 session:8617 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 16:40:43:490 rec update riid:5351 uid:10355 session:8633 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 16:40:43:995 rec stop riid:5351 uid:10355 session:8633 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+
+== FIN — teléfono: 2026-12-15 17:31:18
+-- Batería
+  AC powered: false
+  USB powered: true
+  level: 95
+  temperature: 307
+  ahorro de energía (low_power): 0
+-- Restricciones de la app
+  standby bucket: 10  (10 activa, 20 de trabajo, 30 frecuente, 40 rara, 45 restringida)
+  exceptuada de la optimización de batería: no
+  mScreenOn=true
+  mCharging=true
+  mState=ACTIVE mLightState=ACTIVE
+  Uid mode: RECORD_AUDIO: foreground
+  RECORD_AUDIO: allow; time=+22s570ms ago; duration=+151ms
+-- Servicio y proceso
+  PID: 15001
+  (sin servicio)
+-- Audio
+  Actual mode = MODE_NORMAL
+  mBluetoothName=null
+  mBtScoOnByApp=false
+  Active communication device: AudioDeviceAttributes: role:output type:bt_a2dp 
+  últimas grabaciones de la app:
+    12-15 17:30:50:817 rec update riid:5767 uid:10355 session:9105 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 17:30:53:198 rec stop riid:5767 uid:10355 session:9105 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 17:30:54:183 rec update riid:5783 uid:10355 session:9121 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 17:30:57:173 rec stop riid:5783 uid:10355 session:9121 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+
+-- Buffer de logcat (main): empieza a las 12-15 07:43:53.004
+-- Eventos del sistema de la app (am_*), del buffer events
+
+-- Cortes (tools/cortes.sh)
+  MARCA          16:58:53  SESIÓN INICIO 1.3-1 mesa 2m
+  MARCA          17:02:15  1.3-1 2m: INTENTOS
+  MARCA          17:03:12  1.3-1 2m: FIN
+  MIC SUELTO     17:03:25  micrófono liberado sin detección (pausa, cierre o error)
+  MARCA          17:29:24  1.3-1 2m: INTENTOS
+  MARCA          17:30:55  1.3-1 2m: FIN
+  MIC SUELTO     17:30:57  micrófono liberado sin detección (pausa, cierre o error)
+  MARCA          17:31:18  SESIÓN FIN 1.3-1 mesa 2m
+
+Detecciones: 24 · finales "morgan": 3 · problemas: 0 (umbral 15 s)
+Sin cortes detectados.

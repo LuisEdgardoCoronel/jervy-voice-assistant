@@ -1,0 +1,150 @@
+Sesión: 1.3-1 mesa (samsung, RFCW91LFNTV)
+
+== INICIO — teléfono: 2026-12-15 16:33:03
+-- Batería
+  AC powered: false
+  USB powered: true
+  level: 36
+  temperature: 283
+  ahorro de energía (low_power): 1
+-- Restricciones de la app
+  standby bucket: 30  (10 activa, 20 de trabajo, 30 frecuente, 40 rara, 45 restringida)
+  exceptuada de la optimización de batería: no
+  mScreenOn=false
+  mCharging=true
+  mState=ACTIVE mLightState=ACTIVE
+  RECORD_AUDIO: foreground
+  RECORD_AUDIO: allow; time=+1h4m51s161ms ago; duration=+925ms
+-- Servicio y proceso
+  PID: 
+  (sin servicio)
+-- Audio
+  Actual mode = MODE_NORMAL
+  mBluetoothName=sanag C16S
+  mBtScoOnByApp=false
+  Active communication device: AudioDeviceAttributes: role:output type:earpiece  name:SM-A346M profiles:[{ENCODING_PCM_16BIT, sampling rates=[48000], channel masks=0x04, encapsulation type=0}] descriptors:[]
+  12-08 01:56:47:644 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 32439
+  12-08 01:59:10:611 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 6252
+  12-08 19:08:51:919 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 28646
+  12-08 19:23:53:282 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 25819
+  12-08 21:44:11:667 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 10550
+  12-09 15:39:20:088 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 17237
+  12-09 16:48:03:840 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 11710
+  12-09 21:13:18:186 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 18674
+  12-09 21:51:55:429 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 2227
+  12-10 01:05:09:263 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 8304
+  12-10 16:31:29:385 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 11895
+  12-10 21:21:59:726 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 29064
+  12-10 22:29:13:309 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 7042
+  12-11 01:11:39:184 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 10006
+  12-11 17:10:01:740 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 19657
+  12-11 21:08:52:511 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 29772
+  12-11 22:34:44:960 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 5255
+  12-11 22:44:25:388 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 13411
+  12-11 23:05:33:029 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 31285
+  12-12 02:27:56:491 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 858
+  12-12 14:19:26:495 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 16454
+  12-12 23:00:56:446 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 3948
+  12-12 23:04:55:751 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 7666
+  12-12 23:09:20:593 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 13332
+  12-13 17:05:00:636 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 22001
+  12-13 21:15:14:560 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 16274
+  12-13 21:29:59:934 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 29679
+  12-14 00:20:44:844 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 21832
+  12-14 16:26:02:326 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 25103
+  12-14 21:12:12:300 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 8121
+  12-15 00:59:13:516 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 24064
+  12-15 14:43:52:093 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 4450
+  últimas grabaciones de la app:
+    12-15 15:28:05:871 rec update riid:366239 uid:10130 session:406753 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 15:28:08:622 rec stop riid:366239 uid:10130 session:406753 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 15:28:09:517 rec update riid:366255 uid:10130 session:406769 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 15:28:14:045 rec stop riid:366255 uid:10130 session:406769 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+
+== FIN — teléfono: 2026-12-15 17:04:28
+-- Batería
+  AC powered: false
+  USB powered: true
+  level: 37
+  temperature: 305
+  ahorro de energía (low_power): 0
+-- Restricciones de la app
+  standby bucket: 10  (10 activa, 20 de trabajo, 30 frecuente, 40 rara, 45 restringida)
+  exceptuada de la optimización de batería: no
+  mScreenOn=true
+  mCharging=true
+  mState=ACTIVE mLightState=ACTIVE
+  RECORD_AUDIO: foreground
+  RECORD_AUDIO: allow; time=+3m4s621ms ago; duration=+40s490ms
+-- Servicio y proceso
+  PID: 6548
+  (sin servicio)
+-- Audio
+  Actual mode = MODE_NORMAL
+  mBluetoothName=sanag C16S
+  mBtScoOnByApp=false
+  Active communication device: AudioDeviceAttributes: role:output type:earpiece  name:SM-A346M profiles:[{ENCODING_PCM_16BIT, sampling rates=[48000], channel masks=0x04, encapsulation type=0}] descriptors:[]
+  12-08 01:56:47:644 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 32439
+  12-08 01:59:10:611 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 6252
+  12-08 19:08:51:919 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 28646
+  12-08 19:23:53:282 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 25819
+  12-08 21:44:11:667 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 10550
+  12-09 15:39:20:088 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 17237
+  12-09 16:48:03:840 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 11710
+  12-09 21:13:18:186 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 18674
+  12-09 21:51:55:429 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 2227
+  12-10 01:05:09:263 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 8304
+  12-10 16:31:29:385 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 11895
+  12-10 21:21:59:726 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 29064
+  12-10 22:29:13:309 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 7042
+  12-11 01:11:39:184 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 10006
+  12-11 17:10:01:740 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 19657
+  12-11 21:08:52:511 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 29772
+  12-11 22:34:44:960 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 5255
+  12-11 22:44:25:388 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 13411
+  12-11 23:05:33:029 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 31285
+  12-12 02:27:56:491 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 858
+  12-12 14:19:26:495 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 16454
+  12-12 23:00:56:446 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 3948
+  12-12 23:04:55:751 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 7666
+  12-12 23:09:20:593 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 13332
+  12-13 17:05:00:636 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 22001
+  12-13 21:15:14:560 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 16274
+  12-13 21:29:59:934 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 29679
+  12-14 00:20:44:844 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 21832
+  12-14 16:26:02:326 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 25103
+  12-14 21:12:12:300 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 8121
+  12-15 00:59:13:516 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 24064
+  12-15 14:43:52:093 setBluetoothScoOn update mBtScoOnByApp = false uid = 10427 pid = 4450
+  últimas grabaciones de la app:
+    12-15 17:01:21:304 rec update riid:367055 uid:10130 session:407849 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 17:01:23:525 rec stop riid:367055 uid:10130 session:407849 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 17:01:24:305 rec start riid:367071 uid:10130 session:407865 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+    12-15 17:02:04:791 rec stop riid:367071 uid:10130 session:407865 src:VOICE_RECOGNITION not silenced pack:com.luiscoronel.morgana
+
+AVISO: el buffer de logcat ya no tiene la marca de inicio: se perdió el principio de la sesión (el log guardado empieza a las 12-15 16:59:37.791).
+-- Buffer de logcat (main): empieza a las 12-15 16:47:43.429
+-- Eventos del sistema de la app (am_*), del buffer events
+  12-15 16:34:28.028 I/am_proc_start( 2006): [0,21227,10130,com.luiscoronel.morgana,activelaunch,{com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity}]
+  12-15 16:34:35.440 I/am_foreground_service_start( 2006): [0,com.luiscoronel.morgana/.system.MorganaService,1,PROC_STATE_TOP,36,36,0,0,0,1,UNKNOWN,128]
+  12-15 16:38:01.610 I/am_foreground_service_stop( 2006): [0,com.luiscoronel.morgana/.system.MorganaService,1,PROC_STATE_TOP,36,36,0,0,206169,1,STOP_FOREGROUND,128]
+  12-15 16:39:42.889 I/am_freeze( 2006): [21227,com.luiscoronel.morgana]
+  12-15 16:50:50.532 I/am_unfreeze( 2006): [21227,com.luiscoronel.morgana,17]
+  12-15 16:50:50.571 I/am_proc_died( 2006): [0,21227,com.luiscoronel.morgana,910,18,236,1514]
+  12-15 16:59:37.279 I/am_proc_start( 2006): [0,6548,10130,com.luiscoronel.morgana,activelaunch,{com.luiscoronel.morgana/com.luiscoronel.morgana.MainActivity}]
+  12-15 16:59:41.698 I/am_foreground_service_start( 2006): [0,com.luiscoronel.morgana/.system.MorganaService,1,PROC_STATE_TOP,36,36,0,0,0,1,UNKNOWN,128]
+  12-15 17:02:04.591 I/am_foreground_service_stop( 2006): [0,com.luiscoronel.morgana/.system.MorganaService,1,PROC_STATE_TOP,36,36,0,0,142891,1,STOP_FOREGROUND,128]
+
+-- Cortes (tools/cortes.sh)
+  MARCA          16:59:41  onStartCommand action=com.luiscoronel.morgana.action.START
+  MARCA          16:59:41  Servicio en primer plano
+  MARCA          16:59:47  1.3-1 2m: INTENTOS
+  MARCA          17:01:29  1.3-1 2m: FIN
+  MARCA          17:02:04  onStartCommand action=com.luiscoronel.morgana.action.STOP
+  MARCA          17:02:04  Servicio destruido
+  MIC SUELTO     17:02:04  micrófono liberado sin detección (pausa, cierre o error)
+  MARCA          17:02:04  Pipeline cerrado
+  MARCA          17:04:27  SESIÓN FIN 1.3-1 mesa
+
+Detecciones: 16 · finales "morgan": 2 · problemas: 0 (umbral 15 s)
+Sin cortes detectados.

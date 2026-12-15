@@ -1,0 +1,287 @@
+12-15 16:58:53.277 I/Morgana (16395): SESIÓN INICIO 1.3-1 mesa 2m
+12-15 17:02:03.739 I/Morgana (15001): Modelo de Vosk copiado/verificado en 6 ms
+12-15 17:02:04.687 I/Morgana (15001): TTS inicializado en 969 ms
+12-15 17:02:04.868 I/Morgana (15001): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 17:02:05.850 I/Morgana (15001): Modelo de Vosk cargado en 2110 ms
+12-15 17:02:10.377 I/Morgana (15001): TTS empezó a hablar a 5508 ms de pedirlo
+12-15 17:02:11.098 I/Morgana (15001): TTS calentado en 6229 ms
+12-15 17:02:11.098 I/Morgana (15001): TTS y modelo preparados en 7380 ms
+12-15 17:02:11.412 I/Morgana (15001): TTS empezó a hablar a 267 ms de pedirlo
+12-15 17:02:13.717 I/Morgana (15001): Saludo terminado a 2590 ms del arranque
+12-15 17:02:13.801 I/Morgana (15001): Micrófono abierto en 49 ms
+12-15 17:02:15.707 I/Morgana (17246): 1.3-1 2m: INTENTOS
+12-15 17:02:18.885 I/Morgana (15001): Mic: RMS prom -59.7 dBFS, máx -50.0 dBFS, pico -39.0 dBFS
+12-15 17:02:18.888 I/Morgana (15001): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 79 ms, máx 83 ms, pendiente HW máx 5 de 200 ms
+12-15 17:02:23.884 I/Morgana (15001): Mic: RMS prom -62.4 dBFS, máx -54.0 dBFS, pico -41.4 dBFS
+12-15 17:02:23.885 I/Morgana (15001): Mic: audio 10.00 s en 10.08 s de reloj, atraso mín 79 ms, máx 83 ms, pendiente HW máx 5 de 200 ms
+12-15 17:02:23.927 I/Morgana (15001): Vosk: bloque prom 29 ms, máx 201 ms
+12-15 17:02:24.265 I/Morgana (15001): Vosk final: "morgan"
+12-15 17:02:25.967 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:02:26.067 I/Morgana (15001): Mic (parcial, 21 bloques): RMS prom -57.4 dBFS, máx -50.5 dBFS, pico -38.7 dBFS
+12-15 17:02:26.068 I/Morgana (15001): Mic (parcial, 21 bloques): audio 12.10 s en 12.18 s de reloj, atraso mín 81 ms, máx 84 ms, pendiente HW máx 6 de 200 ms
+12-15 17:02:26.068 I/Morgana (15001): Micrófono liberado: stop 80 ms, release 2 ms
+12-15 17:02:26.125 I/Morgana (15001): Beep terminado a 161 ms de la detección
+12-15 17:02:26.138 I/Morgana (15001): TTS empezó a hablar a 11 ms de pedirlo
+12-15 17:02:26.900 I/Morgana (15001): Respuesta terminada a 935 ms de la detección
+12-15 17:02:26.971 I/Morgana (15001): Micrófono abierto en 35 ms
+12-15 17:02:29.042 I/Morgana (15001): Vosk final: "gana"
+12-15 17:02:32.050 I/Morgana (15001): Mic: RMS prom -58.8 dBFS, máx -50.8 dBFS, pico -39.3 dBFS
+12-15 17:02:32.051 I/Morgana (15001): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 74 ms, máx 86 ms, pendiente HW máx 12 de 200 ms
+12-15 17:02:35.052 I/Morgana (15001): Vosk: bloque prom 28 ms, máx 137 ms
+12-15 17:02:37.049 I/Morgana (15001): Mic: RMS prom -58.0 dBFS, máx -49.9 dBFS, pico -37.1 dBFS
+12-15 17:02:37.050 I/Morgana (15001): Mic: audio 10.00 s en 10.08 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-15 17:02:37.404 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:02:37.536 I/Morgana (15001): Mic (parcial, 4 bloques): RMS prom -60.0 dBFS, máx -55.2 dBFS, pico -44.3 dBFS
+12-15 17:02:37.537 I/Morgana (15001): Mic (parcial, 4 bloques): audio 10.40 s en 10.48 s de reloj, atraso mín 74 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-15 17:02:37.538 I/Morgana (15001): Micrófono liberado: stop 82 ms, release 5 ms
+12-15 17:02:37.563 I/Morgana (15001): Beep terminado a 163 ms de la detección
+12-15 17:02:37.575 I/Morgana (15001): TTS empezó a hablar a 10 ms de pedirlo
+12-15 17:02:38.372 I/Morgana (15001): Respuesta terminada a 972 ms de la detección
+12-15 17:02:38.476 I/Morgana (15001): Micrófono abierto en 63 ms
+12-15 17:02:43.554 I/Morgana (15001): Mic: RMS prom -60.2 dBFS, máx -51.0 dBFS, pico -40.8 dBFS
+12-15 17:02:43.555 I/Morgana (15001): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 74 ms, máx 79 ms, pendiente HW máx 5 de 200 ms
+12-15 17:02:45.128 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:02:45.235 I/Morgana (15001): Mic (parcial, 16 bloques): RMS prom -54.1 dBFS, máx -45.9 dBFS, pico -33.8 dBFS
+12-15 17:02:45.236 I/Morgana (15001): Mic (parcial, 16 bloques): audio 6.60 s en 6.68 s de reloj, atraso mín 76 ms, máx 78 ms, pendiente HW máx 5 de 200 ms
+12-15 17:02:45.237 I/Morgana (15001): Micrófono liberado: stop 78 ms, release 1 ms
+12-15 17:02:45.298 I/Morgana (15001): Beep terminado a 178 ms de la detección
+12-15 17:02:45.315 I/Morgana (15001): TTS empezó a hablar a 14 ms de pedirlo
+12-15 17:02:46.067 I/Morgana (15001): Respuesta terminada a 947 ms de la detección
+12-15 17:02:46.165 I/Morgana (15001): Micrófono abierto en 59 ms
+12-15 17:02:47.502 I/Morgana (15001): Vosk: bloque prom 28 ms, máx 128 ms
+12-15 17:02:51.239 I/Morgana (15001): Mic: RMS prom -58.1 dBFS, máx -49.9 dBFS, pico -39.4 dBFS
+12-15 17:02:51.239 I/Morgana (15001): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 69 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-15 17:02:55.614 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:02:55.720 I/Morgana (15001): Mic (parcial, 44 bloques): RMS prom -56.0 dBFS, máx -47.3 dBFS, pico -36.5 dBFS
+12-15 17:02:55.722 I/Morgana (15001): Mic (parcial, 44 bloques): audio 9.40 s en 9.47 s de reloj, atraso mín 69 ms, máx 78 ms, pendiente HW máx 10 de 200 ms
+12-15 17:02:55.722 I/Morgana (15001): Micrófono liberado: stop 79 ms, release 2 ms
+12-15 17:02:55.771 I/Morgana (15001): Beep terminado a 167 ms de la detección
+12-15 17:02:55.781 I/Morgana (15001): TTS empezó a hablar a 9 ms de pedirlo
+12-15 17:02:56.571 I/Morgana (15001): Respuesta terminada a 967 ms de la detección
+12-15 17:02:56.658 I/Morgana (15001): Micrófono abierto en 48 ms
+12-15 17:02:58.722 I/Morgana (15001): Vosk: bloque prom 29 ms, máx 160 ms
+12-15 17:03:01.732 I/Morgana (15001): Mic: RMS prom -57.3 dBFS, máx -47.3 dBFS, pico -36.0 dBFS
+12-15 17:03:01.733 I/Morgana (15001): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 69 ms, máx 73 ms, pendiente HW máx 5 de 200 ms
+12-15 17:03:06.731 I/Morgana (15001): Mic: RMS prom -60.4 dBFS, máx -49.1 dBFS, pico -37.2 dBFS
+12-15 17:03:06.732 I/Morgana (15001): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 69 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-15 17:03:08.633 I/Morgana (15001): Vosk: bloque prom 29 ms, máx 181 ms
+12-15 17:03:11.728 I/Morgana (15001): Mic: RMS prom -64.1 dBFS, máx -55.7 dBFS, pico -42.6 dBFS
+12-15 17:03:11.729 I/Morgana (15001): Mic: audio 15.00 s en 15.07 s de reloj, atraso mín 69 ms, máx 73 ms, pendiente HW máx 5 de 200 ms
+12-15 17:03:12.477 I/Morgana (17298): 1.3-1 2m: FIN
+12-15 17:03:16.731 I/Morgana (15001): Mic: RMS prom -65.8 dBFS, máx -62.4 dBFS, pico -43.4 dBFS
+12-15 17:03:16.732 I/Morgana (15001): Mic: audio 20.00 s en 20.07 s de reloj, atraso mín 69 ms, máx 78 ms, pendiente HW máx 10 de 200 ms
+12-15 17:03:18.708 I/Morgana (15001): Vosk: bloque prom 33 ms, máx 306 ms
+12-15 17:03:21.731 I/Morgana (15001): Mic: RMS prom -63.4 dBFS, máx -57.2 dBFS, pico -41.3 dBFS
+12-15 17:03:21.732 I/Morgana (15001): Mic: audio 25.00 s en 25.07 s de reloj, atraso mín 69 ms, máx 74 ms, pendiente HW máx 5 de 200 ms
+12-15 17:03:25.396 I/Morgana (15001): Mic (parcial, 36 bloques): RMS prom -43.4 dBFS, máx -27.9 dBFS, pico -8.9 dBFS
+12-15 17:03:25.396 I/Morgana (15001): Mic (parcial, 36 bloques): audio 28.60 s en 28.67 s de reloj, atraso mín 68 ms, máx 73 ms, pendiente HW máx 5 de 200 ms
+12-15 17:03:25.396 I/Morgana (15001): Micrófono liberado: stop 62 ms, release 1 ms
+12-15 17:03:27.374 I/Morgana (15001): TTS y modelo liberados en 1420 ms (TTS 5 ms)
+12-15 17:28:44.882 I/Morgana (15001): Modelo de Vosk copiado/verificado en 3 ms
+12-15 17:28:46.797 I/Morgana (15001): TTS inicializado en 1944 ms
+12-15 17:28:46.941 I/Morgana (15001): Modelo de Vosk cargado en 2058 ms
+12-15 17:28:47.203 I/Morgana (15001): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 17:28:54.793 I/Morgana (15001): TTS empezó a hablar a 7589 ms de pedirlo
+12-15 17:28:55.517 I/Morgana (15001): TTS calentado en 8314 ms
+12-15 17:28:55.518 I/Morgana (15001): TTS y modelo preparados en 10666 ms
+12-15 17:28:55.838 I/Morgana (15001): TTS empezó a hablar a 275 ms de pedirlo
+12-15 17:28:58.148 I/Morgana (15001): Saludo terminado a 2599 ms del arranque
+12-15 17:28:58.240 I/Morgana (15001): Micrófono abierto en 56 ms
+12-15 17:29:03.316 I/Morgana (15001): Mic: RMS prom -65.0 dBFS, máx -59.5 dBFS, pico -50.1 dBFS
+12-15 17:29:03.317 I/Morgana (15001): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 70 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-15 17:29:08.315 I/Morgana (15001): Mic: RMS prom -66.5 dBFS, máx -62.7 dBFS, pico -49.0 dBFS
+12-15 17:29:08.316 I/Morgana (15001): Mic: audio 10.00 s en 10.07 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-15 17:29:08.358 I/Morgana (15001): Vosk: bloque prom 32 ms, máx 331 ms
+12-15 17:29:13.316 I/Morgana (15001): Mic: RMS prom -67.0 dBFS, máx -63.4 dBFS, pico -50.8 dBFS
+12-15 17:29:13.317 I/Morgana (15001): Mic: audio 15.00 s en 15.08 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-15 17:29:18.315 I/Morgana (15001): Mic: RMS prom -66.5 dBFS, máx -64.1 dBFS, pico -49.6 dBFS
+12-15 17:29:18.316 I/Morgana (15001): Mic: audio 20.00 s en 20.07 s de reloj, atraso mín 72 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-15 17:29:18.354 I/Morgana (15001): Vosk: bloque prom 28 ms, máx 136 ms
+12-15 17:29:23.316 I/Morgana (15001): Mic: RMS prom -65.8 dBFS, máx -63.7 dBFS, pico -49.8 dBFS
+12-15 17:29:23.317 I/Morgana (15001): Mic: audio 25.00 s en 25.08 s de reloj, atraso mín 72 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-15 17:29:24.754 I/Morgana (18813): 1.3-1 2m: INTENTOS
+12-15 17:29:28.315 I/Morgana (15001): Mic: RMS prom -58.1 dBFS, máx -44.2 dBFS, pico -21.7 dBFS
+12-15 17:29:28.316 I/Morgana (15001): Mic: audio 30.00 s en 30.07 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-15 17:29:28.485 I/Morgana (15001): Vosk: bloque prom 30 ms, máx 167 ms
+12-15 17:29:30.490 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:29:30.590 I/Morgana (15001): Mic (parcial, 22 bloques): RMS prom -55.1 dBFS, máx -47.2 dBFS, pico -34.5 dBFS
+12-15 17:29:30.591 I/Morgana (15001): Mic (parcial, 22 bloques): audio 32.20 s en 32.27 s de reloj, atraso mín 72 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-15 17:29:30.591 I/Morgana (15001): Micrófono liberado: stop 74 ms, release 2 ms
+12-15 17:29:30.656 I/Morgana (15001): Beep terminado a 169 ms de la detección
+12-15 17:29:30.674 I/Morgana (15001): TTS empezó a hablar a 15 ms de pedirlo
+12-15 17:29:31.431 I/Morgana (15001): Respuesta terminada a 943 ms de la detección
+12-15 17:29:31.505 I/Morgana (15001): Micrófono abierto en 37 ms
+12-15 17:29:33.849 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:29:33.968 I/Morgana (15001): Mic (parcial, 23 bloques): RMS prom -58.6 dBFS, máx -52.0 dBFS, pico -39.0 dBFS
+12-15 17:29:33.968 I/Morgana (15001): Mic (parcial, 23 bloques): audio 2.30 s en 2.37 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-15 17:29:33.969 I/Morgana (15001): Micrófono liberado: stop 84 ms, release 4 ms
+12-15 17:29:34.011 I/Morgana (15001): Beep terminado a 166 ms de la detección
+12-15 17:29:34.025 I/Morgana (15001): TTS empezó a hablar a 12 ms de pedirlo
+12-15 17:29:34.778 I/Morgana (15001): Respuesta terminada a 932 ms de la detección
+12-15 17:29:34.862 I/Morgana (15001): Micrófono abierto en 43 ms
+12-15 17:29:39.115 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:29:39.223 I/Morgana (15001): Mic (parcial, 42 bloques): RMS prom -59.7 dBFS, máx -49.6 dBFS, pico -39.6 dBFS
+12-15 17:29:39.224 I/Morgana (15001): Mic (parcial, 42 bloques): audio 4.20 s en 4.28 s de reloj, atraso mín 73 ms, máx 79 ms, pendiente HW máx 4 de 200 ms
+12-15 17:29:39.225 I/Morgana (15001): Micrófono liberado: stop 80 ms, release 3 ms
+12-15 17:29:39.281 I/Morgana (15001): Beep terminado a 172 ms de la detección
+12-15 17:29:39.295 I/Morgana (15001): TTS empezó a hablar a 11 ms de pedirlo
+12-15 17:29:40.012 I/Morgana (15001): Respuesta terminada a 903 ms de la detección
+12-15 17:29:40.074 I/Morgana (15001): Micrófono abierto en 31 ms
+12-15 17:29:41.815 I/Morgana (15001): Vosk: bloque prom 27 ms, máx 110 ms
+12-15 17:29:42.815 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:29:42.932 I/Morgana (15001): Mic (parcial, 27 bloques): RMS prom -59.0 dBFS, máx -51.5 dBFS, pico -40.2 dBFS
+12-15 17:29:42.933 I/Morgana (15001): Mic (parcial, 27 bloques): audio 2.70 s en 2.78 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-15 17:29:42.934 I/Morgana (15001): Micrófono liberado: stop 79 ms, release 2 ms
+12-15 17:29:42.978 I/Morgana (15001): Beep terminado a 169 ms de la detección
+12-15 17:29:42.992 I/Morgana (15001): TTS empezó a hablar a 12 ms de pedirlo
+12-15 17:29:43.723 I/Morgana (15001): Respuesta terminada a 913 ms de la detección
+12-15 17:29:43.837 I/Morgana (15001): Micrófono abierto en 74 ms
+12-15 17:29:46.570 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:29:46.692 I/Morgana (15001): Mic (parcial, 27 bloques): RMS prom -60.7 dBFS, máx -55.2 dBFS, pico -41.4 dBFS
+12-15 17:29:46.694 I/Morgana (15001): Mic (parcial, 27 bloques): audio 2.70 s en 2.78 s de reloj, atraso mín 75 ms, máx 87 ms, pendiente HW máx 14 de 200 ms
+12-15 17:29:46.694 I/Morgana (15001): Micrófono liberado: stop 77 ms, release 2 ms
+12-15 17:29:46.733 I/Morgana (15001): Beep terminado a 168 ms de la detección
+12-15 17:29:46.748 I/Morgana (15001): TTS empezó a hablar a 13 ms de pedirlo
+12-15 17:29:47.496 I/Morgana (15001): Respuesta terminada a 931 ms de la detección
+12-15 17:29:47.567 I/Morgana (15001): Micrófono abierto en 39 ms
+12-15 17:29:52.641 I/Morgana (15001): Mic: RMS prom -49.9 dBFS, máx -38.2 dBFS, pico -17.8 dBFS
+12-15 17:29:52.642 I/Morgana (15001): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 68 ms, máx 73 ms, pendiente HW máx 5 de 200 ms
+12-15 17:29:54.013 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:29:54.125 I/Morgana (15001): Mic (parcial, 14 bloques): RMS prom -57.8 dBFS, máx -51.5 dBFS, pico -38.9 dBFS
+12-15 17:29:54.126 I/Morgana (15001): Mic (parcial, 14 bloques): audio 6.40 s en 6.47 s de reloj, atraso mín 69 ms, máx 73 ms, pendiente HW máx 4 de 200 ms
+12-15 17:29:54.127 I/Morgana (15001): Micrófono liberado: stop 82 ms, release 2 ms
+12-15 17:29:54.188 I/Morgana (15001): Beep terminado a 180 ms de la detección
+12-15 17:29:54.198 I/Morgana (15001): TTS empezó a hablar a 8 ms de pedirlo
+12-15 17:29:54.928 I/Morgana (15001): Respuesta terminada a 920 ms de la detección
+12-15 17:29:55.012 I/Morgana (15001): Micrófono abierto en 44 ms
+12-15 17:29:55.189 I/Morgana (15001): Vosk: bloque prom 28 ms, máx 175 ms
+12-15 17:30:00.088 I/Morgana (15001): Mic: RMS prom -62.0 dBFS, máx -53.3 dBFS, pico -39.9 dBFS
+12-15 17:30:00.088 I/Morgana (15001): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-15 17:30:01.173 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:01.272 I/Morgana (15001): Mic (parcial, 11 bloques): RMS prom -54.2 dBFS, máx -49.3 dBFS, pico -34.8 dBFS
+12-15 17:30:01.273 I/Morgana (15001): Mic (parcial, 11 bloques): audio 6.10 s en 6.18 s de reloj, atraso mín 75 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-15 17:30:01.273 I/Morgana (15001): Micrófono liberado: stop 78 ms, release 3 ms
+12-15 17:30:01.342 I/Morgana (15001): Beep terminado a 172 ms de la detección
+12-15 17:30:01.355 I/Morgana (15001): TTS empezó a hablar a 12 ms de pedirlo
+12-15 17:30:02.114 I/Morgana (15001): Respuesta terminada a 944 ms de la detección
+12-15 17:30:02.191 I/Morgana (15001): Micrófono abierto en 42 ms
+12-15 17:30:05.944 I/Morgana (15001): Vosk final: "morgan"
+12-15 17:30:06.430 I/Morgana (15001): Vosk: bloque prom 28 ms, máx 126 ms
+12-15 17:30:07.267 I/Morgana (15001): Mic: RMS prom -60.8 dBFS, máx -52.3 dBFS, pico -41.5 dBFS
+12-15 17:30:07.268 I/Morgana (15001): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:09.047 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:09.150 I/Morgana (15001): Mic (parcial, 18 bloques): RMS prom -56.5 dBFS, máx -49.7 dBFS, pico -37.8 dBFS
+12-15 17:30:09.151 I/Morgana (15001): Mic (parcial, 18 bloques): audio 6.80 s en 6.87 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 6 de 200 ms
+12-15 17:30:09.151 I/Morgana (15001): Micrófono liberado: stop 78 ms, release 4 ms
+12-15 17:30:09.204 I/Morgana (15001): Beep terminado a 159 ms de la detección
+12-15 17:30:09.217 I/Morgana (15001): TTS empezó a hablar a 11 ms de pedirlo
+12-15 17:30:10.012 I/Morgana (15001): Respuesta terminada a 966 ms de la detección
+12-15 17:30:10.104 I/Morgana (15001): Micrófono abierto en 57 ms
+12-15 17:30:12.140 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:12.263 I/Morgana (15001): Mic (parcial, 20 bloques): RMS prom -57.0 dBFS, máx -51.2 dBFS, pico -39.5 dBFS
+12-15 17:30:12.264 I/Morgana (15001): Mic (parcial, 20 bloques): audio 2.00 s en 2.07 s de reloj, atraso mín 71 ms, máx 73 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:12.264 I/Morgana (15001): Micrófono liberado: stop 81 ms, release 4 ms
+12-15 17:30:12.303 I/Morgana (15001): Beep terminado a 165 ms de la detección
+12-15 17:30:12.320 I/Morgana (15001): TTS empezó a hablar a 14 ms de pedirlo
+12-15 17:30:13.083 I/Morgana (15001): Respuesta terminada a 945 ms de la detección
+12-15 17:30:13.166 I/Morgana (15001): Micrófono abierto en 50 ms
+12-15 17:30:16.401 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:16.526 I/Morgana (15001): Mic (parcial, 32 bloques): RMS prom -57.6 dBFS, máx -50.6 dBFS, pico -36.1 dBFS
+12-15 17:30:16.529 I/Morgana (15001): Mic (parcial, 32 bloques): audio 3.20 s en 3.27 s de reloj, atraso mín 69 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:16.530 I/Morgana (15001): Micrófono liberado: stop 84 ms, release 2 ms
+12-15 17:30:16.579 I/Morgana (15001): Beep terminado a 180 ms de la detección
+12-15 17:30:16.595 I/Morgana (15001): TTS empezó a hablar a 14 ms de pedirlo
+12-15 17:30:17.372 I/Morgana (15001): Respuesta terminada a 974 ms de la detección
+12-15 17:30:17.454 I/Morgana (15001): Micrófono abierto en 47 ms
+12-15 17:30:19.987 I/Morgana (15001): Vosk: bloque prom 28 ms, máx 103 ms
+12-15 17:30:21.216 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:21.312 I/Morgana (15001): Mic (parcial, 37 bloques): RMS prom -57.5 dBFS, máx -48.3 dBFS, pico -34.1 dBFS
+12-15 17:30:21.313 I/Morgana (15001): Mic (parcial, 37 bloques): audio 3.70 s en 3.77 s de reloj, atraso mín 73 ms, máx 76 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:21.313 I/Morgana (15001): Micrófono liberado: stop 79 ms, release 2 ms
+12-15 17:30:21.373 I/Morgana (15001): Beep terminado a 160 ms de la detección
+12-15 17:30:21.385 I/Morgana (15001): TTS empezó a hablar a 10 ms de pedirlo
+12-15 17:30:22.117 I/Morgana (15001): Respuesta terminada a 904 ms de la detección
+12-15 17:30:22.219 I/Morgana (15001): Micrófono abierto en 63 ms
+12-15 17:30:24.763 I/Morgana (15001): Vosk final: "morgan"
+12-15 17:30:27.293 I/Morgana (15001): Mic: RMS prom -58.0 dBFS, máx -49.3 dBFS, pico -35.4 dBFS
+12-15 17:30:27.294 I/Morgana (15001): Mic: audio 5.00 s en 5.07 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:27.984 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:28.075 I/Morgana (15001): Mic (parcial, 7 bloques): RMS prom -52.2 dBFS, máx -44.7 dBFS, pico -31.3 dBFS
+12-15 17:30:28.076 I/Morgana (15001): Mic (parcial, 7 bloques): audio 5.70 s en 5.77 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 5 de 200 ms
+12-15 17:30:28.076 I/Morgana (15001): Micrófono liberado: stop 78 ms, release 2 ms
+12-15 17:30:28.154 I/Morgana (15001): Beep terminado a 172 ms de la detección
+12-15 17:30:28.171 I/Morgana (15001): TTS empezó a hablar a 15 ms de pedirlo
+12-15 17:30:28.914 I/Morgana (15001): Respuesta terminada a 932 ms de la detección
+12-15 17:30:29.019 I/Morgana (15001): Micrófono abierto en 70 ms
+12-15 17:30:31.068 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:31.179 I/Morgana (15001): Mic (parcial, 20 bloques): RMS prom -55.4 dBFS, máx -48.9 dBFS, pico -36.8 dBFS
+12-15 17:30:31.180 I/Morgana (15001): Mic (parcial, 20 bloques): audio 2.00 s en 2.07 s de reloj, atraso mín 70 ms, máx 73 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:31.180 I/Morgana (15001): Micrófono liberado: stop 83 ms, release 4 ms
+12-15 17:30:31.230 I/Morgana (15001): Beep terminado a 163 ms de la detección
+12-15 17:30:31.243 I/Morgana (15001): TTS empezó a hablar a 11 ms de pedirlo
+12-15 17:30:31.956 I/Morgana (15001): Respuesta terminada a 889 ms de la detección
+12-15 17:30:32.037 I/Morgana (15001): Micrófono abierto en 44 ms
+12-15 17:30:33.414 I/Morgana (15001): Vosk: bloque prom 28 ms, máx 96 ms
+12-15 17:30:34.269 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:34.374 I/Morgana (15001): Mic (parcial, 22 bloques): RMS prom -56.2 dBFS, máx -49.2 dBFS, pico -37.8 dBFS
+12-15 17:30:34.375 I/Morgana (15001): Mic (parcial, 22 bloques): audio 2.20 s en 2.27 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:34.376 I/Morgana (15001): Micrófono liberado: stop 59 ms, release 1 ms
+12-15 17:30:34.436 I/Morgana (15001): Beep terminado a 172 ms de la detección
+12-15 17:30:34.450 I/Morgana (15001): TTS empezó a hablar a 11 ms de pedirlo
+12-15 17:30:35.252 I/Morgana (15001): Respuesta terminada a 988 ms de la detección
+12-15 17:30:35.341 I/Morgana (15001): Micrófono abierto en 53 ms
+12-15 17:30:37.669 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:37.808 I/Morgana (15001): Mic (parcial, 23 bloques): RMS prom -56.1 dBFS, máx -47.9 dBFS, pico -36.0 dBFS
+12-15 17:30:37.809 I/Morgana (15001): Mic (parcial, 23 bloques): audio 2.30 s en 2.37 s de reloj, atraso mín 68 ms, máx 72 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:37.809 I/Morgana (15001): Micrófono liberado: stop 92 ms, release 3 ms
+12-15 17:30:37.833 I/Morgana (15001): Beep terminado a 168 ms de la detección
+12-15 17:30:37.846 I/Morgana (15001): TTS empezó a hablar a 11 ms de pedirlo
+12-15 17:30:38.628 I/Morgana (15001): Respuesta terminada a 963 ms de la detección
+12-15 17:30:38.735 I/Morgana (15001): Micrófono abierto en 69 ms
+12-15 17:30:40.773 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:40.890 I/Morgana (15001): Mic (parcial, 20 bloques): RMS prom -54.4 dBFS, máx -47.5 dBFS, pico -35.2 dBFS
+12-15 17:30:40.891 I/Morgana (15001): Mic (parcial, 20 bloques): audio 2.00 s en 2.07 s de reloj, atraso mín 71 ms, máx 77 ms, pendiente HW máx 6 de 200 ms
+12-15 17:30:40.891 I/Morgana (15001): Micrófono liberado: stop 78 ms, release 3 ms
+12-15 17:30:40.936 I/Morgana (15001): Beep terminado a 164 ms de la detección
+12-15 17:30:40.950 I/Morgana (15001): TTS empezó a hablar a 11 ms de pedirlo
+12-15 17:30:41.719 I/Morgana (15001): Respuesta terminada a 947 ms de la detección
+12-15 17:30:41.808 I/Morgana (15001): Micrófono abierto en 51 ms
+12-15 17:30:44.149 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:44.271 I/Morgana (15001): Mic (parcial, 23 bloques): RMS prom -53.0 dBFS, máx -46.2 dBFS, pico -35.4 dBFS
+12-15 17:30:44.272 I/Morgana (15001): Mic (parcial, 23 bloques): audio 2.30 s en 2.37 s de reloj, atraso mín 71 ms, máx 73 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:44.272 I/Morgana (15001): Micrófono liberado: stop 86 ms, release 2 ms
+12-15 17:30:44.317 I/Morgana (15001): Beep terminado a 172 ms de la detección
+12-15 17:30:44.330 I/Morgana (15001): TTS empezó a hablar a 11 ms de pedirlo
+12-15 17:30:45.076 I/Morgana (15001): Respuesta terminada a 931 ms de la detección
+12-15 17:30:45.171 I/Morgana (15001): Micrófono abierto en 54 ms
+12-15 17:30:47.027 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:47.127 I/Morgana (15001): Mic (parcial, 18 bloques): RMS prom -54.2 dBFS, máx -49.0 dBFS, pico -38.3 dBFS
+12-15 17:30:47.128 I/Morgana (15001): Mic (parcial, 18 bloques): audio 1.80 s en 1.87 s de reloj, atraso mín 73 ms, máx 84 ms, pendiente HW máx 12 de 200 ms
+12-15 17:30:47.128 I/Morgana (15001): Micrófono liberado: stop 78 ms, release 3 ms
+12-15 17:30:47.184 I/Morgana (15001): Beep terminado a 160 ms de la detección
+12-15 17:30:47.205 I/Morgana (15001): TTS empezó a hablar a 19 ms de pedirlo
+12-15 17:30:47.906 I/Morgana (15001): Respuesta terminada a 882 ms de la detección
+12-15 17:30:47.995 I/Morgana (15001): Micrófono abierto en 50 ms
+12-15 17:30:49.330 I/Morgana (15001): Vosk: bloque prom 28 ms, máx 88 ms
+12-15 17:30:49.740 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:49.847 I/Morgana (15001): Mic (parcial, 17 bloques): RMS prom -54.0 dBFS, máx -48.7 dBFS, pico -37.6 dBFS
+12-15 17:30:49.848 I/Morgana (15001): Mic (parcial, 17 bloques): audio 1.70 s en 1.77 s de reloj, atraso mín 70 ms, máx 77 ms, pendiente HW máx 9 de 200 ms
+12-15 17:30:49.850 I/Morgana (15001): Micrófono liberado: stop 76 ms, release 2 ms
+12-15 17:30:49.907 I/Morgana (15001): Beep terminado a 170 ms de la detección
+12-15 17:30:49.920 I/Morgana (15001): TTS empezó a hablar a 12 ms de pedirlo
+12-15 17:30:50.680 I/Morgana (15001): Respuesta terminada a 943 ms de la detección
+12-15 17:30:50.761 I/Morgana (15001): Micrófono abierto en 44 ms
+12-15 17:30:53.091 I/Morgana (15001): Palabra clave detectada: morgana
+12-15 17:30:53.202 I/Morgana (15001): Mic (parcial, 23 bloques): RMS prom -57.9 dBFS, máx -50.3 dBFS, pico -38.4 dBFS
+12-15 17:30:53.203 I/Morgana (15001): Mic (parcial, 23 bloques): audio 2.30 s en 2.37 s de reloj, atraso mín 72 ms, máx 74 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:53.203 I/Morgana (15001): Micrófono liberado: stop 64 ms, release 3 ms
+12-15 17:30:53.251 I/Morgana (15001): Beep terminado a 164 ms de la detección
+12-15 17:30:53.264 I/Morgana (15001): TTS empezó a hablar a 10 ms de pedirlo
+12-15 17:30:54.020 I/Morgana (15001): Respuesta terminada a 933 ms de la detección
+12-15 17:30:54.129 I/Morgana (15001): Micrófono abierto en 69 ms
+12-15 17:30:55.673 I/Morgana (18999): 1.3-1 2m: FIN
+12-15 17:30:57.176 I/Morgana (15001): Mic (parcial, 29 bloques): RMS prom -61.3 dBFS, máx -51.6 dBFS, pico -29.4 dBFS
+12-15 17:30:57.176 I/Morgana (15001): Mic (parcial, 29 bloques): audio 2.90 s en 2.97 s de reloj, atraso mín 69 ms, máx 73 ms, pendiente HW máx 4 de 200 ms
+12-15 17:30:57.177 I/Morgana (15001): Micrófono liberado: stop 75 ms, release 1 ms
+12-15 17:30:58.903 I/Morgana (15001): TTS y modelo liberados en 1254 ms (TTS 1 ms)
+12-15 17:31:18.682 I/Morgana (19026): SESIÓN FIN 1.3-1 mesa 2m
