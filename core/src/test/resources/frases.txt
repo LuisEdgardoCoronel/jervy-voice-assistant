@@ -1,0 +1,93 @@
+# Corpus de frases del parser: suite de regresión de CommandParser (ver Convenciones en CLAUDE.md).
+# Se amplía con cada frase que falle en la calle.
+#
+# Formato, una frase por línea:   frase | Comando
+# - La frase va como la escribe el reconocedor (con mayúsculas, tildes y signos) o como la decís vos.
+# - Comandos de la etapa 2: Pause, Stop, Unknown. Unknown = "no es una orden que Morgana conozca".
+# - Desde un # hasta el final de la línea es comentario. Las líneas vacías se ignoran.
+#
+# Todas se dicen después de "Morgana" y el beep, así que normalmente el texto no trae "Morgana".
+# Igual se acepta al principio, por si el reconocedor la agarra.
+# Muletillas que se sacan del principio y del final: che, bueno, listo, dale, eh, por favor, porfa,
+# gracias, a ver, ya.
+
+# ---------------------------------------------------------------------------------------------
+# Pausa (R3): libera el micrófono hasta que se reanude desde la notificación o la app.
+# ---------------------------------------------------------------------------------------------
+pausa | Pause
+Pausa | Pause
+Pausa. | Pause
+Morgana, pausa | Pause
+Morgana pausa. | Pause
+che, pausa | Pause
+pausa, por favor | Pause
+Bueno, pausa | Pause
+pausate | Pause
+Pausate. | Pause
+hacé una pausa | Pause
+Hace una pausa | Pause  # el reconocedor puede escribirlo sin tilde
+dejá de escuchar | Pause
+Deja de escuchar. | Pause
+A ver, pausa | Pause
+ya, pausa | Pause
+
+# ---------------------------------------------------------------------------------------------
+# Cierre (R3): despedida, detiene el servicio y quita la notificación.
+# ---------------------------------------------------------------------------------------------
+es todo por hoy | Stop
+Es todo por hoy | Stop
+Es todo por hoy. | Stop
+Morgana, es todo por hoy | Stop
+eso es todo por hoy | Stop
+Bueno, es todo por hoy | Stop
+Listo, es todo por hoy. | Stop
+che, es todo por hoy | Stop
+es todo por hoy, gracias | Stop
+por hoy es todo | Stop
+es todo | Stop
+terminamos por hoy | Stop
+apagate | Stop
+cortá | Stop
+Cortá. | Stop
+Bueno, ya, cortá | Stop
+a ver, es todo por hoy | Stop
+
+# ---------------------------------------------------------------------------------------------
+# No son órdenes de Morgana (todavía), o no se deben confundir con Pause o Stop.
+# ---------------------------------------------------------------------------------------------
+
+# El texto de un mensaje es dato, nunca una orden (NF5).
+mandale un mensaje a mamá que diga pausa | Unknown
+decile a Juan que es todo por hoy | Unknown
+mandale a mamá que diga es todo por hoy | Unknown
+
+# Negaciones y frases parecidas.
+no es todo por hoy | Unknown
+todavía no es todo | Unknown
+no hagas pausa | Unknown
+es todo por hoy no | Unknown
+
+# Música (R8, etapa 7): "pausa" sola es la pausa de Morgana; la música siempre se nombra
+# ("pausá la música", "pará la música"). Unknown hasta la etapa 7.
+pausa la música | Unknown
+pausá la música | Unknown
+pará la música | Unknown
+Pará la música. | Unknown
+poné pausa | Unknown  # no es "pausa" sola ni nombra la música
+seguí | Unknown
+siguiente | Unknown
+poné la lista rock nacional en YouTube Music | Unknown
+
+# Órdenes de etapas siguientes: por ahora Unknown; cambian cuando exista el comando.
+Llama a mi mamá | Unknown              # transcripción real del 2.1 (Motorola y Samsung)
+llamá a mamá | Unknown
+¿Tengo notificaciones? | Unknown
+leelas | Unknown
+mandale un mensaje a mamá que diga llegaré tarde | Unknown
+
+# Sueltas: solo la palabra clave, muletillas, cualquier otra cosa.
+Morgana | Unknown
+che | Unknown
+bueno | Unknown
+gracias | Unknown
+qué hora es | Unknown

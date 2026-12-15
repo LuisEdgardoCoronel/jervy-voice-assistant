@@ -402,7 +402,8 @@ Reconocedor por defecto: el mismo que en el Motorola (`com.google.android.tts/�
 |---|---|---|
 | Pantalla encendida | 18:53:27 | Bien: "Llama a mi mamá". |
 | Pantalla apagada y bloqueada (apagada a las 18:53:38) | 18:53:39 | Bien: "Llama a mi mamá". |
-| Silencio después del beep | 18:53:51 | El reconocedor tomó un ruido como voz (`empezó a hablar` a 2,2 s) y terminó en `NO_MATCH` a 3,9 s → "No te escuché". |
+| Silencio después del beep | 18:53:51 | El usuario se quedó callado: el reconocedor tomó un ruido como voz (`empezó a hablar` a 2,2 s) y terminó en `NO_MATCH` a 3,9 s → "No te escuché". |
+| Sonidos propios del reconocedor | — | Ninguno (lo informó el usuario). |
 | Pausar justo después del beep | 18:54:11 | Bien: pausa a 0,24 s de abrir el micrófono; reconocedor cancelado y foco de audio devuelto en ~50 ms. Reanudar (18:54:20) abrió el micrófono en 23 ms; Apagar (18:54:25) liberó todo. |
 
 Tiempos, en ms:
@@ -419,7 +420,15 @@ Observaciones:
 - Hueco del beep: 310–352 ms desde la detección.
 - El reconocedor pide el foco de audio igual que en el Motorola (`req=4`, transitorio exclusivo) y lo devuelve al terminar de escuchar.
 - La preparación al abrir la app tardó 5,0 s (TTS calentado en 2,7 s).
+- Un ruido puede abrir la escucha: con silencio, el reconocedor detectó "voz" y terminó en `NO_MATCH`. Para el R9 (2.4): ese caso cae en "No te escuché", no en "No entendí".
 
 ### Conclusión del 2.1
 
 `SpeechRecognizer` con el reconocedor por defecto (Google) funciona desde el servicio en los dos teléfonos, también con la pantalla apagada y bloqueada, y cancela bien al pausar. La respuesta sale a 0,1–0,5 s de terminar de hablar (NF1, objetivo < 2 s). Sin red, el Motorola no reconoce (no tiene reconocimiento en el teléfono); el Samsung sí lo ofrece. Queda en Pendientes.
+
+## 2.3, parser v1 (2026-12-15)
+
+Solo `:core`, sin pruebas en el teléfono (el servicio todavía no usa el parser: va en el 2.4). `TextNormalizer` (minúsculas, sin tildes ni diéresis, con ñ, sin signos); `Command` (`Pause`, `Stop`, `Unknown`); `CommandParser` (`suspend`) y `RuleBasedCommandParser`: saca "morgana" y muletillas del principio, muletillas del final, y compara la frase completa con las de cada comando.
+
+Corpus `core/src/test/resources/frases.txt`, revisado por el usuario: 58 frases (16 `Pause`, 17 `Stop`, 25 `Unknown`), todas bien. `CommandCorpusTest` informa juntas todas las frases que fallan: comprobado cambiando dos esperados a mano ("2 de 58 frases fallaron", con la línea de cada una) y restaurando el archivo. 78 tests sin fallos (12 nuevos en `:core`: 5 del normalizador, 6 del parser y el del corpus); lint sin avisos nuevos.
+
