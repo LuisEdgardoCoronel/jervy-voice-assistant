@@ -1,0 +1,130 @@
+--------- beginning of main
+12-15 15:30:52.828 I/Morgana ( 7502): Modelo de Vosk copiado/verificado en 11 ms
+12-15 15:30:54.871 I/Morgana ( 7502): TTS inicializado en 2079 ms
+12-15 15:30:55.291 I/Morgana ( 7502): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 15:30:55.296 I/Morgana ( 7502): Modelo de Vosk cargado en 2467 ms
+12-15 15:31:03.172 I/Morgana ( 7502): TTS empezó a hablar a 7878 ms de pedirlo
+12-15 15:31:04.018 I/Morgana ( 7502): TTS calentado en 8726 ms
+12-15 15:31:04.018 I/Morgana ( 7502): TTS y modelo preparados en 11229 ms
+12-15 15:31:04.373 I/Morgana ( 7502): TTS empezó a hablar a 287 ms de pedirlo
+12-15 15:31:06.671 I/Morgana ( 7502): Saludo terminado a 2616 ms del arranque
+12-15 15:31:06.779 I/Morgana ( 7502): Micrófono abierto en 60 ms
+12-15 15:31:08.519 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:08.638 I/Morgana ( 7502): Mic (parcial, 17 bloques): RMS prom -47.8 dBFS, máx -39.6 dBFS, pico -25.1 dBFS
+12-15 15:31:08.639 I/Morgana ( 7502): Mic (parcial, 17 bloques): audio 1.70 s en 1.78 s de reloj, atraso mín 77 ms, máx 80 ms, pendiente HW máx 4 de 200 ms
+12-15 15:31:08.639 I/Morgana ( 7502): Micrófono liberado: stop 77 ms, release 1 ms
+12-15 15:31:08.678 I/Morgana ( 7502): Beep terminado a 165 ms de la detección
+12-15 15:31:08.690 I/Morgana ( 7502): TTS empezó a hablar a 9 ms de pedirlo
+12-15 15:31:09.415 I/Morgana ( 7502): Respuesta terminada a 902 ms de la detección
+12-15 15:31:09.493 I/Morgana ( 7502): Micrófono abierto en 41 ms
+12-15 15:31:10.830 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:10.953 I/Morgana ( 7502): Mic (parcial, 13 bloques): RMS prom -48.6 dBFS, máx -41.5 dBFS, pico -25.7 dBFS
+12-15 15:31:10.954 I/Morgana ( 7502): Mic (parcial, 13 bloques): audio 1.30 s en 1.37 s de reloj, atraso mín 70 ms, máx 73 ms, pendiente HW máx 4 de 200 ms
+12-15 15:31:10.954 I/Morgana ( 7502): Micrófono liberado: stop 86 ms, release 2 ms
+12-15 15:31:10.989 I/Morgana ( 7502): Beep terminado a 163 ms de la detección
+12-15 15:31:11.003 I/Morgana ( 7502): TTS empezó a hablar a 12 ms de pedirlo
+12-15 15:31:11.729 I/Morgana ( 7502): Respuesta terminada a 904 ms de la detección
+12-15 15:31:11.809 I/Morgana ( 7502): Micrófono abierto en 36 ms
+12-15 15:31:14.148 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:14.268 I/Morgana ( 7502): Mic (parcial, 23 bloques): RMS prom -53.5 dBFS, máx -44.4 dBFS, pico -32.6 dBFS
+12-15 15:31:14.268 I/Morgana ( 7502): Mic (parcial, 23 bloques): audio 2.30 s en 2.38 s de reloj, atraso mín 76 ms, máx 80 ms, pendiente HW máx 4 de 200 ms
+12-15 15:31:14.268 I/Morgana ( 7502): Micrófono liberado: stop 79 ms, release 1 ms
+12-15 15:31:14.313 I/Morgana ( 7502): Beep terminado a 168 ms de la detección
+12-15 15:31:14.325 I/Morgana ( 7502): TTS empezó a hablar a 10 ms de pedirlo
+12-15 15:31:15.043 I/Morgana ( 7502): Respuesta terminada a 898 ms de la detección
+12-15 15:31:15.118 I/Morgana ( 7502): Micrófono abierto en 43 ms
+12-15 15:31:17.160 I/Morgana ( 7502): Vosk final: "morgan"
+12-15 15:31:20.194 I/Morgana ( 7502): Mic: RMS prom -51.7 dBFS, máx -41.1 dBFS, pico -32.4 dBFS
+12-15 15:31:20.195 I/Morgana ( 7502): Mic: audio 5.00 s en 5.08 s de reloj, atraso mín 73 ms, máx 78 ms, pendiente HW máx 7 de 200 ms
+12-15 15:31:20.269 I/Morgana ( 7502): Vosk: bloque prom 26 ms, máx 82 ms
+12-15 15:31:20.271 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:20.375 I/Morgana ( 7502): Mic (parcial, 1 bloques): RMS prom -67.7 dBFS, máx -67.7 dBFS, pico -58.5 dBFS
+12-15 15:31:20.376 I/Morgana ( 7502): Mic (parcial, 1 bloques): audio 5.10 s en 5.17 s de reloj, atraso mín 74 ms, máx 74 ms, pendiente HW máx 2 de 200 ms
+12-15 15:31:20.376 I/Morgana ( 7502): Micrófono liberado: stop 81 ms, release 1 ms
+12-15 15:31:20.440 I/Morgana ( 7502): Beep terminado a 170 ms de la detección
+12-15 15:31:20.451 I/Morgana ( 7502): TTS empezó a hablar a 9 ms de pedirlo
+12-15 15:31:21.216 I/Morgana ( 7502): Respuesta terminada a 946 ms de la detección
+12-15 15:31:21.288 I/Morgana ( 7502): Micrófono abierto en 35 ms
+12-15 15:31:22.632 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:22.741 I/Morgana ( 7502): Mic (parcial, 13 bloques): RMS prom -48.5 dBFS, máx -42.1 dBFS, pico -26.9 dBFS
+12-15 15:31:22.741 I/Morgana ( 7502): Mic (parcial, 13 bloques): audio 1.30 s en 1.38 s de reloj, atraso mín 75 ms, máx 78 ms, pendiente HW máx 4 de 200 ms
+12-15 15:31:22.742 I/Morgana ( 7502): Micrófono liberado: stop 74 ms, release 2 ms
+12-15 15:31:22.795 I/Morgana ( 7502): Beep terminado a 169 ms de la detección
+12-15 15:31:22.807 I/Morgana ( 7502): TTS empezó a hablar a 10 ms de pedirlo
+12-15 15:31:23.535 I/Morgana ( 7502): Respuesta terminada a 909 ms de la detección
+12-15 15:31:23.627 I/Morgana ( 7502): Micrófono abierto en 57 ms
+12-15 15:31:25.466 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:25.596 I/Morgana ( 7502): Mic (parcial, 18 bloques): RMS prom -50.7 dBFS, máx -42.6 dBFS, pico -29.2 dBFS
+12-15 15:31:25.597 I/Morgana ( 7502): Mic (parcial, 18 bloques): audio 1.80 s en 1.87 s de reloj, atraso mín 73 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-15 15:31:25.597 I/Morgana ( 7502): Micrófono liberado: stop 93 ms, release 1 ms
+12-15 15:31:25.628 I/Morgana ( 7502): Beep terminado a 164 ms de la detección
+12-15 15:31:25.641 I/Morgana ( 7502): TTS empezó a hablar a 11 ms de pedirlo
+12-15 15:31:26.385 I/Morgana ( 7502): Respuesta terminada a 921 ms de la detección
+12-15 15:31:26.455 I/Morgana ( 7502): Micrófono abierto en 41 ms
+12-15 15:31:28.096 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:28.207 I/Morgana ( 7502): Mic (parcial, 16 bloques): RMS prom -50.7 dBFS, máx -44.9 dBFS, pico -34.4 dBFS
+12-15 15:31:28.208 I/Morgana ( 7502): Mic (parcial, 16 bloques): audio 1.60 s en 1.67 s de reloj, atraso mín 70 ms, máx 72 ms, pendiente HW máx 4 de 200 ms
+12-15 15:31:28.208 I/Morgana ( 7502): Micrófono liberado: stop 75 ms, release 4 ms
+12-15 15:31:28.263 I/Morgana ( 7502): Beep terminado a 174 ms de la detección
+12-15 15:31:28.276 I/Morgana ( 7502): TTS empezó a hablar a 11 ms de pedirlo
+12-15 15:31:29.024 I/Morgana ( 7502): Respuesta terminada a 935 ms de la detección
+12-15 15:31:29.118 I/Morgana ( 7502): Micrófono abierto en 58 ms
+12-15 15:31:31.167 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:31.279 I/Morgana ( 7502): Mic (parcial, 20 bloques): RMS prom -51.3 dBFS, máx -44.7 dBFS, pico -31.8 dBFS
+12-15 15:31:31.281 I/Morgana ( 7502): Mic (parcial, 20 bloques): audio 2.00 s en 2.08 s de reloj, atraso mín 74 ms, máx 80 ms, pendiente HW máx 8 de 200 ms
+12-15 15:31:31.281 I/Morgana ( 7502): Micrófono liberado: stop 81 ms, release 1 ms
+12-15 15:31:31.334 I/Morgana ( 7502): Beep terminado a 167 ms de la detección
+12-15 15:31:31.349 I/Morgana ( 7502): TTS empezó a hablar a 12 ms de pedirlo
+12-15 15:31:32.064 I/Morgana ( 7502): Respuesta terminada a 898 ms de la detección
+12-15 15:31:32.160 I/Morgana ( 7502): Micrófono abierto en 55 ms
+12-15 15:31:33.699 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:33.819 I/Morgana ( 7502): Mic (parcial, 15 bloques): RMS prom -51.0 dBFS, máx -45.3 dBFS, pico -34.4 dBFS
+12-15 15:31:33.820 I/Morgana ( 7502): Mic (parcial, 15 bloques): audio 1.50 s en 1.57 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-15 15:31:33.820 I/Morgana ( 7502): Micrófono liberado: stop 80 ms, release 4 ms
+12-15 15:31:33.857 I/Morgana ( 7502): Beep terminado a 165 ms de la detección
+12-15 15:31:33.868 I/Morgana ( 7502): TTS empezó a hablar a 8 ms de pedirlo
+12-15 15:31:34.560 I/Morgana ( 7502): Respuesta terminada a 869 ms de la detección
+12-15 15:31:34.631 I/Morgana ( 7502): Micrófono abierto en 37 ms
+12-15 15:31:37.007 I/Morgana ( 7502): Vosk: bloque prom 26 ms, máx 81 ms
+12-15 15:31:38.855 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:31:38.993 I/Morgana ( 7502): Mic (parcial, 42 bloques): RMS prom -55.6 dBFS, máx -44.5 dBFS, pico -33.6 dBFS
+12-15 15:31:38.994 I/Morgana ( 7502): Mic (parcial, 42 bloques): audio 4.20 s en 4.27 s de reloj, atraso mín 70 ms, máx 74 ms, pendiente HW máx 6 de 200 ms
+12-15 15:31:38.995 I/Morgana ( 7502): Micrófono liberado: stop 86 ms, release 2 ms
+12-15 15:31:39.027 I/Morgana ( 7502): Beep terminado a 176 ms de la detección
+12-15 15:31:39.037 I/Morgana ( 7502): TTS empezó a hablar a 8 ms de pedirlo
+12-15 15:31:39.787 I/Morgana ( 7502): Respuesta terminada a 935 ms de la detección
+12-15 15:31:39.889 I/Morgana ( 7502): Micrófono abierto en 65 ms
+12-15 15:31:40.758 I/Morgana ( 7502): Mic (parcial, 7 bloques): RMS prom -66.4 dBFS, máx -64.5 dBFS, pico -47.7 dBFS
+12-15 15:31:40.759 I/Morgana ( 7502): Mic (parcial, 7 bloques): audio 0.70 s en 0.78 s de reloj, atraso mín 71 ms, máx 75 ms, pendiente HW máx 4 de 200 ms
+12-15 15:31:40.759 I/Morgana ( 7502): Micrófono liberado: stop 91 ms, release 1 ms
+12-15 15:31:42.410 I/Morgana ( 7502): TTS y modelo liberados en 1143 ms (TTS 3 ms)
+--------- beginning of main
+12-15 15:34:06.428 I/Morgana ( 7502): Modelo de Vosk copiado/verificado en 4 ms
+12-15 15:34:07.314 I/Morgana ( 7502): TTS inicializado en 907 ms
+12-15 15:34:07.490 I/Morgana ( 7502): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 15:34:08.457 I/Morgana ( 7502): Modelo de Vosk cargado en 2028 ms
+12-15 15:34:13.058 I/Morgana ( 7502): TTS empezó a hablar a 5566 ms de pedirlo
+12-15 15:34:13.775 I/Morgana ( 7502): TTS calentado en 6284 ms
+12-15 15:34:13.776 I/Morgana ( 7502): TTS y modelo preparados en 7368 ms
+12-15 15:34:14.104 I/Morgana ( 7502): TTS empezó a hablar a 273 ms de pedirlo
+12-15 15:34:16.393 I/Morgana ( 7502): Saludo terminado a 2581 ms del arranque
+12-15 15:34:16.444 I/Morgana ( 7502): Micrófono abierto en 31 ms
+12-15 15:34:20.887 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:34:20.982 I/Morgana ( 7502): Mic (parcial, 44 bloques): RMS prom -43.4 dBFS, máx -31.9 dBFS, pico -19.9 dBFS
+12-15 15:34:20.982 I/Morgana ( 7502): Mic (parcial, 44 bloques): audio 4.40 s en 4.48 s de reloj, atraso mín 72 ms, máx 77 ms, pendiente HW máx 5 de 200 ms
+12-15 15:34:20.982 I/Morgana ( 7502): Micrófono liberado: stop 59 ms, release 1 ms
+12-15 15:34:21.056 I/Morgana ( 7502): Beep terminado a 175 ms de la detección
+12-15 15:34:21.064 I/Morgana ( 7502): TTS empezó a hablar a 6 ms de pedirlo
+12-15 15:34:25.256 I/Morgana ( 7502): Micrófono abierto en 51 ms
+12-15 15:34:27.999 I/Morgana ( 7502): Palabra clave detectada: morgana
+12-15 15:34:28.108 I/Morgana ( 7502): Mic (parcial, 27 bloques): RMS prom -44.2 dBFS, máx -34.1 dBFS, pico -22.7 dBFS
+12-15 15:34:28.109 I/Morgana ( 7502): Mic (parcial, 27 bloques): audio 2.70 s en 2.78 s de reloj, atraso mín 73 ms, máx 77 ms, pendiente HW máx 4 de 200 ms
+12-15 15:34:28.110 I/Morgana ( 7502): Micrófono liberado: stop 75 ms, release 1 ms
+12-15 15:34:28.164 I/Morgana ( 7502): Beep terminado a 170 ms de la detección
+12-15 15:34:28.177 I/Morgana ( 7502): TTS empezó a hablar a 10 ms de pedirlo
+12-15 15:34:28.892 I/Morgana ( 7502): Respuesta terminada a 898 ms de la detección
+12-15 15:34:28.945 I/Morgana ( 7502): Micrófono abierto en 33 ms
+12-15 15:34:30.188 I/Morgana ( 7502): Mic (parcial, 11 bloques): RMS prom -65.0 dBFS, máx -62.6 dBFS, pico -51.5 dBFS
+12-15 15:34:30.189 I/Morgana ( 7502): Mic (parcial, 11 bloques): audio 1.10 s en 1.17 s de reloj, atraso mín 73 ms, máx 74 ms, pendiente HW máx 2 de 200 ms
+12-15 15:34:30.189 I/Morgana ( 7502): Micrófono liberado: stop 67 ms, release 1 ms
+12-15 15:34:31.842 I/Morgana ( 7502): TTS y modelo liberados en 1174 ms (TTS 2 ms)

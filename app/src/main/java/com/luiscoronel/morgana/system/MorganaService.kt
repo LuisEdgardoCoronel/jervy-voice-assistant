@@ -14,6 +14,7 @@ import com.luiscoronel.morgana.audio.BeepPlayer
 import com.luiscoronel.morgana.audio.SpeakerUnavailableException
 import com.luiscoronel.morgana.core.greeting.DayPeriod
 import com.luiscoronel.morgana.core.pipeline.SpottingWakeWordDetector
+import com.luiscoronel.morgana.core.pipeline.WakeWordDetection
 import com.luiscoronel.morgana.core.pipeline.WakeWordDetector
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -22,7 +23,9 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeout
@@ -191,17 +194,7 @@ class MorganaService : Service() {
 
     private suspend fun listenLoop(pipeline: Pipeline) {
         while (true) {
-            // first() libera el micrófono apenas detecta. Default: el motor no corre en el hilo principal.
-            val detection =
-                withContext(Dispatchers.Default) {
-                    pipeline.detector.detections().first().also {
-                        // Medición del 2c: se saca después del arreglo del retraso del beep.
-                        Log.i(TAG, "first() volvió a ${it.detectedAt.elapsedNow().inWholeMilliseconds} ms de la detección")
-                    }
-                }
-            Log.i(TAG, "Palabra clave detectada: ${detection.keyword} (a ${detection.detectedAt.elapsedNow().inWholeMilliseconds} ms)")
-            pipeline.beep.beep()
-            Log.i(TAG, "Beep terminado a ${detection.detectedAt.elapsedNow().inWholeMilliseconds} ms de la detección")
+            val detection = awaitDetectionWithBeep(pipeline)
             try {
                 pipeline.speaker.speak(getString(R.string.tts_hello))
                 Log.i(TAG, "Respuesta terminada a ${detection.detectedAt.elapsedNow().inWholeMilliseconds} ms de la detección")
@@ -211,6 +204,38 @@ class MorganaService : Service() {
             }
         }
     }
+
+    /**
+     * Espera la palabra clave y hace sonar el beep apenas se detecta, en paralelo con la liberación
+     * del micrófono (que tarda 100–200 ms, casi todo `AudioRecord.stop()`). Vuelve cuando terminaron
+     * las dos cosas: el micrófono nunca escucha mientras Morgana habla.
+     */
+    private suspend fun awaitDetectionWithBeep(pipeline: Pipeline): WakeWordDetection =
+        coroutineScope {
+            // El beep se lanza en este scope, no en el de withContext: así withContext vuelve en cuanto
+            // first() soltó el micrófono, sin esperar al beep, y lo espera el join() de abajo.
+            val detectionScope = this
+            var beeping: Job? = null
+            // first() corta la colección justo después de la detección y espera a que se suelte el
+            // micrófono. Default: el motor no corre en el hilo principal.
+            val detection =
+                withContext(Dispatchers.Default) {
+                    pipeline.detector
+                        .detections()
+                        .onEach { detected ->
+                            Log.i(TAG, "Palabra clave detectada: ${detected.keyword}")
+                            beeping =
+                                detectionScope.launch(Dispatchers.Default) {
+                                    pipeline.beep.beep()
+                                    val elapsed = detected.detectedAt.elapsedNow().inWholeMilliseconds
+                                    Log.i(TAG, "Beep terminado a $elapsed ms de la detección")
+                                }
+                        }.first()
+                }
+            // Acá el micrófono ya está liberado; falta que termine el beep para que hable el TTS.
+            beeping?.join()
+            detection
+        }
 
     private fun pause() {
         listeningJob?.cancel()

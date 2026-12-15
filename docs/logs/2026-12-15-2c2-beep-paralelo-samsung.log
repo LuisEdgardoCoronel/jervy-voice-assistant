@@ -1,0 +1,103 @@
+--------- beginning of main
+12-15 15:27:25.308 I/Morgana (23120): Modelo de Vosk copiado/verificado en 7 ms
+12-15 15:27:26.192 I/Morgana (23120): TTS inicializado en 1115 ms
+12-15 15:27:26.292 I/Morgana (23120): Modelo de Vosk cargado en 983 ms
+12-15 15:27:26.340 I/Morgana (23120): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 15:27:28.033 I/Morgana (23120): TTS empezó a hablar a 1692 ms de pedirlo
+12-15 15:27:28.907 I/Morgana (23120): TTS calentado en 2566 ms
+12-15 15:27:28.907 I/Morgana (23120): TTS y modelo preparados en 3830 ms
+12-15 15:27:28.913 D/Morgana (23120): onStartCommand action=com.luiscoronel.morgana.action.START
+12-15 15:27:28.922 D/Morgana (23120): Servicio en primer plano
+12-15 15:27:29.070 I/Morgana (23120): TTS empezó a hablar a 136 ms de pedirlo
+12-15 15:27:31.452 I/Morgana (23120): Saludo terminado a 2529 ms del arranque
+12-15 15:27:31.554 I/Morgana (23120): Micrófono abierto en 24 ms
+12-15 15:27:33.321 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:27:33.504 I/Morgana (23120): Mic (parcial, 17 bloques): RMS prom -43.6 dBFS, máx -35.2 dBFS, pico -21.1 dBFS
+12-15 15:27:33.504 I/Morgana (23120): Mic (parcial, 17 bloques): audio 1.70 s en 1.86 s de reloj, atraso mín 140 ms, máx 161 ms, pendiente HW máx 21 de 200 ms
+12-15 15:27:33.504 I/Morgana (23120): Micrófono liberado: stop 85 ms, release 1 ms
+12-15 15:27:33.538 I/Morgana (23120): Beep terminado a 220 ms de la detección
+12-15 15:27:33.544 I/Morgana (23120): TTS empezó a hablar a 5 ms de pedirlo
+12-15 15:27:34.226 I/Morgana (23120): Respuesta terminada a 909 ms de la detección
+12-15 15:27:34.269 I/Morgana (23120): Micrófono abierto en 20 ms
+12-15 15:27:37.325 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:27:37.510 I/Morgana (23120): Mic (parcial, 30 bloques): RMS prom -41.6 dBFS, máx -31.4 dBFS, pico -20.5 dBFS
+12-15 15:27:37.510 I/Morgana (23120): Mic (parcial, 30 bloques): audio 3.00 s en 3.13 s de reloj, atraso mín 131 ms, máx 153 ms, pendiente HW máx 22 de 200 ms
+12-15 15:27:37.510 I/Morgana (23120): Micrófono liberado: stop 105 ms, release 2 ms
+12-15 15:27:37.539 I/Morgana (23120): Beep terminado a 218 ms de la detección
+12-15 15:27:37.545 I/Morgana (23120): TTS empezó a hablar a 5 ms de pedirlo
+12-15 15:27:38.253 I/Morgana (23120): Respuesta terminada a 932 ms de la detección
+12-15 15:27:38.305 I/Morgana (23120): Micrófono abierto en 20 ms
+12-15 15:27:41.576 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:27:41.761 I/Morgana (23120): Mic (parcial, 32 bloques): RMS prom -52.0 dBFS, máx -42.7 dBFS, pico -27.5 dBFS
+12-15 15:27:41.761 I/Morgana (23120): Mic (parcial, 32 bloques): audio 3.20 s en 3.34 s de reloj, atraso mín 136 ms, máx 141 ms, pendiente HW máx 4 de 200 ms
+12-15 15:27:41.761 I/Morgana (23120): Micrófono liberado: stop 109 ms, release 8 ms
+12-15 15:27:41.804 I/Morgana (23120): Beep terminado a 228 ms de la detección
+12-15 15:27:41.811 I/Morgana (23120): TTS empezó a hablar a 6 ms de pedirlo
+12-15 15:27:42.518 I/Morgana (23120): Respuesta terminada a 942 ms de la detección
+12-15 15:27:42.567 I/Morgana (23120): Micrófono abierto en 11 ms
+12-15 15:27:45.121 I/Morgana (23120): Vosk: bloque prom 9 ms, máx 43 ms
+12-15 15:27:45.624 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:27:45.799 I/Morgana (23120): Mic (parcial, 30 bloques): RMS prom -50.9 dBFS, máx -42.4 dBFS, pico -29.4 dBFS
+12-15 15:27:45.799 I/Morgana (23120): Mic (parcial, 30 bloques): audio 3.00 s en 3.13 s de reloj, atraso mín 133 ms, máx 138 ms, pendiente HW máx 4 de 200 ms
+12-15 15:27:45.799 I/Morgana (23120): Micrófono liberado: stop 92 ms, release 5 ms
+12-15 15:27:45.853 I/Morgana (23120): Beep terminado a 233 ms de la detección
+12-15 15:27:45.862 I/Morgana (23120): TTS empezó a hablar a 8 ms de pedirlo
+12-15 15:27:46.580 I/Morgana (23120): Respuesta terminada a 960 ms de la detección
+12-15 15:27:46.640 I/Morgana (23120): Micrófono abierto en 17 ms
+12-15 15:27:49.907 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:27:50.081 I/Morgana (23120): Mic (parcial, 32 bloques): RMS prom -51.0 dBFS, máx -40.0 dBFS, pico -29.1 dBFS
+12-15 15:27:50.082 I/Morgana (23120): Mic (parcial, 32 bloques): audio 3.20 s en 3.34 s de reloj, atraso mín 134 ms, máx 139 ms, pendiente HW máx 3 de 200 ms
+12-15 15:27:50.082 I/Morgana (23120): Micrófono liberado: stop 103 ms, release 1 ms
+12-15 15:27:50.139 I/Morgana (23120): Beep terminado a 233 ms de la detección
+12-15 15:27:50.144 I/Morgana (23120): TTS empezó a hablar a 4 ms de pedirlo
+12-15 15:27:50.861 I/Morgana (23120): Respuesta terminada a 955 ms de la detección
+12-15 15:27:50.911 I/Morgana (23120): Micrófono abierto en 12 ms
+12-15 15:27:53.780 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:27:53.956 I/Morgana (23120): Mic (parcial, 28 bloques): RMS prom -51.7 dBFS, máx -42.5 dBFS, pico -28.2 dBFS
+12-15 15:27:53.957 I/Morgana (23120): Mic (parcial, 28 bloques): audio 2.80 s en 2.94 s de reloj, atraso mín 137 ms, máx 160 ms, pendiente HW máx 22 de 200 ms
+12-15 15:27:53.957 I/Morgana (23120): Micrófono liberado: stop 102 ms, release 2 ms
+12-15 15:27:54.016 I/Morgana (23120): Beep terminado a 240 ms de la detección
+12-15 15:27:54.025 I/Morgana (23120): TTS empezó a hablar a 7 ms de pedirlo
+12-15 15:27:54.740 I/Morgana (23120): Respuesta terminada a 963 ms de la detección
+12-15 15:27:54.786 I/Morgana (23120): Micrófono abierto en 13 ms
+12-15 15:27:57.391 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:27:57.590 I/Morgana (23120): Beep terminado a 200 ms de la detección
+12-15 15:27:57.809 I/Morgana (23120): Mic (parcial, 25 bloques): RMS prom -52.8 dBFS, máx -44.3 dBFS, pico -32.5 dBFS
+12-15 15:27:57.810 I/Morgana (23120): Mic (parcial, 25 bloques): audio 2.50 s en 2.68 s de reloj, atraso mín 135 ms, máx 181 ms, pendiente HW máx 46 de 200 ms
+12-15 15:27:57.810 I/Morgana (23120): Micrófono liberado: stop 341 ms, release 2 ms
+12-15 15:27:57.819 I/Morgana (23120): TTS empezó a hablar a 8 ms de pedirlo
+12-15 15:27:58.513 I/Morgana (23120): Respuesta terminada a 1123 ms de la detección
+12-15 15:27:58.580 I/Morgana (23120): Micrófono abierto en 17 ms
+12-15 15:28:00.014 I/Morgana (23120): Vosk: bloque prom 10 ms, máx 56 ms
+12-15 15:28:01.133 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:28:01.315 I/Morgana (23120): Mic (parcial, 25 bloques): RMS prom -51.8 dBFS, máx -43.1 dBFS, pico -32.4 dBFS
+12-15 15:28:01.315 I/Morgana (23120): Mic (parcial, 25 bloques): audio 2.50 s en 2.63 s de reloj, atraso mín 130 ms, máx 152 ms, pendiente HW máx 22 de 200 ms
+12-15 15:28:01.315 I/Morgana (23120): Micrófono liberado: stop 95 ms, release 7 ms
+12-15 15:28:01.355 I/Morgana (23120): Beep terminado a 223 ms de la detección
+12-15 15:28:01.366 I/Morgana (23120): TTS empezó a hablar a 10 ms de pedirlo
+12-15 15:28:02.066 I/Morgana (23120): Respuesta terminada a 935 ms de la detección
+12-15 15:28:02.125 I/Morgana (23120): Micrófono abierto en 22 ms
+12-15 15:28:04.886 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:28:05.083 I/Morgana (23120): Beep terminado a 199 ms de la detección
+12-15 15:28:05.100 I/Morgana (23120): Mic (parcial, 27 bloques): RMS prom -51.8 dBFS, máx -42.6 dBFS, pico -29.8 dBFS
+12-15 15:28:05.100 I/Morgana (23120): Mic (parcial, 27 bloques): audio 2.70 s en 2.84 s de reloj, atraso mín 142 ms, máx 165 ms, pendiente HW máx 21 de 200 ms
+12-15 15:28:05.100 I/Morgana (23120): Micrófono liberado: stop 129 ms, release 1 ms
+12-15 15:28:05.107 I/Morgana (23120): TTS empezó a hablar a 6 ms de pedirlo
+12-15 15:28:05.803 I/Morgana (23120): Respuesta terminada a 918 ms de la detección
+12-15 15:28:05.869 I/Morgana (23120): Micrófono abierto en 19 ms
+12-15 15:28:08.434 I/Morgana (23120): Palabra clave detectada: morgana
+12-15 15:28:08.630 I/Morgana (23120): Mic (parcial, 25 bloques): RMS prom -50.6 dBFS, máx -42.0 dBFS, pico -30.9 dBFS
+12-15 15:28:08.630 I/Morgana (23120): Mic (parcial, 25 bloques): audio 2.50 s en 2.63 s de reloj, atraso mín 133 ms, máx 137 ms, pendiente HW máx 4 de 200 ms
+12-15 15:28:08.630 I/Morgana (23120): Micrófono liberado: stop 119 ms, release 5 ms
+12-15 15:28:08.666 I/Morgana (23120): Beep terminado a 233 ms de la detección
+12-15 15:28:08.677 I/Morgana (23120): TTS empezó a hablar a 10 ms de pedirlo
+12-15 15:28:09.407 I/Morgana (23120): Respuesta terminada a 975 ms de la detección
+12-15 15:28:09.509 I/Morgana (23120): Micrófono abierto en 27 ms
+12-15 15:28:13.585 I/Morgana (23120): Vosk: bloque prom 10 ms, máx 58 ms
+12-15 15:28:13.862 D/Morgana (23120): onStartCommand action=com.luiscoronel.morgana.action.STOP
+12-15 15:28:13.887 D/Morgana (23120): Servicio destruido
+12-15 15:28:14.052 I/Morgana (23120): Mic (parcial, 43 bloques): RMS prom -58.9 dBFS, máx -48.2 dBFS, pico -37.4 dBFS
+12-15 15:28:14.052 I/Morgana (23120): Mic (parcial, 43 bloques): audio 4.30 s en 4.44 s de reloj, atraso mín 134 ms, máx 214 ms, pendiente HW máx 80 de 200 ms
+12-15 15:28:14.052 I/Morgana (23120): Micrófono liberado: stop 96 ms, release 7 ms
+12-15 15:28:14.056 D/Morgana (23120): Pipeline cerrado
+12-15 15:28:14.409 I/Morgana (23120): TTS y modelo liberados en 110 ms (TTS 1 ms)

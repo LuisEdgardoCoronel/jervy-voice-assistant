@@ -236,5 +236,33 @@ Observaciones:
 - **La hipótesis se confirma:** el beep espera a que `first()` suelte el micrófono (mediana 125 ms en el Motorola, 186 ms en el Samsung). Lo que más pesa es `stop()` (79 y 108 ms); la lectura en curso pesa menos (43 y 75 ms). En el Samsung `stop()` tuvo dos picos (220 y 343 ms, 15:13:58 y 15:14:01).
 - `startTone()` tarda 38 ms (Motorola) y 67 ms (Samsung) en volver; el tono suena recién después, y esa latencia de salida no se ve en el log. La vuelta al hilo principal no pesa.
 - Arrancar el beep al detectar, en paralelo con la liberación, dejaría el beep terminado en ~190 ms (Motorola) y ~220 ms (Samsung), contra 311 y 407 ms hoy. Ahí manda `startTone`, no el micrófono.
-- **Detecciones:** en el Motorola hubo 8 detecciones en 10 intentos y tres `Vosk final: "morgan"` que no activaron (21:26:33, 21:26:44 y 21:26:47): Vosk entendió la distractora. En el Samsung hubo 11 detecciones en 10 intentos, sin `Vosk final`; no se sabe cuál sobra. No es parte del 2c: queda en Pendientes para el 1.3.
+- **Detecciones:** en el Motorola hubo 8 detecciones en 10 intentos y tres `Vosk final: "morgan"` que no activaron (21:26:33, 21:26:44 y 21:26:47): Vosk entendió la distractora. En el Samsung, 11 detecciones en 11 intentos (el usuario dijo "Morgana" 11 veces; corregido el 2026-12-15), sin falsas. No es parte del 2c: lo del Motorola queda en Pendientes para el 1.3.
 - Sin desbordes en ninguno de los dos.
+
+## 2c-2 (parte 2 del 1.2b.2b), beep al detectar, en paralelo con la liberación del micrófono (2026-12-15)
+
+Cambios: en `MorganaService`, `awaitDetectionWithBeep()` lanza el beep apenas se detecta la palabra clave (en un `onEach` antes de `first()`), en el `coroutineScope` de afuera y en `Dispatchers.Default`. `first()` sigue esperando que se suelte el micrófono y el `join()` espera al beep: el "Hola" empieza cuando terminaron las dos cosas. `Palabra clave detectada` se loguea al detectar y `Beep terminado`, dentro de la corrutina del beep. Se sacaron los logs `first() volvió…` y `startTone volvió…` del 2c-1; `Micrófono liberado: stop/release` queda en Info. 62 tests sin fallos; lint con los 14 avisos de antes.
+
+Release (R8, firmado con la clave de debug), mismo APK en los dos teléfonos: Samsung instalado a las 15:22, Motorola a las 15:29. Misma tanda que en el 2c-1: abrir la app, esperar el saludo, 10 "Morgana" sin música ni Bluetooth y Apagar. Logs: `docs/logs/2026-12-15-2c2-beep-paralelo-samsung.log` y `docs/logs/2026-12-15-2c2-beep-paralelo-motorola.log` (las 10 detecciones y, desde las 15:34, la prueba de la pausa).
+
+Tiempos desde la detección, en ms (mín / mediana / máx). "Micrófono liberado" sale de la hora del log (diferencia entre `Palabra clave detectada` y `Micrófono liberado`).
+
+| | Motorola 2c-1 | Motorola 2c-2 | Samsung 2c-1 | Samsung 2c-2 |
+|---|---|---|---|---|
+| Detecciones | 8 en 10 intentos | 10 | 11 en 11 intentos | 10 en 10 intentos |
+| **Beep terminado** | 289 / 311 / 338 | **163 / 168 / 176** | 374 / 407 / 657 | **199 / 226 / 240** |
+| Micrófono liberado | 103 / 125 / 129 | 105 / 120 / 140 | 154 / 186 / 435 | 175 / 184 / 419 |
+| **Respuesta terminada** | 978 / 1028 / 1065 | **869 / 907 / 946** | 1072 / 1160 / 1411 | **909 / 949 / 1123** |
+
+| Prueba | Hora | Resultado |
+|---|---|---|
+| Beep de oído (Samsung) | 15:27–15:28 | Sonó entero, separado del "Hola" (lo informó el usuario). |
+| Pausar durante el "Hola" (Motorola) | 15:34:21 | Bien. El beep terminó a 175 ms; la pausa cortó el "Hola" (sin `Respuesta terminada`). |
+| Reanudar (Motorola) | 15:34:25 | Bien. Micrófono abierto en 51 ms, sin saludo; la "Morgana" siguiente (15:34:27) se detectó con el beep a 170 ms y la respuesta terminó a 898 ms. |
+| Apagar (Motorola) | 15:34:30, 15:31:40 | Bien. Micrófono liberado, voz y modelo liberados en 1143–1174 ms. Sin crash ni ANR en el logcat. |
+
+Observaciones:
+- **El beep quedó en el piso de `startTone` + 150 ms:** −143 ms en el Motorola y −181 ms en el Samsung (medianas). Los picos de `stop()` ya no lo atrasan: en el Samsung (15:27:57) `stop()` tardó 341 ms y el beep terminó igual a 200 ms; esperó solo el "Hola" (respuesta a 1123 ms).
+- La respuesta también se adelantó (~120 ms en el Motorola, ~210 ms en el Samsung): el beep ya no se suma después de la liberación, se superpone.
+- Sin detecciones dobles ni desbordes. En el Motorola, una "Morgana" mal pronunciada (según el usuario) quedó como `Vosk final: "morgan"` (15:31:17) y no activó.
+- No se probó pausar durante el beep (150 ms): la pausa cayó en el "Hola". El beep es hijo de la escucha, así que se cancela con ella; el tono ya pedido termina solo.
