@@ -266,3 +266,74 @@ Observaciones:
 - La respuesta también se adelantó (~120 ms en el Motorola, ~210 ms en el Samsung): el beep ya no se suma después de la liberación, se superpone.
 - Sin detecciones dobles ni desbordes. En el Motorola, una "Morgana" mal pronunciada (según el usuario) quedó como `Vosk final: "morgan"` (15:31:17) y no activó.
 - No se probó pausar durante el beep (150 ms): la pausa cayó en el "Hola". El beep es hijo de la escucha, así que se cancela con ella; el tono ya pedido termina solo.
+
+## 1.3, uso real: plan y cómo medir (2026-12-15)
+
+**Pasos y teléfonos.** El Samsung es el teléfono de uso diario del usuario: las pruebas largas van solo en el Motorola. Todas con release (R8, firmado con la clave de debug) y el micrófono del teléfono (sin SCO).
+
+| Paso | Prueba | Motorola | Samsung |
+|---|---|---|---|
+| 1.3-0 | Herramientas de medición (`tools/sesion.sh`, `tools/cortes.sh`) | — | — |
+| 1.3-1 | Línea de base en la mesa: 20 "Morgana" a ~30 cm y 20 a ~2 m, sin música (`ronda.sh final2 … intentos`) | sí | sí |
+| 1.3-2 | 1 h desenchufado, pantalla apagada, música por auriculares Bluetooth, "Morgana" cada ~15 min; TTS frío (primer intento después de ≥ 30 min sin hablar) | sí | — |
+| 1.3-2 | Batería corta: 15–20 min, pantalla apagada, "Morgana" cada 5 min, una con el ahorro de energía y otra con Morgana en "Apps en suspensión profunda" (el usuario cambia los ajustes a mano) | — | sí |
+| 1.3-3 | Bolsillo caminando, 15–20 min, con y sin música, 10 intentos | sí | — |
+| 1.3-4 | Auto con la radio, ~20 min, teléfono en el soporte, 10 intentos | sí | — |
+| 1.3-5 | Cierre y decisiones (`AudioLevel`/`AudioDrift`, TTS frío, tasa del Motorola, batería para el R10) | — | — |
+| 1.3-6 | Aplicar las decisiones del 1.3-5, si tocan código | — | — |
+
+**Cómo medir.** Cada prueba se encierra entre dos llamadas, con el teléfono enchufado por USB:
+
+```bash
+bash tools/sesion.sh ZT3229NHLB inicio "1.3-2 una hora"   # después se desenchufa
+# … prueba …
+bash tools/sesion.sh ZT3229NHLB fin "1.3-2 una hora"      # con el teléfono enchufado de nuevo
+```
+
+- `inicio` escribe la marca `SESIÓN INICIO <etiqueta>` y guarda el estado en `docs/logs/<fecha>-<etiqueta>-<teléfono>-estado.txt`: batería (nivel, temperatura, si está enchufado), ahorro de energía (`low_power`), standby bucket, si está exceptuada de la optimización de batería, Doze (`mState`), appops (`RUN_ANY_IN_BACKGROUND`, `RECORD_AUDIO`), PID y servicio, modo de audio y SCO, y las últimas grabaciones de la app según `dumpsys audio` (con `silenced` / `not silenced`).
+- `fin` marca `SESIÓN FIN`, agrega el estado final, guarda el log de Morgana desde la marca de inicio en `docs/logs/<fecha>-<etiqueta>-<teléfono>.log`, agrega los eventos del sistema de la app (`am_kill`, `am_proc_start`, `am_proc_died`, `am_crash`, `am_anr`, `am_freeze`…) y corre `tools/cortes.sh`.
+- El nivel de batería del inicio se toma enchufado: el consumo se calcula con el nivel al desenchufar, que es el mismo o uno más.
+- Durante la prueba no hay cómo marcar en el log (sin cable, y una grabadora competiría por el micrófono): el usuario anota la hora de cada tanda de intentos y de lo que pase (activaciones falsas, cortes, qué sonaba).
+- **Buffer de logcat:** el Motorola tiene 2 MiB en `main`, que el 2026-12-15 cubrían ~20 h de log; Morgana escucha agrega ~3 líneas cada 5 s. Si el buffer ya no llega a la marca de inicio, `fin` lo avisa. En ese caso la salida es agrandarlo (`adb logcat -G`), que cambia una propiedad del sistema y necesita el OK del usuario. El del Samsung se mide en el 1.3-1.
+
+**Cómo detectar si el servicio se cortó y cuándo.** Con el micrófono abierto, la app loguea `Mic: …` (nivel y atraso) cada 5 s y `Vosk: bloque …` cada 10 s; mientras habla o en pausa no loguea nada, y eso es normal. `tools/cortes.sh <log> [umbral_s]` (también lo corre `fin`) recorre el log y marca:
+
+| Señal | Qué indica | Cuándo |
+|---|---|---|
+| `HUECO` | Más de 15 s sin logs con el micrófono abierto: el proceso se congeló o se lo mató, o dejó de llegar audio | Entre el último log y el siguiente |
+| `PROCESO NUEVO` | La app volvió a arrancar con otro PID: el proceso anterior murió | Último log del PID anterior |
+| `FIN ABIERTO` | Llega `SESIÓN FIN` con el micrófono abierto y sin logs recientes: el corte fue al final y no se recuperó | Último log |
+| `MIC SUELTO` | El micrófono se liberó sin una detección justo antes: pausa, Cerrar o error | Esa línea |
+| `SILENCIO` | Período con RMS en −90,3 dBFS: Android entregó ceros (micrófono silenciado) | Esa línea |
+| `DESBORDE` | Se perdió audio en el búfer | Esa línea |
+
+Para saber **por qué**, se cruza con lo que guarda `fin`: `am_kill` trae el motivo (por ejemplo `permissions revoked` o `installPackageLI`), `am_freeze` indica que el sistema congeló el proceso, `silenced` en las grabaciones indica que el audio se silenció sin matar el proceso, y el estado final dice si el servicio seguía vivo (`(sin servicio)` o `isForeground=true`) y con qué PID. Si el usuario no pausó durante la prueba, cualquier `MIC SUELTO` es un corte.
+
+**Datos de cada prueba** (una fila o una tabla por sesión):
+
+| Campo | De dónde sale |
+|---|---|
+| Fecha, hora de inicio y fin, teléfono, build (release y commit) | a mano, `git` y el archivo de estado |
+| Escenario: mesa, 1 h, batería corta, bolsillo o auto; música sí o no; volumen aproximado; ajustes de batería | a mano |
+| Auriculares o auto (modelo) y ruta del audio: `MODE_NORMAL`, sin SCO | a mano y estado |
+| Batería al desenchufar y al final (%), temperatura, ahorro de energía, standby bucket, exceptuada sí o no | estado |
+| Si el servicio seguía vivo; cortes (señal, hora, motivo) | estado y `cortes.sh` |
+| Intentos contra detecciones; finales `"morgan"` | notas y `cortes.sh` |
+| Activaciones falsas: hora y qué sonaba | log y notas |
+| Latencias: beep terminado y TTS empezó a hablar, frío contra caliente | log |
+| `AudioLevel`: ruido de fondo (RMS prom) y voz (máx) | log |
+| `AudioDrift`: desbordes y base del atraso estable | log |
+| Archivos | `docs/logs/<fecha>-<etiqueta>-<teléfono>.log` y `-estado.txt` |
+
+### 1.3-0, herramientas de medición (2026-12-15)
+
+Sin cambios en la app. Scripts nuevos: `tools/sesion.sh` y `tools/cortes.sh`. Solo leen el estado del teléfono y escriben marcas en logcat, como `ronda.sh`.
+
+| Prueba | Resultado |
+|---|---|
+| `sesion.sh inicio` y `fin` en el Motorola (servicio apagado), 16:04–16:05 | Bien: estado al inicio y al final, marcas en el log, buffer `main` desde 12-14 19:42 (~20 h), sin eventos `am_*` en la sesión, sin cortes. Los archivos de prueba se borraron. |
+| `cortes.sh` sobre `2026-12-15-2c2-beep-paralelo-motorola.log` | 12 detecciones, 1 `"morgan"`, sin cortes; un `MIC SUELTO` a las 15:34:30, que es el Apagar de la prueba. |
+| `cortes.sh` sobre `2026-12-11-2b3-pruebas-samsung.log` | Marca `PROCESO NUEVO` a las 20:47:29: es el proceso que el sistema mató por `permissions revoked` (20:46:17, "Solo esta vez"). |
+| `cortes.sh` sobre un log armado a mano | Detecta un hueco de 300 s, un silencio digital, un proceso nuevo y el fin con el micrófono abierto. |
+
+Pendiente: probar `sesion.sh` en el Samsung (no estaba conectado), en el 1.3-1.
