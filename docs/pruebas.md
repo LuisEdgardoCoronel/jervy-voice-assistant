@@ -211,3 +211,30 @@ Observaciones:
 - Sin `ForegroundServiceStartNotAllowedException` ni errores de permisos en Android 16.
 - Hoy Morgana exige micrófono y notificaciones para activarse. Si se rechazan las notificaciones (Android 13+), no se activa. No se probó: se decide en el onboarding (R10, ver Pendientes).
 - Beep terminado a 435 ms de la detección (Motorola 2a: 302–399 ms): queda para el 2c.
+
+## 2c-1 (parte 2 del 1.2b.2b), medición del retraso del beep (2026-12-11 y 2026-12-15)
+
+Cambios: solo logs en nivel Info, sin cambiar el comportamiento. `Micrófono liberado: stop X ms, release Y ms` (`AudioRecordSource`, antes en Debug; queda en Info), `first() volvió a X ms de la detección` y el tiempo en `Palabra clave detectada` (`MorganaService`), y `startTone volvió en X ms` (`BeepPlayer`). Los de `first()` y `startTone` se sacan después del arreglo (2c-2). 62 tests sin fallos; lint con los 14 avisos de antes.
+
+Release (R8, firmado con la clave de debug), mismo APK en los dos teléfonos. El usuario abrió la app, esperó el saludo, dijo "Morgana" 10 veces sin música ni Bluetooth y apagó. Logs: `docs/logs/2026-12-11-2c-medicion-beep-motorola.log` (instalado a las 21:08) y `docs/logs/2026-12-15-2c-medicion-beep-samsung.log` (instalado a las 15:12).
+
+Tiempos desde la detección, en ms (mín / mediana / máx). "Antes del `finally`" es `first()` menos `stop` y `release`: la lectura en curso, que no se interrumpe al cancelar, más la cancelación.
+
+| Etapa | Motorola G22 (8 detecciones) | Samsung A34 (11 detecciones) |
+|---|---|---|
+| Antes del `finally` (lectura en curso + cancelación) | 37 / 43 / 48 | 57 / 75 / 90 |
+| `stop()` del `AudioRecord` | 59 / 79 / 81 | 94 / 108 / 343 |
+| `release()` | 2 / 3,5 / 5 | 0 / 3 / 10 |
+| **`first()` vuelve** | 103 / 125 / 129 | 154 / 186 / 435 |
+| Vuelta al hilo principal | 1 / 1 / 1 | 0 / 0,5 / 1 |
+| `startTone()` | 26 / 38 / 57 | 46 / 67 / 90 |
+| `delay(150)` | 150 / 151 / 151 | 150 / 151 / 151 |
+| **Beep terminado** | 289 / 311 / 338 | 374 / 407 / 657 |
+| Respuesta terminada | 978 / 1028 / 1065 | 1072 / 1160 / 1411 |
+
+Observaciones:
+- **La hipótesis se confirma:** el beep espera a que `first()` suelte el micrófono (mediana 125 ms en el Motorola, 186 ms en el Samsung). Lo que más pesa es `stop()` (79 y 108 ms); la lectura en curso pesa menos (43 y 75 ms). En el Samsung `stop()` tuvo dos picos (220 y 343 ms, 15:13:58 y 15:14:01).
+- `startTone()` tarda 38 ms (Motorola) y 67 ms (Samsung) en volver; el tono suena recién después, y esa latencia de salida no se ve en el log. La vuelta al hilo principal no pesa.
+- Arrancar el beep al detectar, en paralelo con la liberación, dejaría el beep terminado en ~190 ms (Motorola) y ~220 ms (Samsung), contra 311 y 407 ms hoy. Ahí manda `startTone`, no el micrófono.
+- **Detecciones:** en el Motorola hubo 8 detecciones en 10 intentos y tres `Vosk final: "morgan"` que no activaron (21:26:33, 21:26:44 y 21:26:47): Vosk entendió la distractora. En el Samsung hubo 11 detecciones en 10 intentos, sin `Vosk final`; no se sabe cuál sobra. No es parte del 2c: queda en Pendientes para el 1.3.
+- Sin desbordes en ninguno de los dos.

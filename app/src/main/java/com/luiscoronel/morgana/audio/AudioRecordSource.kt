@@ -61,11 +61,15 @@ class AudioRecordSource(
                     }
                 }
             } finally {
+                val stopStartedAt = TimeSource.Monotonic.markNow()
                 if (record.recordingState == AudioRecord.RECORDSTATE_RECORDING) record.stop()
+                val stopMs = stopStartedAt.elapsedNow().inWholeMilliseconds
+                val releaseStartedAt = TimeSource.Monotonic.markNow()
                 record.release()
+                val releaseMs = releaseStartedAt.elapsedNow().inWholeMilliseconds
                 level.flush()?.let { logLevel("Mic (parcial, ${it.frames} bloques)", it) }
                 drift.flush()?.let { logDrift("Mic (parcial, ${it.blocks} bloques)", it) }
-                Log.d(TAG, "Micrófono liberado")
+                Log.i(TAG, "Micrófono liberado: stop $stopMs ms, release $releaseMs ms")
             }
         }.flowOn(Dispatchers.IO)
 

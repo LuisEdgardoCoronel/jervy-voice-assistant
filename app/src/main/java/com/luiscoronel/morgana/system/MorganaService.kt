@@ -192,8 +192,14 @@ class MorganaService : Service() {
     private suspend fun listenLoop(pipeline: Pipeline) {
         while (true) {
             // first() libera el micrófono apenas detecta. Default: el motor no corre en el hilo principal.
-            val detection = withContext(Dispatchers.Default) { pipeline.detector.detections().first() }
-            Log.i(TAG, "Palabra clave detectada: ${detection.keyword}")
+            val detection =
+                withContext(Dispatchers.Default) {
+                    pipeline.detector.detections().first().also {
+                        // Medición del 2c: se saca después del arreglo del retraso del beep.
+                        Log.i(TAG, "first() volvió a ${it.detectedAt.elapsedNow().inWholeMilliseconds} ms de la detección")
+                    }
+                }
+            Log.i(TAG, "Palabra clave detectada: ${detection.keyword} (a ${detection.detectedAt.elapsedNow().inWholeMilliseconds} ms)")
             pipeline.beep.beep()
             Log.i(TAG, "Beep terminado a ${detection.detectedAt.elapsedNow().inWholeMilliseconds} ms de la detección")
             try {
