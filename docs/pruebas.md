@@ -448,3 +448,38 @@ El test de los eventos viejos encontró un problema del diseño inicial: al rean
 
 `AssistantStateMachineTest` suma un test (sin red no hay reintento, en el primer intento y en el reintento) y `SpeechErrorsTest` otro (`ERROR_NETWORK` y `ERROR_NETWORK_TIMEOUT` → `NoConnection`). 116 tests sin fallos en total; lint sin avisos nuevos; sin avisos nuevos del compilador.
 
+## 2.2c, el servicio usa el orquestador (2026-12-15)
+
+Cambios: `MorganaService` deja el bucle y corre `Assistant` (`:core`); quedan la notificación, Pausar/Reanudar, los errores fatales y la liberación de la voz y el modelo (después de que termina `run()`). `LogcatLogger`, `AndroidAssistantTexts` y `EchoCommandHandler` (temporal: "Entendí: …") en `system/`; `BeepPlayer` implementa `Beeper`. R9 activo: "No entendí, ¿podés repetir?", "No te entendí" y "No tengo conexión"; desaparece "No te escuché". En debug, la pantalla muestra la fase del orquestador. Cada transición se loguea en Info (`Estado: X → Y (evento)`). 116 tests sin fallos; lint y compilador sin avisos nuevos.
+
+### Motorola, debug (21:37–21:53)
+
+Log: `docs/logs/2026-12-15-2.2c-orquestador-motorola.log` (tres tandas). Sin crashes, ANR ni eventos rechazados en todo el log.
+
+| # | Prueba | Hora | Resultado |
+|---|---|---|---|
+| 1 | Pantalla encendida | 21:37:12 | Bien: "Llama a mi mamá" → "Entendí: …". |
+| 2 | Pantalla apagada y bloqueada | 21:37:22 | Bien. |
+| 3 | Silencio dos veces | 21:48:30, 21:48:56 | Bien: "No entendí, ¿podés repetir?", reintento, "No te entendí", vuelve a esperar. En las dos primeras pruebas (21:37:35 y 21:37:54) el usuario dijo "Morgana" en el reintento, natural, y respondió "Entendí: Morgana" (ver Pendientes, 2.4). |
+| 4 | Silencio y orden en el reintento | 21:52:28 | Bien: "Abre YouTube" en el intento 2. |
+| 5 | Sin datos ni wifi | 21:49:38 | Bien: `NETWORK` → `CommandFailed` → "No tengo conexión", sin reintento. |
+| 6 | Pausa durante el saludo | 21:53:22 | Bien: corta el saludo; al reanudar va a esperar la palabra clave sin repetirlo. |
+| 6 | Pausa esperando la palabra clave | 21:38:34 | Bien: micrófono liberado en ~100 ms; al reanudar se vuelve a abrir. |
+| 6 | Pausa después del beep (escuchando la orden) | 21:38:24, 21:38:40 | Bien: reconocedor cancelado en ~30 ms. |
+| 6 | Pausa mientras responde | 21:50:16 | Bien: corta la respuesta. |
+| 7 | Pausar y reanudar rápido | 21:50:16 → 17 (0,9 s) | Bien: un solo micrófono abierto al reanudar. |
+| 8 | "Simular detección" mientras habla | 21:53:01 | La detección simulada salió en el segundo bloque de audio después de abrir el micrófono: el toque cayó ~150–250 ms después de terminar la respuesta, ya esperando la palabra clave. Un toque mientras habla se borra al abrir la escucha. Pendiente cerrado por diseño. |
+| 9 | Apagar mientras escucha la orden | 21:50:36 | Bien: reconocedor cancelado; voz y modelo liberados 1,7 s después, sin errores. |
+
+- **NF1:** de terminar de hablar a que empieza la respuesta, 0,1–0,8 s. Las transiciones del orquestador tardan 2–10 ms.
+- Volver a abrir la app enseguida después de Apagar (21:53:10 → 21:53:12): la liberación de lo viejo y la preparación nueva se superpusieron sin errores.
+- Preparación al abrir la app: 7,6–7,7 s.
+
+### Motorola, release (22:10, R8)
+
+Prueba de un minuto: abrir, saludo, "Morgana", una orden, Apagar. Arrancó sin crash (R8 rompió el arranque en el 2a). Saludo, detección, orden y respuesta bien; el texto de la orden sale como "12 caracteres" (NF4: en release no se loguea el texto). Log: `docs/logs/2026-12-15-2.2c-release-motorola.log`.
+
+### Samsung
+
+Pendiente (pruebas 1, 2, 3 y 9).
+

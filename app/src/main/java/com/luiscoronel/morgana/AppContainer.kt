@@ -14,6 +14,7 @@ import com.luiscoronel.morgana.core.pipeline.AudioSource
 import com.luiscoronel.morgana.core.pipeline.KeywordSpotter
 import com.luiscoronel.morgana.core.pipeline.SpeechToText
 import com.luiscoronel.morgana.core.pipeline.TriggerableKeywordSpotter
+import com.luiscoronel.morgana.core.state.Phase
 import com.luiscoronel.morgana.system.ServiceStatus
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -61,6 +62,11 @@ class AppContainer(
     private val mutableServiceStatus = MutableStateFlow(ServiceStatus.STOPPED)
     val serviceStatus: StateFlow<ServiceStatus> = mutableServiceStatus.asStateFlow()
 
+    private val mutableAssistantPhase = MutableStateFlow<Phase?>(null)
+
+    /** Fase del orquestador mientras corre el servicio; null si no corre. La pantalla la muestra en debug. */
+    val assistantPhase: StateFlow<Phase?> = mutableAssistantPhase.asStateFlow()
+
     private val debuggable = context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0
 
     /** Vive lo que el proceso: no se cancela. */
@@ -75,6 +81,10 @@ class AppContainer(
 
     fun updateServiceStatus(status: ServiceStatus) {
         mutableServiceStatus.value = status
+    }
+
+    fun updateAssistantPhase(phase: Phase?) {
+        mutableAssistantPhase.value = phase
     }
 
     /** Botón de debug "Simular detección". En release no hace nada. */

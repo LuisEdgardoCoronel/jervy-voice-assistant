@@ -15,12 +15,15 @@
     <string name="status_active">Morgana está activa</string>
     <string name="status_paused">Morgana está en pausa</string>
     <string name="action_simulate_detection">Simular detección</string>
+    <string name="debug_phase">Fase: %1$s</string>
     <string name="status_preparing">Preparando la voz…</string>
     <string name="action_retry">Reintentar</string>
 
-    <!-- Respuestas temporales del paso 2.1 (sin parser): se reemplazan en el 2.4. -->
+    <!-- Respuesta temporal (2.1–2.2c, sin parser): se reemplaza en el 2.4. -->
     <string name="tts_heard">Entendí: %1$s</string>
-    <string name="tts_not_heard">No te escuché</string>
+    <string name="tts_ask_again">No entendí, ¿podés repetir?</string>
+    <string name="tts_gave_up">No te entendí</string>
+    <string name="tts_no_connection">No tengo conexión</string>
     <string name="tts_greeting_morning">Buen día. Te escucho.</string>
     <string name="tts_greeting_afternoon">Buenas tardes. Te escucho.</string>
     <string name="tts_greeting_night">Buenas noches. Te escucho.</string>

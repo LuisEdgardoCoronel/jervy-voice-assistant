@@ -17,6 +17,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.luiscoronel.morgana.R
 import com.luiscoronel.morgana.core.lifecycle.Prepared
+import com.luiscoronel.morgana.core.state.Phase
 import com.luiscoronel.morgana.system.ServiceStatus
 import com.luiscoronel.morgana.system.errorMessageFor
 import com.luiscoronel.morgana.ui.theme.MorganaTheme
@@ -36,6 +37,8 @@ fun MainScreen(
     modifier: Modifier = Modifier,
     // Solo en builds de debug (1.2b.2a): null oculta el botón.
     onSimulateDetection: (() -> Unit)? = null,
+    // Solo en builds de debug (2.2c): la fase del orquestador; null la oculta.
+    debugPhase: Phase? = null,
 ) {
     Column(
         modifier = modifier.fillMaxSize().padding(24.dp),
@@ -53,6 +56,12 @@ fun MainScreen(
                 ),
             style = MaterialTheme.typography.titleLarge,
         )
+        if (debugPhase != null) {
+            Text(
+                text = stringResource(R.string.debug_phase, debugPhase.name),
+                style = MaterialTheme.typography.bodySmall,
+            )
+        }
         if (status == ServiceStatus.STOPPED) PreparationStatus(voiceState, onRetry)
         if (permissionsMissing) {
             Text(

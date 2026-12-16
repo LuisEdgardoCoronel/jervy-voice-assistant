@@ -1,0 +1,407 @@
+12-15 21:36:59.970 I/Morgana (29418): Modelo de Vosk copiado/verificado en 19 ms
+12-15 21:37:01.730 I/Morgana (29418): TTS inicializado en 1826 ms
+12-15 21:37:02.158 I/Morgana (29418): Modelo de Vosk cargado en 2187 ms
+12-15 21:37:03.404 I/Morgana (29418): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 21:37:07.286 I/Morgana (29418): TTS empezó a hablar a 3879 ms de pedirlo
+12-15 21:37:08.179 I/Morgana (29418): TTS calentado en 4773 ms
+12-15 21:37:08.180 I/Morgana (29418): TTS y modelo preparados en 8320 ms
+12-15 21:37:08.300 I/Morgana (29418): Estado: PREPARING → GREETING (Prepared)
+12-15 21:37:08.583 I/Morgana (29418): TTS empezó a hablar a 255 ms de pedirlo
+12-15 21:37:10.892 I/Morgana (29418): Saludo terminado a 2619 ms del arranque
+12-15 21:37:10.893 I/Morgana (29418): Estado: GREETING → WAITING_FOR_WAKE_WORD (GreetingDone)
+12-15 21:37:11.008 I/Morgana (29418): Micrófono abierto en 26 ms
+12-15 21:37:12.381 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:37:12.497 I/Morgana (29418): Micrófono liberado: stop 74 ms, release 2 ms
+12-15 21:37:12.565 I/Morgana (29418): Beep terminado a 186 ms de la detección
+12-15 21:37:12.568 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:37:12.576 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 196 ms de la detección
+12-15 21:37:12.588 I/Morgana (29418): STT: reconocimiento en el teléfono disponible=false
+12-15 21:37:12.648 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 21:37:12.654 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 21:37:12.657 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 21:37:12.830 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 21:37:12.833 I/Morgana (29418): STT: listo para escuchar a 243 ms
+12-15 21:37:14.015 I/RecognitionServiceImpl(20648): RecognitionService#onStartOfSpeech
+12-15 21:37:14.016 I/Morgana (29418): STT: empezó a hablar a 1426 ms
+12-15 21:37:15.527 I/RecognitionServiceImpl(20648): RecognitionService#onEndOfSpeech
+12-15 21:37:15.528 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:37:15.529 I/Morgana (29418): STT: terminó de hablar a 2939 ms
+12-15 21:37:15.629 I/Morgana (29418): STT: resultado a 3039 ms (99 ms después de terminar de hablar): "Llama a mi mamá"
+12-15 21:37:15.630 I/RecognitionServiceImpl(20648): RecognitionService#onEndRecognitionSession
+12-15 21:37:15.634 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:37:15.639 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandUnderstood)
+12-15 21:37:16.031 I/Morgana (29418): TTS empezó a hablar a 388 ms de pedirlo
+12-15 21:37:18.261 I/Morgana (29418): Respuesta terminada a 5882 ms de la detección
+12-15 21:37:18.263 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:37:18.358 I/Morgana (29418): Micrófono abierto en 61 ms
+12-15 21:37:19.385 I/PowerManagerService( 1335): Going to sleep due to power_button (uid 1000)...
+12-15 21:37:19.907 I/wm_set_keyguard_shown( 1335): [0,1,0,setKeyguardShown]
+12-15 21:37:19.973 I/screen_toggled( 1335): 0
+12-15 21:37:20.113 I/wm_set_keyguard_shown( 1335): [1,1,0,setKeyguardShown]
+12-15 21:37:22.525 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:37:22.694 I/Morgana (29418): Beep terminado a 170 ms de la detección
+12-15 21:37:22.736 I/Morgana (29418): Micrófono liberado: stop 136 ms, release 5 ms
+12-15 21:37:22.744 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:37:22.754 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 230 ms de la detección
+12-15 21:37:22.813 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 21:37:22.820 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 21:37:22.824 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 21:37:22.973 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 21:37:22.976 I/Morgana (29418): STT: listo para escuchar a 205 ms
+12-15 21:37:23.599 I/RecognitionServiceImpl(20648): RecognitionService#onStartOfSpeech
+12-15 21:37:23.604 I/Morgana (29418): STT: empezó a hablar a 833 ms
+12-15 21:37:25.026 I/RecognitionServiceImpl(20648): RecognitionService#onEndOfSpeech
+12-15 21:37:25.028 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:37:25.030 I/Morgana (29418): STT: terminó de hablar a 2258 ms
+12-15 21:37:25.148 I/Morgana (29418): STT: resultado a 2377 ms (117 ms después de terminar de hablar): "Llama a mi mamá"
+12-15 21:37:25.148 I/RecognitionServiceImpl(20648): RecognitionService#onEndRecognitionSession
+12-15 21:37:25.160 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:37:25.171 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandUnderstood)
+12-15 21:37:25.196 I/Morgana (29418): TTS empezó a hablar a 22 ms de pedirlo
+12-15 21:37:27.489 I/Morgana (29418): Respuesta terminada a 4965 ms de la detección
+12-15 21:37:27.491 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:37:27.578 I/Morgana (29418): Micrófono abierto en 45 ms
+12-15 21:37:35.936 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:37:36.067 I/Morgana (29418): Micrófono liberado: stop 80 ms, release 6 ms
+12-15 21:37:36.111 I/Morgana (29418): Beep terminado a 178 ms de la detección
+12-15 21:37:36.117 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:37:36.124 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 190 ms de la detección
+12-15 21:37:36.178 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 21:37:36.182 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 21:37:36.184 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 21:37:36.317 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 21:37:36.323 I/Morgana (29418): STT: listo para escuchar a 181 ms
+12-15 21:37:41.319 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:37:41.591 W/RecognitionServiceImpl(20648): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 21:37:41.596 I/Morgana (29418): STT: error NO_MATCH a 5454 ms
+12-15 21:37:41.608 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:37:41.619 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandNotUnderstood)
+12-15 21:37:42.095 I/Morgana (29418): TTS empezó a hablar a 471 ms de pedirlo
+12-15 21:37:44.333 I/Morgana (29418): Respuesta terminada a 8399 ms de la detección
+12-15 21:37:44.334 I/Morgana (29418): Estado: SPEAKING → LISTENING_FOR_COMMAND (SpeechDone)
+12-15 21:37:44.340 I/Morgana (29418): Escucha de la orden (intento 2): empieza a 8407 ms de la detección
+12-15 21:37:44.386 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 21:37:44.391 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 21:37:44.395 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 21:37:44.538 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 21:37:44.540 I/Morgana (29418): STT: listo para escuchar a 185 ms
+12-15 21:37:46.611 I/RecognitionServiceImpl(20648): RecognitionService#onStartOfSpeech
+12-15 21:37:46.615 I/Morgana (29418): STT: empezó a hablar a 2260 ms
+12-15 21:37:47.884 I/RecognitionServiceImpl(20648): RecognitionService#onEndOfSpeech
+12-15 21:37:47.885 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:37:47.887 I/Morgana (29418): STT: terminó de hablar a 3531 ms
+12-15 21:37:48.000 I/RecognitionServiceImpl(20648): RecognitionService#onEndRecognitionSession
+12-15 21:37:48.002 I/Morgana (29418): STT: resultado a 3646 ms (114 ms después de terminar de hablar): "Morgana"
+12-15 21:37:48.011 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:37:48.022 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandUnderstood)
+12-15 21:37:48.343 I/Morgana (29418): TTS empezó a hablar a 317 ms de pedirlo
+12-15 21:37:50.052 I/Morgana (29418): Respuesta terminada a 14119 ms de la detección
+12-15 21:37:50.054 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:37:50.145 I/Morgana (29418): Micrófono abierto en 46 ms
+12-15 21:37:54.600 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:37:54.724 I/Morgana (29418): Micrófono liberado: stop 82 ms, release 2 ms
+12-15 21:37:54.771 I/Morgana (29418): Beep terminado a 172 ms de la detección
+12-15 21:37:54.775 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:37:54.785 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 186 ms de la detección
+12-15 21:37:54.831 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 21:37:54.834 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 21:37:54.836 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 21:37:54.959 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 21:37:54.963 I/Morgana (29418): STT: listo para escuchar a 163 ms
+12-15 21:37:56.276 I/RecognitionServiceImpl(20648): RecognitionService#onStartOfSpeech
+12-15 21:37:56.278 I/Morgana (29418): STT: empezó a hablar a 1478 ms
+12-15 21:37:59.074 I/RecognitionServiceImpl(20648): RecognitionService#onEndOfSpeech
+12-15 21:37:59.077 I/Morgana (29418): STT: terminó de hablar a 4278 ms
+12-15 21:37:59.078 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:37:59.197 W/RecognitionServiceImpl(20648): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 21:37:59.201 I/Morgana (29418): STT: error NO_MATCH a 4401 ms
+12-15 21:37:59.208 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:37:59.219 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandNotUnderstood)
+12-15 21:37:59.238 I/Morgana (29418): TTS empezó a hablar a 14 ms de pedirlo
+12-15 21:38:01.564 I/Morgana (29418): Respuesta terminada a 6964 ms de la detección
+12-15 21:38:01.565 I/Morgana (29418): Estado: SPEAKING → LISTENING_FOR_COMMAND (SpeechDone)
+12-15 21:38:01.571 I/Morgana (29418): Escucha de la orden (intento 2): empieza a 6972 ms de la detección
+12-15 21:38:01.620 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 21:38:01.624 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 21:38:01.627 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 21:38:01.767 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 21:38:01.769 I/Morgana (29418): STT: listo para escuchar a 182 ms
+12-15 21:38:06.703 I/RecognitionServiceImpl(20648): RecognitionService#onStartOfSpeech
+12-15 21:38:06.707 I/Morgana (29418): STT: empezó a hablar a 5120 ms
+12-15 21:38:08.748 I/RecognitionServiceImpl(20648): RecognitionService#onEndOfSpeech
+12-15 21:38:08.750 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:38:08.751 I/Morgana (29418): STT: terminó de hablar a 7164 ms
+12-15 21:38:08.967 I/RecognitionServiceImpl(20648): RecognitionService#onEndRecognitionSession
+12-15 21:38:08.967 I/Morgana (29418): STT: resultado a 7380 ms (216 ms después de terminar de hablar): "Morgana"
+12-15 21:38:08.973 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:38:08.982 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandUnderstood)
+12-15 21:38:09.003 I/Morgana (29418): TTS empezó a hablar a 17 ms de pedirlo
+12-15 21:38:10.764 I/Morgana (29418): Respuesta terminada a 16165 ms de la detección
+12-15 21:38:10.766 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:38:10.870 I/Morgana (29418): Micrófono abierto en 62 ms
+12-15 21:38:20.613 I/screen_toggled( 1335): 1
+12-15 21:38:20.672 I/wm_set_keyguard_shown( 1335): [1,0,0,setKeyguardShown]
+12-15 21:38:24.212 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:38:24.318 I/Morgana (29418): Micrófono liberado: stop 68 ms, release 1 ms
+12-15 21:38:24.375 I/Morgana (29418): Beep terminado a 163 ms de la detección
+12-15 21:38:24.378 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:38:24.384 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 172 ms de la detección
+12-15 21:38:24.429 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 21:38:24.431 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 21:38:24.433 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 21:38:24.567 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 21:38:24.571 I/Morgana (29418): STT: listo para escuchar a 170 ms
+12-15 21:38:24.967 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,0,76700,76700,3754,3,7]
+12-15 21:38:24.979 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PAUSED (Pause)
+12-15 21:38:25.011 I/RecognitionServiceImpl(20648): RecognitionService#onCancel
+12-15 21:38:25.011 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:38:25.025 W/RecognitionServiceImpl(20648): Speech recognition error type CANCELLED with error code -1
+12-15 21:38:28.002 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,0,79736,3000,6790,5,7]
+12-15 21:38:28.011 I/Morgana (29418): Estado: PAUSED → WAITING_FOR_WAKE_WORD (Resume)
+12-15 21:38:28.093 I/Morgana (29418): Micrófono abierto en 54 ms
+12-15 21:38:34.637 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,0,86370,6604,13424,5,7]
+12-15 21:38:34.650 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → PAUSED (Pause)
+12-15 21:38:34.747 I/Morgana (29418): Micrófono liberado: stop 72 ms, release 1 ms
+12-15 21:38:36.246 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,0,87980,1573,15034,5,7]
+12-15 21:38:36.253 I/Morgana (29418): Estado: PAUSED → WAITING_FOR_WAKE_WORD (Resume)
+12-15 21:38:36.339 I/Morgana (29418): Micrófono abierto en 32 ms
+12-15 21:38:38.475 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:38:38.613 I/Morgana (29418): Micrófono liberado: stop 81 ms, release 3 ms
+12-15 21:38:38.646 I/Morgana (29418): Beep terminado a 174 ms de la detección
+12-15 21:38:38.650 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:38:38.654 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 182 ms de la detección
+12-15 21:38:38.693 I/RecognitionServiceImpl(20648): RecognitionService#onStartListening
+12-15 21:38:38.696 I/RecognitionServiceImpl(20648): Create an attribution context to skip platform permission check
+12-15 21:38:38.699 I/RecognitionServiceImpl(20648): RecognitionService#logStartListening: callingApp: com.luiscoronel.morgana, locale: es-AR
+12-15 21:38:38.794 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneOpened
+12-15 21:38:38.796 I/Morgana (29418): STT: listo para escuchar a 131 ms
+12-15 21:38:40.828 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,0,92562,4551,19616,5,7]
+12-15 21:38:40.835 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PAUSED (Pause)
+12-15 21:38:40.854 I/RecognitionServiceImpl(20648): RecognitionService#onCancel
+12-15 21:38:40.854 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:38:40.862 W/RecognitionServiceImpl(20648): Speech recognition error type CANCELLED with error code -1
+12-15 21:38:48.541 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,1,100274,7691,27328,5,7]
+12-15 21:38:50.198 I/Morgana (29418): TTS y modelo liberados en 337 ms (TTS 5 ms)
+# --- Segunda tanda (21:48–21:50) ---
+12-15 21:48:10.141 I/wm_set_keyguard_shown( 1335): [1,0,1,keyguardGoingAway]
+12-15 21:48:10.389 I/wm_set_keyguard_shown( 1335): [0,0,1,setKeyguardShown]
+12-15 21:48:16.905 I/Morgana (29418): Modelo de Vosk copiado/verificado en 8 ms
+12-15 21:48:17.807 I/Morgana (29418): TTS inicializado en 929 ms
+12-15 21:48:18.904 I/Morgana (29418): Modelo de Vosk cargado en 1998 ms
+12-15 21:48:19.081 I/Morgana (29418): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 21:48:23.806 I/Morgana (29418): TTS empezó a hablar a 4723 ms de pedirlo
+12-15 21:48:24.529 I/Morgana (29418): TTS calentado en 5447 ms
+12-15 21:48:24.531 I/Morgana (29418): TTS y modelo preparados en 7655 ms
+12-15 21:48:24.618 I/Morgana (29418): Estado: PREPARING → GREETING (Prepared)
+12-15 21:48:24.896 I/Morgana (29418): TTS empezó a hablar a 276 ms de pedirlo
+12-15 21:48:27.198 I/Morgana (29418): Saludo terminado a 2601 ms del arranque
+12-15 21:48:27.199 I/Morgana (29418): Estado: GREETING → WAITING_FOR_WAKE_WORD (GreetingDone)
+12-15 21:48:27.298 I/Morgana (29418): Micrófono abierto en 59 ms
+12-15 21:48:29.832 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:48:29.978 I/Morgana (29418): Micrófono liberado: stop 80 ms, release 2 ms
+12-15 21:48:30.012 I/Morgana (29418): Beep terminado a 183 ms de la detección
+12-15 21:48:30.016 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:48:30.020 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 191 ms de la detección
+12-15 21:48:30.028 I/Morgana (29418): STT: reconocimiento en el teléfono disponible=false
+12-15 21:48:30.215 I/Morgana (29418): STT: listo para escuchar a 186 ms
+12-15 21:48:35.216 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:48:35.314 W/RecognitionServiceImpl(20648): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 21:48:35.319 I/Morgana (29418): STT: error NO_MATCH a 5289 ms
+12-15 21:48:35.325 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:48:35.329 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandNotUnderstood)
+12-15 21:48:35.682 I/Morgana (29418): TTS empezó a hablar a 349 ms de pedirlo
+12-15 21:48:37.914 I/Morgana (29418): Respuesta terminada a 8085 ms de la detección
+12-15 21:48:37.915 I/Morgana (29418): Estado: SPEAKING → LISTENING_FOR_COMMAND (SpeechDone)
+12-15 21:48:37.919 I/Morgana (29418): Escucha de la orden (intento 2): empieza a 8090 ms de la detección
+12-15 21:48:38.128 I/Morgana (29418): STT: listo para escuchar a 198 ms
+12-15 21:48:43.124 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:48:43.245 W/RecognitionServiceImpl(20648): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 21:48:43.248 I/Morgana (29418): STT: error NO_MATCH a 5318 ms
+12-15 21:48:43.254 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:48:43.262 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandNotUnderstood)
+12-15 21:48:43.561 I/Morgana (29418): TTS empezó a hablar a 294 ms de pedirlo
+12-15 21:48:44.747 I/Morgana (29418): Respuesta terminada a 14918 ms de la detección
+12-15 21:48:44.748 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:48:44.821 I/Morgana (29418): Micrófono abierto en 33 ms
+12-15 21:48:55.976 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:48:56.084 I/Morgana (29418): Micrófono liberado: stop 68 ms, release 1 ms
+12-15 21:48:56.143 I/Morgana (29418): Beep terminado a 170 ms de la detección
+12-15 21:48:56.148 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:48:56.154 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 180 ms de la detección
+12-15 21:48:56.344 I/Morgana (29418): STT: listo para escuchar a 173 ms
+12-15 21:49:01.347 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:49:01.464 W/RecognitionServiceImpl(20648): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 21:49:01.468 I/Morgana (29418): STT: error NO_MATCH a 5297 ms
+12-15 21:49:01.472 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:49:01.475 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandNotUnderstood)
+12-15 21:49:01.487 I/Morgana (29418): TTS empezó a hablar a 9 ms de pedirlo
+12-15 21:49:03.791 I/Morgana (29418): Respuesta terminada a 7818 ms de la detección
+12-15 21:49:03.792 I/Morgana (29418): Estado: SPEAKING → LISTENING_FOR_COMMAND (SpeechDone)
+12-15 21:49:03.798 I/Morgana (29418): Escucha de la orden (intento 2): empieza a 7824 ms de la detección
+12-15 21:49:04.078 I/Morgana (29418): STT: listo para escuchar a 266 ms
+12-15 21:49:09.080 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:49:09.202 W/RecognitionServiceImpl(20648): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 21:49:09.205 I/Morgana (29418): STT: error NO_MATCH a 5393 ms
+12-15 21:49:09.211 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:49:09.218 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandNotUnderstood)
+12-15 21:49:09.239 I/Morgana (29418): TTS empezó a hablar a 16 ms de pedirlo
+12-15 21:49:10.529 I/Morgana (29418): Respuesta terminada a 14556 ms de la detección
+12-15 21:49:10.530 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:49:10.630 I/Morgana (29418): Micrófono abierto en 50 ms
+12-15 21:49:16.579 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:49:16.712 I/Morgana (29418): Micrófono liberado: stop 81 ms, release 3 ms
+12-15 21:49:16.754 I/Morgana (29418): Beep terminado a 181 ms de la detección
+12-15 21:49:16.758 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:49:16.763 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 189 ms de la detección
+12-15 21:49:16.982 I/Morgana (29418): STT: listo para escuchar a 151 ms
+12-15 21:49:18.834 I/Morgana (29418): STT: empezó a hablar a 2002 ms
+12-15 21:49:21.089 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:49:21.093 I/Morgana (29418): STT: terminó de hablar a 4261 ms
+12-15 21:49:21.450 I/Morgana (29418): STT: resultado a 4618 ms (356 ms después de terminar de hablar): "Abre YouTube"
+12-15 21:49:21.457 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:49:21.468 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandUnderstood)
+12-15 21:49:21.819 I/Morgana (29418): TTS empezó a hablar a 345 ms de pedirlo
+12-15 21:49:23.657 I/Morgana (29418): Respuesta terminada a 7083 ms de la detección
+12-15 21:49:23.659 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:49:23.743 I/Morgana (29418): Micrófono abierto en 40 ms
+12-15 21:49:34.754 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():112 onNetworkLost: networkState = NO_CONNECTION, isAirplaneModeOn = false
+12-15 21:49:34.755 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():112 onNetworkLost: networkState = NO_CONNECTION, isAirplaneModeOn = false
+12-15 21:49:34.755 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():112 onNetworkLost: networkState = NO_CONNECTION, isAirplaneModeOn = false
+12-15 21:49:34.755 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():112 onNetworkLost: networkState = NO_CONNECTION, isAirplaneModeOn = false
+12-15 21:49:38.273 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:49:38.395 I/Morgana (29418): Micrófono liberado: stop 65 ms, release 1 ms
+12-15 21:49:38.433 I/Morgana (29418): Beep terminado a 166 ms de la detección
+12-15 21:49:38.434 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:49:38.437 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 171 ms de la detección
+12-15 21:49:38.560 I/Morgana (29418): STT: listo para escuchar a 114 ms
+12-15 21:49:43.511 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:49:43.524 W/RecognitionServiceImpl(20648): Speech recognition error type ONLINE_NO_PROGRESS with error code -1
+12-15 21:49:43.527 I/Morgana (29418): STT: error NETWORK a 5081 ms
+12-15 21:49:43.530 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:49:43.532 W/Morgana (29418): STT falló: sin conexión
+12-15 21:49:43.534 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandFailed)
+12-15 21:49:43.841 I/Morgana (29418): TTS empezó a hablar a 305 ms de pedirlo
+12-15 21:49:45.383 I/Morgana (29418): Respuesta terminada a 7116 ms de la detección
+12-15 21:49:45.385 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:49:45.471 I/Morgana (29418): Micrófono abierto en 42 ms
+12-15 21:49:55.861 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-15 21:49:55.861 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-15 21:49:55.865 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-15 21:49:55.930 I/NetworkInfoNotification(27947): NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-15 21:50:08.420 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:50:08.529 I/Morgana (29418): Micrófono liberado: stop 71 ms, release 1 ms
+12-15 21:50:08.595 I/Morgana (29418): Beep terminado a 179 ms de la detección
+12-15 21:50:08.598 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:50:08.604 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 188 ms de la detección
+12-15 21:50:08.766 I/Morgana (29418): STT: listo para escuchar a 151 ms
+12-15 21:50:10.436 I/Morgana (29418): STT: empezó a hablar a 1820 ms
+12-15 21:50:14.355 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:50:14.355 I/Morgana (29418): STT: terminó de hablar a 5740 ms
+12-15 21:50:14.484 I/Morgana (29418): STT: resultado a 5868 ms (128 ms después de terminar de hablar): "Abre YouTube y reproduce mi Playlist"
+12-15 21:50:14.490 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:50:14.495 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandUnderstood)
+12-15 21:50:14.948 I/Morgana (29418): TTS empezó a hablar a 448 ms de pedirlo
+12-15 21:50:16.301 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,0,111705,111705,10638,3,7]
+12-15 21:50:16.312 I/Morgana (29418): Estado: SPEAKING → PAUSED (Pause)
+12-15 21:50:17.241 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,0,112644,904,11577,5,7]
+12-15 21:50:17.247 I/Morgana (29418): Estado: PAUSED → WAITING_FOR_WAKE_WORD (Resume)
+12-15 21:50:17.304 I/Morgana (29418): Micrófono abierto en 34 ms
+12-15 21:50:34.261 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:50:34.384 I/Morgana (29418): Micrófono liberado: stop 78 ms, release 3 ms
+12-15 21:50:34.434 I/Morgana (29418): Beep terminado a 175 ms de la detección
+12-15 21:50:34.439 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:50:34.446 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 187 ms de la detección
+12-15 21:50:34.651 I/Morgana (29418): STT: listo para escuchar a 191 ms
+12-15 21:50:36.923 I/RecognitionServiceImpl(20648): RecognitionService#onCancel
+12-15 21:50:36.924 I/RecognitionServiceImpl(20648): RecognitionService#onMicrophoneCloseRequested
+12-15 21:50:36.935 W/RecognitionServiceImpl(20648): Speech recognition error type CANCELLED with error code -1
+12-15 21:50:38.674 I/Morgana (29418): TTS y modelo liberados en 1177 ms (TTS 2 ms)
+# --- Tercera tanda (21:52–21:53) ---
+12-15 21:52:14.331 I/Morgana (29418): Modelo de Vosk copiado/verificado en 11 ms
+12-15 21:52:15.159 I/Morgana (29418): TTS inicializado en 876 ms
+12-15 21:52:16.215 I/Morgana (29418): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 21:52:16.284 I/Morgana (29418): Modelo de Vosk cargado en 1952 ms
+12-15 21:52:21.144 I/Morgana (29418): TTS empezó a hablar a 4928 ms de pedirlo
+12-15 21:52:21.878 I/Morgana (29418): TTS calentado en 5663 ms
+12-15 21:52:21.879 I/Morgana (29418): TTS y modelo preparados en 7599 ms
+12-15 21:52:21.960 I/Morgana (29418): Estado: PREPARING → GREETING (Prepared)
+12-15 21:52:22.233 I/Morgana (29418): TTS empezó a hablar a 269 ms de pedirlo
+12-15 21:52:24.545 I/Morgana (29418): Saludo terminado a 2603 ms del arranque
+12-15 21:52:24.546 I/Morgana (29418): Estado: GREETING → WAITING_FOR_WAKE_WORD (GreetingDone)
+12-15 21:52:24.648 I/Morgana (29418): Micrófono abierto en 63 ms
+12-15 21:52:28.586 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:52:28.728 I/Morgana (29418): Micrófono liberado: stop 78 ms, release 5 ms
+12-15 21:52:28.760 I/Morgana (29418): Beep terminado a 177 ms de la detección
+12-15 21:52:28.764 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:52:28.771 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 186 ms de la detección
+12-15 21:52:28.830 I/Morgana (29418): STT: reconocimiento en el teléfono disponible=false
+12-15 21:52:28.985 I/Morgana (29418): STT: listo para escuchar a 154 ms
+12-15 21:52:34.110 W/RecognitionServiceImpl(20648): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 21:52:34.113 I/Morgana (29418): STT: error NO_MATCH a 5282 ms
+12-15 21:52:34.118 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:52:34.127 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandNotUnderstood)
+12-15 21:52:34.474 I/Morgana (29418): TTS empezó a hablar a 343 ms de pedirlo
+12-15 21:52:36.709 I/Morgana (29418): Respuesta terminada a 8126 ms de la detección
+12-15 21:52:36.710 I/Morgana (29418): Estado: SPEAKING → LISTENING_FOR_COMMAND (SpeechDone)
+12-15 21:52:36.715 I/Morgana (29418): Escucha de la orden (intento 2): empieza a 8132 ms de la detección
+12-15 21:52:36.954 I/Morgana (29418): STT: listo para escuchar a 226 ms
+12-15 21:52:38.765 I/Morgana (29418): STT: empezó a hablar a 2037 ms
+12-15 21:52:40.433 I/Morgana (29418): STT: terminó de hablar a 3705 ms
+12-15 21:52:40.547 I/Morgana (29418): STT: resultado a 3818 ms (113 ms después de terminar de hablar): "Abre YouTube"
+12-15 21:52:40.550 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:52:40.554 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandUnderstood)
+12-15 21:52:40.895 I/Morgana (29418): TTS empezó a hablar a 338 ms de pedirlo
+12-15 21:52:42.729 I/Morgana (29418): Respuesta terminada a 14146 ms de la detección
+12-15 21:52:42.730 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:52:42.863 I/Morgana (29418): Micrófono abierto en 96 ms
+12-15 21:52:54.508 I/Morgana (29418): Palabra clave detectada: morgana
+12-15 21:52:54.638 I/Morgana (29418): Micrófono liberado: stop 79 ms, release 3 ms
+12-15 21:52:54.682 I/Morgana (29418): Beep terminado a 181 ms de la detección
+12-15 21:52:54.686 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:52:54.692 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 191 ms de la detección
+12-15 21:52:54.941 I/Morgana (29418): STT: listo para escuchar a 233 ms
+12-15 21:52:55.648 I/Morgana (29418): STT: empezó a hablar a 940 ms
+12-15 21:52:57.852 I/Morgana (29418): STT: terminó de hablar a 3144 ms
+12-15 21:52:57.972 I/Morgana (29418): STT: resultado a 3264 ms (120 ms después de terminar de hablar): "Reproduce La Playlist"
+12-15 21:52:57.975 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:52:57.979 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandUnderstood)
+12-15 21:52:58.354 I/Morgana (29418): TTS empezó a hablar a 371 ms de pedirlo
+12-15 21:53:00.989 I/Morgana (29418): Respuesta terminada a 6488 ms de la detección
+12-15 21:53:00.989 I/Morgana (29418): Estado: SPEAKING → WAITING_FOR_WAKE_WORD (SpeechDone)
+12-15 21:53:01.051 I/Morgana (29418): Micrófono abierto en 40 ms
+12-15 21:53:01.233 I/Morgana (29418): Palabra clave detectada: simulada
+12-15 21:53:01.400 I/Morgana (29418): Micrófono liberado: stop 67 ms, release 1 ms
+12-15 21:53:01.420 I/Morgana (29418): Beep terminado a 186 ms de la detección
+12-15 21:53:01.422 I/Morgana (29418): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 21:53:01.425 I/Morgana (29418): Escucha de la orden (intento 1): empieza a 192 ms de la detección
+12-15 21:53:01.742 I/Morgana (29418): STT: listo para escuchar a 229 ms
+12-15 21:53:06.845 W/RecognitionServiceImpl(20648): Speech recognition error type NO_SPEECH_DETECTED with error code -1
+12-15 21:53:06.848 I/Morgana (29418): STT: error NO_MATCH a 5335 ms
+12-15 21:53:06.853 I/Morgana (29418): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 21:53:06.857 I/Morgana (29418): Estado: PROCESSING → SPEAKING (CommandNotUnderstood)
+12-15 21:53:06.872 I/Morgana (29418): TTS empezó a hablar a 12 ms de pedirlo
+12-15 21:53:09.201 I/Morgana (29418): Respuesta terminada a 7967 ms de la detección
+12-15 21:53:09.202 I/Morgana (29418): Estado: SPEAKING → LISTENING_FOR_COMMAND (SpeechDone)
+12-15 21:53:09.206 I/Morgana (29418): Escucha de la orden (intento 2): empieza a 7972 ms de la detección
+12-15 21:53:09.411 I/Morgana (29418): STT: listo para escuchar a 196 ms
+12-15 21:53:10.797 I/RecognitionServiceImpl(20648): RecognitionService#onCancel
+12-15 21:53:10.819 W/NetworkSpeechRecognizer(20648): 	at com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.onCancel(PG:62)
+12-15 21:53:10.837 W/RecognitionServiceImpl(20648): Speech recognition error type CANCELLED with error code -1
+12-15 21:53:12.621 I/Morgana (29418): Modelo de Vosk copiado/verificado en 16 ms
+12-15 21:53:12.623 I/Morgana (29418): TTS y modelo liberados en 1270 ms (TTS 2 ms)
+12-15 21:53:13.592 I/Morgana (29418): TTS inicializado en 1023 ms
+12-15 21:53:14.590 I/Morgana (29418): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 21:53:14.710 I/Morgana (29418): Modelo de Vosk cargado en 2089 ms
+12-15 21:53:19.506 I/Morgana (29418): TTS empezó a hablar a 4914 ms de pedirlo
+12-15 21:53:20.219 I/Morgana (29418): TTS calentado en 5628 ms
+12-15 21:53:20.221 I/Morgana (29418): TTS y modelo preparados en 7653 ms
+12-15 21:53:20.294 I/Morgana (29418): Estado: PREPARING → GREETING (Prepared)
+12-15 21:53:20.555 I/Morgana (29418): TTS empezó a hablar a 259 ms de pedirlo
+12-15 21:53:22.176 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,0,1898,1898,1404,3,5]
+12-15 21:53:22.186 I/Morgana (29418): Estado: GREETING → PAUSED (Pause)
+12-15 21:53:23.845 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,0,3566,1640,3072,3,5]
+12-15 21:53:23.852 I/Morgana (29418): Estado: PAUSED → WAITING_FOR_WAKE_WORD (Resume)
+12-15 21:53:23.919 I/Morgana (29418): Micrófono abierto en 40 ms
+12-15 21:53:38.918 I/notification_action_clicked( 1335): [0|com.luiscoronel.morgana|1|null|10355,1,18639,15051,18145,3,5]
+12-15 21:53:39.086 I/Morgana (29418): Micrófono liberado: stop 67 ms, release 1 ms
+12-15 21:53:40.935 I/Morgana (29418): TTS y modelo liberados en 1206 ms (TTS 2 ms)

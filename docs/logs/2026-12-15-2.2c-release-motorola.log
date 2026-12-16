@@ -1,0 +1,36 @@
+12-15 22:10:17.741 I/Morgana ( 2029): Modelo de Vosk copiado/verificado en 6 ms
+12-15 22:10:18.596 I/Morgana ( 2029): TTS inicializado en 882 ms
+12-15 22:10:18.779 I/Morgana ( 2029): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 22:10:19.745 I/Morgana ( 2029): Modelo de Vosk cargado en 2003 ms
+12-15 22:10:24.314 I/Morgana ( 2029): TTS empezó a hablar a 5533 ms de pedirlo
+12-15 22:10:25.028 I/Morgana ( 2029): TTS calentado en 6249 ms
+12-15 22:10:25.029 I/Morgana ( 2029): TTS y modelo preparados en 7317 ms
+12-15 22:10:25.088 I/Morgana ( 2029): Estado: PREPARING → GREETING (Prepared)
+12-15 22:10:25.338 I/Morgana ( 2029): TTS empezó a hablar a 245 ms de pedirlo
+12-15 22:10:28.806 I/Morgana ( 2029): TTS y modelo liberados en 1105 ms (TTS 2 ms)
+12-15 22:10:29.090 I/Morgana ( 2029): Modelo de Vosk copiado/verificado en 5 ms
+12-15 22:10:29.967 I/Morgana ( 2029): TTS inicializado en 894 ms
+12-15 22:10:30.152 I/Morgana ( 2029): TTS: motor=com.google.android.tts idioma=es_ES voz=es-ES-language
+12-15 22:10:31.178 I/Morgana ( 2029): Modelo de Vosk cargado en 2087 ms
+12-15 22:10:35.589 I/Morgana ( 2029): TTS empezó a hablar a 5435 ms de pedirlo
+12-15 22:10:36.309 I/Morgana ( 2029): TTS calentado en 6156 ms
+12-15 22:10:36.310 I/Morgana ( 2029): TTS y modelo preparados en 7238 ms
+12-15 22:10:36.360 I/Morgana ( 2029): Estado: PREPARING → GREETING (Prepared)
+12-15 22:10:36.635 I/Morgana ( 2029): TTS empezó a hablar a 273 ms de pedirlo
+12-15 22:10:38.949 I/Morgana ( 2029): Saludo terminado a 2606 ms del arranque
+12-15 22:10:38.950 I/Morgana ( 2029): Estado: GREETING → WAITING_FOR_WAKE_WORD (GreetingDone)
+12-15 22:10:39.019 I/Morgana ( 2029): Micrófono abierto en 28 ms
+12-15 22:10:42.767 I/Morgana ( 2029): Palabra clave detectada: morgana
+12-15 22:10:42.887 I/Morgana ( 2029): Micrófono liberado: stop 82 ms, release 2 ms
+12-15 22:10:42.943 I/Morgana ( 2029): Beep terminado a 180 ms de la detección
+12-15 22:10:42.945 I/Morgana ( 2029): Estado: WAITING_FOR_WAKE_WORD → LISTENING_FOR_COMMAND (WakeWordDetected)
+12-15 22:10:42.948 I/Morgana ( 2029): Escucha de la orden (intento 1): empieza a 185 ms de la detección
+12-15 22:10:42.953 I/Morgana ( 2029): STT: reconocimiento en el teléfono disponible=false
+12-15 22:10:43.177 I/Morgana ( 2029): STT: listo para escuchar a 222 ms
+12-15 22:10:45.752 I/Morgana ( 2029): STT: empezó a hablar a 2798 ms
+12-15 22:10:47.356 I/Morgana ( 2029): STT: terminó de hablar a 4401 ms
+12-15 22:10:47.467 I/Morgana ( 2029): STT: resultado a 4513 ms (111 ms después de terminar de hablar): 12 caracteres
+12-15 22:10:47.469 I/Morgana ( 2029): Estado: LISTENING_FOR_COMMAND → PROCESSING (ListeningDone)
+12-15 22:10:47.472 I/Morgana ( 2029): Estado: PROCESSING → SPEAKING (CommandUnderstood)
+12-15 22:10:47.815 I/Morgana ( 2029): TTS empezó a hablar a 339 ms de pedirlo
+12-15 22:10:50.184 I/Morgana ( 2029): TTS y modelo liberados en 1150 ms (TTS 2 ms)

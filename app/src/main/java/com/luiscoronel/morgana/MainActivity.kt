@@ -83,6 +83,7 @@ class MainActivity : ComponentActivity() {
                 val status by container.serviceStatus.collectAsState()
                 val voiceState by container.voice.state.collectAsState()
                 val missing by permissionsMissing.collectAsState()
+                val phase by container.assistantPhase.collectAsState()
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     MainScreen(
                         status = status,
@@ -93,6 +94,7 @@ class MainActivity : ComponentActivity() {
                         onGrantPermissions = { permissionLauncher.launch(requiredPermissions) },
                         modifier = Modifier.padding(innerPadding),
                         onSimulateDetection = if (isDebuggable()) container::simulateDetection else null,
+                        debugPhase = if (isDebuggable()) phase else null,
                     )
                 }
             }
