@@ -15,8 +15,15 @@ class SpeechErrorsTest {
     }
 
     @Test
+    fun `sin red es NoConnection`() {
+        // En el 2.1, sin datos, el Motorola dio ERROR_NETWORK.
+        assertEquals(SpeechResult.NoConnection, speechResultForError(SpeechRecognizer.ERROR_NETWORK))
+        assertEquals(SpeechResult.NoConnection, speechResultForError(SpeechRecognizer.ERROR_NETWORK_TIMEOUT))
+    }
+
+    @Test
     fun `los demas errores son Failed con su nombre`() {
-        assertEquals(SpeechResult.Failed("NETWORK"), speechResultForError(SpeechRecognizer.ERROR_NETWORK))
+        assertEquals(SpeechResult.Failed("SERVER"), speechResultForError(SpeechRecognizer.ERROR_SERVER))
         assertEquals(
             SpeechResult.Failed("RECOGNIZER_BUSY"),
             speechResultForError(SpeechRecognizer.ERROR_RECOGNIZER_BUSY),

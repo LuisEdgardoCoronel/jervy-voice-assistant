@@ -204,11 +204,12 @@ class MorganaService : Service() {
             Log.i(TAG, "Escucha de la orden: empieza a ${detection.detectedAt.elapsedNow().inWholeMilliseconds} ms de la detección")
             val result = pipeline.speechToText.listen()
             if (result is SpeechResult.Failed) Log.w(TAG, "STT falló: ${result.reason}")
-            // Temporal (2.1): un fallo del reconocedor también responde "No te escuché".
+            if (result is SpeechResult.NoConnection) Log.w(TAG, "STT falló: sin conexión")
+            // Temporal (2.1, hasta el 2.2c): un fallo del reconocedor también responde "No te escuché".
             val reply =
                 when (result) {
                     is SpeechResult.Heard -> getString(R.string.tts_heard, result.text)
-                    SpeechResult.NoSpeech, is SpeechResult.Failed -> getString(R.string.tts_not_heard)
+                    SpeechResult.NoSpeech, SpeechResult.NoConnection, is SpeechResult.Failed -> getString(R.string.tts_not_heard)
                 }
             try {
                 pipeline.speaker.speak(reply)

@@ -71,6 +71,9 @@ sealed interface AssistantEvent {
     /** La orden no se entendió, no se escuchó nada o falló el reconocedor (R9). */
     data object CommandNotUnderstood : AssistantEvent
 
+    /** La orden no se puede atender y reintentar no sirve (sin red, R9): responde y vuelve a esperar la palabra clave. */
+    data object CommandFailed : AssistantEvent
+
     /** Terminó de hablar (o falló el TTS). */
     data object SpeechDone : AssistantEvent
 

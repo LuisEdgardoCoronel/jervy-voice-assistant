@@ -3,10 +3,14 @@ package com.luiscoronel.morgana.audio
 import android.speech.SpeechRecognizer
 import com.luiscoronel.morgana.core.pipeline.SpeechResult
 
-/** Traduce un error de [SpeechRecognizer] a [SpeechResult]: silencio o nada reconocido es [SpeechResult.NoSpeech]. */
+/**
+ * Traduce un error de [SpeechRecognizer] a [SpeechResult]: silencio o nada reconocido es
+ * [SpeechResult.NoSpeech]; sin red (sin conexión o sin respuesta de la red), [SpeechResult.NoConnection].
+ */
 fun speechResultForError(code: Int): SpeechResult =
     when (code) {
         SpeechRecognizer.ERROR_NO_MATCH, SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> SpeechResult.NoSpeech
+        SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT -> SpeechResult.NoConnection
         else -> SpeechResult.Failed(speechErrorName(code))
     }
 

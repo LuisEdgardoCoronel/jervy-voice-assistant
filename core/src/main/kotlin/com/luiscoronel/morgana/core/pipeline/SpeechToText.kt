@@ -19,7 +19,10 @@ sealed interface SpeechResult {
     /** No se dijo nada, o no se reconoció ninguna palabra. */
     data object NoSpeech : SpeechResult
 
-    /** El reconocedor falló (sin red, sin reconocedor, ocupado, …). [reason] es para los logs. */
+    /** El reconocedor necesita red y no hay conexión: reintentar no sirve (R9). */
+    data object NoConnection : SpeechResult
+
+    /** El reconocedor falló por otra causa (sin reconocedor, ocupado, …). [reason] es para los logs. */
     data class Failed(
         val reason: String,
     ) : SpeechResult

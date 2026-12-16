@@ -1,5 +1,6 @@
 package com.luiscoronel.morgana.core.state
 
+import com.luiscoronel.morgana.core.state.AssistantEvent.CommandFailed
 import com.luiscoronel.morgana.core.state.AssistantEvent.CommandNotUnderstood
 import com.luiscoronel.morgana.core.state.AssistantEvent.CommandUnderstood
 import com.luiscoronel.morgana.core.state.AssistantEvent.GreetingDone
@@ -28,6 +29,7 @@ import com.luiscoronel.morgana.core.state.Phase.WAITING_FOR_WAKE_WORD
  * ```
  * - De SPEAKING vuelve a LISTENING_FOR_COMMAND solo en el reintento del R9: si la orden no se
  *   entendió y todavía no se reintentó. Si falla de nuevo, vuelve a WAITING_FOR_WAKE_WORD.
+ *   [AssistantEvent.CommandFailed] (sin red) no tiene reintento: después de hablar vuelve a esperar.
  * - Pause lleva a PAUSED desde cualquier fase y descarta la orden en curso. Resume vuelve a
  *   PREPARING (si no se terminó de preparar), a GREETING (si el saludo no había empezado) o a
  *   WAITING_FOR_WAKE_WORD.
@@ -50,6 +52,7 @@ object AssistantStateMachine {
                 ListeningDone -> state.onlyIn(LISTENING_FOR_COMMAND) { copy(phase = PROCESSING) }
                 CommandUnderstood -> state.onlyIn(PROCESSING) { copy(phase = SPEAKING, listenAgain = false) }
                 CommandNotUnderstood -> state.onlyIn(PROCESSING) { notUnderstood() }
+                CommandFailed -> state.onlyIn(PROCESSING) { copy(phase = SPEAKING, listenAgain = false) }
                 SpeechDone -> state.onlyIn(SPEAKING) { if (listenAgain) listening(attempt + 1) else waiting() }
                 Pause -> state.takeIf { it.phase != PAUSED }?.copy(phase = PAUSED, attempt = 0, listenAgain = false)
                 Resume -> state.onlyIn(PAUSED) { resumed() }

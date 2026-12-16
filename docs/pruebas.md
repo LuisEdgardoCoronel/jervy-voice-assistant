@@ -438,3 +438,13 @@ Solo `:core`, sin pruebas en el teléfono (nadie la usa todavía: 2.2b y 2.2c). 
 
 `AssistantStateMachineTest`, 18 tests, todos bien: camino normal (preparar → saludar → palabra clave → orden → hablar → esperar); R9 (no entendió → habla → reintento; falla de nuevo → espera la palabra clave; entiende en el reintento; cada palabra clave nueva tiene su reintento); pausa desde cada una de las seis fases, con la orden en curso descartada; Reanudar a PREPARING, GREETING o WAITING_FOR_WAKE_WORD; saludo una sola vez (pausa antes del saludo lo deja pendiente, pausa durante el saludo no lo repite); eventos rechazados (palabra clave en pausa, mientras habla o mientras escucha la orden; pausar en pausa; reanudar sin pausa; preparar dos veces; eventos del pipeline fuera de su fase). 96 tests sin fallos en total; lint sin avisos nuevos.
 
+## 2.2b, orquestador en `:core` (2026-12-15)
+
+Solo `:core` (más el mapeo de errores de red en la app), sin pruebas en el teléfono: nadie usa el orquestador todavía (2.2c). `Assistant` corre el bucle con `AssistantStateMachine`; las etapas son versiones falsas que anotan qué está abierto en cada momento y marcan como violación hablar con un micrófono abierto, abrir el reconocedor durante el beep o con el detector abierto, o abrir el detector con el reconocedor abierto (se revisa en cada test).
+
+`AssistantTest`, 18 tests, todos bien: saludo y espera; orden entendida y vuelta a la espera (detector reabierto); log de cada transición; R9 (nada dos veces → "No entendí, ¿podés repetir?" y "No te entendí"; entiende en el reintento; orden no entendida y fallo del reconocedor; sin red → "No tengo conexión" sin reintento, también en el reintento); pausa durante el saludo (corta la voz, no lo repite), durante la espera (suelta el micrófono), durante la orden (suelta el reconocedor), durante la respuesta (corta la voz); preparación terminada en pausa (saluda recién al reanudar); al reanudar, espera que el trabajo cancelado suelte el micrófono y descarta su evento viejo sin aviso; TTS que falla sin cortar el bucle; detector y preparación que fallan cortan `run()`; Reanudar sin pausa se ignora con aviso.
+
+El test de los eventos viejos encontró un problema del diseño inicial: al reanudar, el detector abría sin esperar a que la escucha cancelada soltara el reconocedor (dos micrófonos abiertos). Se corrigió haciendo que cada trabajo espere al anterior, como hacía el servicio con `previous?.join()`.
+
+`AssistantStateMachineTest` suma un test (sin red no hay reintento, en el primer intento y en el reintento) y `SpeechErrorsTest` otro (`ERROR_NETWORK` y `ERROR_NETWORK_TIMEOUT` → `NoConnection`). 116 tests sin fallos en total; lint sin avisos nuevos; sin avisos nuevos del compilador.
+

@@ -1,5 +1,6 @@
 package com.luiscoronel.morgana.core.state
 
+import com.luiscoronel.morgana.core.state.AssistantEvent.CommandFailed
 import com.luiscoronel.morgana.core.state.AssistantEvent.CommandNotUnderstood
 import com.luiscoronel.morgana.core.state.AssistantEvent.CommandUnderstood
 import com.luiscoronel.morgana.core.state.AssistantEvent.GreetingDone
@@ -125,6 +126,19 @@ class AssistantStateMachineTest {
     }
 
     @Test
+    fun `sin red no hay reintento, ni en el primer intento ni en el reintento`() {
+        val first = run(WakeWordDetected, ListeningDone, CommandFailed, from = waiting)
+        assertEquals(SPEAKING, first.phase)
+        assertFalse(first.listenAgain)
+        assertEquals(WAITING_FOR_WAKE_WORD, run(SpeechDone, from = first).phase)
+
+        val onRetry =
+            run(WakeWordDetected, ListeningDone, CommandNotUnderstood, SpeechDone, ListeningDone, CommandFailed, SpeechDone, from = waiting)
+        assertEquals(WAITING_FOR_WAKE_WORD, onRetry.phase)
+        assertEquals(0, onRetry.attempt)
+    }
+
+    @Test
     fun `cada palabra clave nueva tiene su propio reintento`() {
         val afterFailedInteraction =
             run(
@@ -229,6 +243,7 @@ class AssistantStateMachineTest {
         assertRejected(waiting, ListeningDone)
         assertRejected(waiting, CommandUnderstood)
         assertRejected(waiting, CommandNotUnderstood)
+        assertRejected(waiting, CommandFailed)
         assertRejected(waiting, SpeechDone)
         assertRejected(run(WakeWordDetected, from = waiting), CommandUnderstood)
         assertRejected(run(WakeWordDetected, ListeningDone, from = waiting), SpeechDone)
