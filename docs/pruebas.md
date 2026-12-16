@@ -481,5 +481,5 @@ Prueba de un minuto: abrir, saludo, "Morgana", una orden, Apagar. Arrancó sin c
 
 ### Samsung
 
-Pendiente (pruebas 1, 2, 3 y 9).
+No se probó: el usuario cerró el paso con el Motorola, porque el 2.2c no tocó nada que dependa de la versión de Android. Las pruebas 1, 2, 3 y 9 pasan al 2.4, junto con las acciones.
 
